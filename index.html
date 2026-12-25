@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Sabrine Kessentini | Full Stack &amp; AI Engineer</title>
+<meta name="description" content="Portfolio de Sabrine Kessentini, ingénieure logiciel full stack et IA : Java, Spring Boot, Angular, microservices.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237a1435'/%3E%3Cpath d='M32 14v36M14 32h36M19 19l26 26M45 19L19 45' stroke='%23fbe0d6' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:SKSans;src:url(fonts/sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:SKItalic;src:url(fonts/serif-italic.woff2) format("woff2");font-style:italic;font-display:swap}
+@font-face{font-family:SKMono;src:url(fonts/mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:light;--ink:#2b1926;--soft:#6b5666;--wine:#7a1435;--rose:#b04a66;--violet:#6656a8;--line:#2b192620;--card:#fffaf8cc;--blush:#fbe6de;--lav:#e6e0f6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;color:var(--ink);font:400 17px/1.6 SKSans,system-ui,sans-serif;overflow-x:clip;background:#fbf4f2 linear-gradient(115deg,#fdf3ee 0%,#fbf5f4 38%,#ebe6f8 72%,#f7e8ee 100%) fixed}
+h1,h2,h3,p{margin:0}h2{font-weight:600;font-size:clamp(36px,5.4vw,64px);line-height:1.02;letter-spacing:-.045em}
+em.s{font:italic 400 1.08em/1 SKItalic,Georgia,serif;letter-spacing:-.03em;color:var(--rose);display:block}
+h3{font-weight:600;font-size:24px;line-height:1.15;letter-spacing:-.025em}
+a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1240px;margin:auto;padding-inline:max(min(5vw,62px),18px)}
+section{padding-block:clamp(64px,9vw,124px)}
+.m{font:500 13px/1.4 SKMono,ui-monospace,monospace;color:var(--soft)}
+.lead{color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:26px;min-height:52px;padding:0 22px;border-radius:14px;border:1px solid #fff6;background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff;text-decoration:none;font:500 16px SKSans,sans-serif;cursor:pointer;box-shadow:0 8px 20px #7a143530;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.g{background:var(--card);color:var(--ink);border-color:var(--line);box-shadow:none}
+:focus-visible{outline:3px solid var(--violet);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:20;padding-block:14px}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{font:italic 400 34px/1 SKItalic,Georgia,serif;text-decoration:none;color:var(--wine);letter-spacing:-.05em;white-space:nowrap}
+nav{display:flex;gap:2px;padding:6px;border-radius:18px;background:#fffaf8e8;border:1px solid #fff;box-shadow:0 6px 24px #2b19261a;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 17px;border-radius:12px;font-size:15px;text-decoration:none}nav a:hover{background:var(--lav)}
+nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
+.lang{flex:none;min-width:52px;height:46px;border-radius:14px;border:1px solid #fff;background:#fffaf8e8;font:600 14px SKMono,monospace;color:var(--wine);cursor:pointer;box-shadow:0 6px 24px #2b19261a}
+.logo{background:#fffaf8e8;border-radius:14px;padding:6px 14px 8px;border:1px solid #fff}
+@media(max-width:860px){.logo b{display:none}nav a{padding:12px 11px;font-size:14px}}@media(max-width:480px){header .w{gap:8px}.logo{display:none}nav{gap:0;flex:1;justify-content:space-between}nav a{padding:12px 5px;font-size:13px}}
+</style>
+<header id="top"><div class="w">
+  <a class="logo" href="#top" aria-label="Sabrine Kessentini">S<b style="font-weight:400">abrine</b>&thinsp;K.</a>
+  <nav aria-label="Navigation">
+    <a href="#profil" data-en="About">Profil</a><a href="#projets" data-en="Work">Projets</a><a href="#stack">Stack</a><a href="#parcours" data-en="Path">Parcours</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="lang" id="lang" aria-label="Switch to English">EN</button>
+</div></header>
+<main>
+
+<style>
+.hero{position:relative;padding:0;margin-top:-10px}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,.8fr);align-items:end;gap:10px;height:clamp(600px,calc(100svh - 80px),860px)}
+.ghost{position:absolute;inset:1% 0 auto;width:100%;pointer-events:none}
+.ghost text{font:700 250px SKSans,sans-serif;letter-spacing:-.03em;fill:#fcefeb;stroke:#e3b9c2;stroke-width:2.6;paint-order:stroke;stroke-linejoin:round}
+.hero h1{font-weight:600;font-size:clamp(38px,4.3vw,58px);line-height:1.02;letter-spacing:-.05em}
+.hl{align-self:center;position:relative;z-index:2;padding-top:170px}.hl .lead{margin:22px 0 28px}
+.pic{align-self:end;position:relative;height:88%;display:flex;justify-content:center;align-items:end}
+.pic img{height:100%;max-width:none;filter:drop-shadow(0 20px 40px #7a143530)}
+.hr{align-self:center;position:relative;z-index:2;padding-top:130px}
+.hr q{display:block;quotes:none;font:italic 400 29px/1.1 SKItalic,Georgia,serif;color:var(--rose);margin:10px 0 26px}
+.star{font-size:44px;line-height:1;color:var(--violet);display:inline-block;animation:sp 16s linear infinite}
+@keyframes sp{to{transform:rotate(1turn)}}
+.nums{display:flex;gap:26px;margin-top:28px}.nums b{display:block;font-weight:500;font-size:46px;line-height:1;letter-spacing:-.05em;color:var(--violet)}
+.nums span{font-size:14px;line-height:1.3;display:block;margin-top:6px;color:var(--soft)}
+.tag{position:absolute;z-index:3;padding:10px 14px;border-radius:12px;background:#2b1926;color:#f6dfe5;font:500 13px/1.55 SKMono,monospace;box-shadow:0 14px 34px #2b192640;white-space:pre;animation:fl 7s ease-in-out infinite}
+.tag i{color:#e9a3b6;font-style:normal}.tag u{color:#b9adf0;text-decoration:none}
+.t1{left:-3%;bottom:9%}
+@keyframes fl{50%{transform:translateY(-10px)}}
+@media(max-width:940px){.hero .w{grid-template-columns:1fr 1fr;height:auto;padding-top:26px;gap:0 16px}.hl{grid-column:1/-1;padding-top:16vw}.hero h1{font-size:clamp(42px,9vw,66px)}.ghost{top:0}.pic{height:auto;margin-top:22px;justify-content:start}.pic img{height:auto;width:118%;margin-left:-8%}.hr{padding:0 0 20px}}
+@media(max-width:480px){.hero .w{grid-template-columns:minmax(0,1fr)}.hr .star,.hr q{display:none}.hr{order:1;padding:14px 0 0;display:flex;align-items:center;justify-content:space-between;gap:14px}.nums{margin:0;gap:14px}.nums b{font-size:30px}.nums span{font-size:13px}.hr .btn{flex:none;gap:12px;padding:0 16px}.pic{order:2;margin-top:18px;justify-content:center}.pic img{width:100%;margin:0}.t1{left:0}}
+</style>
+<div class="hero"><div class="w">
+  <svg class="ghost" viewBox="0 0 1240 260" aria-hidden="true"><text x="620" y="215" text-anchor="middle" textLength="1130">SABRINE</text></svg>
+  <div class="hl">
+    <h1><span data-en="Software engineer,">Ingénieure logiciel,</span><em class="s">Java &amp; full stack.</em></h1>
+    <p class="lead" data-en="I turn scattered emails, spreadsheets and phone calls into applications people actually use.">Je transforme les e-mails éparpillés, les tableurs et les coups de fil en applications que l’on utilise vraiment.</p>
+    <a class="btn" href="#projets"><span data-en="See my projects">Voir mes projets</span><span>→</span></a>
+  </div>
+  <div class="pic"><img id="me" src="img/sabrine.webp" width="1015" height="1220" alt="Portrait de Sabrine Kessentini, souriante, en chemise bordeaux">
+    <div class="tag t1" aria-hidden="true"><u>@RestController</u>
+<i>class</i> Sabrine { … }</div></div>
+  <div class="hr">
+    <span class="star" aria-hidden="true">✳</span>
+    <q data-en="Code that holds, screens that help.">Du code qui tient, des écrans qui aident.</q>
+    <a class="btn g" href="#contact"><span data-en="Let’s talk">Discutons</span><span>→</span></a>
+    <div class="nums"><div><b>3</b><span data-en="company internships">stages en entreprise</span></div><div><b>2026</b><span data-en="engineering degree">diplôme d’ingénieur</span></div></div>
+  </div>
+</div></div>
+
+<style>
+.mq{background:var(--wine);color:#fbe6de;overflow:hidden;padding:20px 0;position:relative;z-index:4}
+.mq div{display:flex;width:max-content;animation:mq 42s linear infinite}
+.mq span{flex:none;padding-inline:26px;font-size:26px;font-weight:500;letter-spacing:-.03em}.mq span:nth-child(even){font:italic 400 30px/1.4 SKItalic,Georgia,serif}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,90px);align-items:center;margin-top:44px}
+.ab p+p{margin-top:16px}.ab .btn{margin-top:28px}
+dl{margin:34px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-bottom:1px solid var(--line)}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}
+.badge{justify-self:center;width:min(340px,100%);perspective:1400px;position:relative;padding-top:92px}
+.badge::before{content:"";position:absolute;top:-40px;left:50%;width:34px;height:128px;margin-left:-17px;background:linear-gradient(90deg,#5c0c27,#9c2a4e 50%,#5c0c27)}
+.badge::after{content:"";position:absolute;top:78px;left:50%;width:58px;height:24px;margin-left:-29px;border-radius:8px;background:linear-gradient(#f4eef4,#a99cab);z-index:3}
+.fl{display:block;position:relative;width:100%;aspect-ratio:340/520;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,.8,.3,1)}
+.fl[aria-pressed=true]{transform:rotateY(180deg)}
+.fc{position:absolute;inset:0;border-radius:26px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;padding:34px 24px 20px;display:flex;flex-direction:column;background:linear-gradient(170deg,#fffaf8,#f1e9f8);border:1px solid #fff;box-shadow:0 26px 60px #2b192633}
+.fc .ph{height:262px;margin:12px 0 16px;border-radius:16px;overflow:hidden;background:linear-gradient(150deg,#f1c9c2,#b9adf0);position:relative}
+.fc .ph img{position:absolute;width:112%;max-width:none;left:-6%;top:14px}
+.fc strong{font-size:25px;line-height:1.1;letter-spacing:-.03em;font-weight:600}
+.bar{height:34px;margin-top:auto;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,#0000 2px 5px,var(--ink) 5px 6px,#0000 6px 10px,var(--ink) 10px 13px,#0000 13px 15px)}
+.bk{transform:rotateY(180deg);background:linear-gradient(165deg,#8c1f42,#5c0c27);color:#fdeae4;border-color:#ffffff30}
+.bk .big{font:italic 400 44px/1 SKItalic,Georgia,serif;margin:18px 0}.bk ul{margin:0;padding:0;list-style:none}.bk li{padding:10px 0;border-top:1px solid #ffffff2e;font-size:16px;line-height:1.35}
+.hint{text-align:center;margin-top:14px}
+@media(max-width:800px){.ab{grid-template-columns:minmax(0,1fr)}.badge{order:-1}}
+</style>
+<section id="profil"><div class="w">
+  <h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2>
+  <div class="ab">
+    <div>
+      <p class="lead" data-en="I’m Sabrine, a software engineer trained at IIT Sfax. My home ground is Java: Spring Boot, REST APIs, relational databases, and Angular or React in front.">Je suis Sabrine, ingénieure en génie logiciel formée à l’IIT de Sfax. Mon terrain, c’est Java : Spring Boot, API REST, bases relationnelles, avec Angular ou React devant.</p>
+      <p class="lead" data-en="What I like most is the moment a business rule becomes code: who may open this link, what happens when a delivery date slips, how two bookings avoid colliding. I work in Agile teams and write technical specifications in French and English.">Ce que je préfère, c’est le moment où une règle métier devient du code : qui a le droit d’ouvrir ce lien, que se passe-t-il quand une date de livraison glisse, comment deux rendez-vous évitent de se chevaucher. Je travaille en équipe Agile et je rédige des spécifications techniques en français et en anglais.</p>
+      <a class="btn g" id="cv" href="assets/CV.pdf" download hidden><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a>
+      <dl>
+        <div><dt data-en="Based in">Basée à</dt><dd data-en="Sfax, Tunisia">Sfax, Tunisie</dd></div>
+        <div><dt data-en="Degree">Diplôme</dt><dd data-en="Engineer, software engineering, 2026">Ingénieure, génie logiciel, 2026</dd></div>
+        <div><dt data-en="Languages">Langues</dt><dd data-en="Arabic, French B2, English B2, German A2">Arabe, français B2, anglais B2, allemand A2</dd></div>
+        <div><dt data-en="Status">Statut</dt><dd data-en="Open to opportunities">Ouverte aux opportunités</dd></div>
+      </dl>
+    </div>
+    <div class="badge">
+      <button class="fl" id="flip" aria-pressed="false" aria-label="Badge de Sabrine Kessentini, retourner la carte">
+        <span class="fc"><span class="m">DEV ID ✳ SK-2026</span><span class="ph"><img src="img/sabrine.webp" alt=""></span><strong>Sabrine Kessentini</strong><span style="color:var(--soft)" data-en="Java full stack engineer">Ingénieure Java full stack</span><span class="bar"></span></span>
+        <span class="fc bk"><span class="m" style="color:#f1c3cd">README.md</span><span class="big" data-en="How I work.">Ma façon de faire.</span>
+          <ul><li data-en="Start from the people who will use it">Partir des personnes qui vont s’en servir</li><li data-en="Put the rule in the database, not only on screen">Mettre la règle en base, pas seulement à l’écran</li><li data-en="Read the logs before guessing">Lire les logs avant de deviner</li><li data-en="Use AI to go fast, review everything">Aller vite avec l’IA, tout relire</li><li data-en="Test the production build">Tester la version de production</li></ul></span>
+      </button>
+      <p class="m hint" data-en="Tap to flip ↻">Touchez pour retourner ↻</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.case{border-radius:34px;padding:clamp(22px,4vw,56px);margin-top:44px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(26px,4vw,60px);align-items:center;border:1px solid #fff}
+.c1{background:linear-gradient(150deg,#fbe0d6,#f8ebe4 60%,#f4e2ea)}.c2{background:linear-gradient(200deg,#0b2e33,#134a4b);color:#fffbf5;border-color:#0b2e33}
+.case h3{font-size:clamp(32px,3.8vw,48px);line-height:1.02;letter-spacing:-.045em;margin:10px 0 16px}
+.case ul{padding:0;margin:20px 0 0;list-style:none}.case li{padding:12px 0;border-top:1px solid #0000001c;line-height:1.45}
+.c2 li{border-color:#ffffff26}.c2 .m,.c2 .lead{color:#b9dcd2}.case li b{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0}.chips span{font:500 13px SKMono,monospace;padding:7px 11px;border-radius:9px;background:#ffffffa8}.c2 .chips span{background:#ffffff1a}
+.win{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 26px 60px #2b192638}.win::before{content:"";display:block;height:28px;background:radial-gradient(circle at 18px 14px,#c2452c 4.5px,#0000 5px),radial-gradient(circle at 34px 14px,#e0a64a 4.5px,#0000 5px),radial-gradient(circle at 50px 14px,#5f9a7a 4.5px,#0000 5px),#f0e8e6}
+.win img{width:100%;height:auto}
+.duo{display:grid;gap:18px}.duo .win:last-child{width:88%;justify-self:end;margin-top:-54px}
+.duo p{justify-self:end}
+.demo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}
+.demo h4{margin:0 0 8px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
+.devs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dev{border-radius:16px;padding:16px;background:#f3ecf4;border:2px solid #0000;display:flex;flex-direction:column;gap:12px;min-height:178px;transition:background .3s}
+.dev p{font-size:15px;line-height:1.4;flex:1}.dev.ok{background:#e2efe6;border-color:#3d6b52}.dev.no{background:#fbdfd8;border-color:#c2452c}
+.dev button,.rs{min-height:44px;border:0;border-radius:11px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer;padding:0 12px}
+.st{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rs{background:none;color:var(--wine);text-decoration:underline}
+@media(max-width:860px){.case,.demo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="projets" style="padding-top:20px"><div class="w">
+  <h2><span data-en="Two real needs,">Deux besoins réels,</span><em class="s" data-en="two complete applications.">deux applications complètes.</em></h2>
+
+  <article class="case c1">
+    <div>
+      <p class="m" data-en="Technical test · September 2026">Test technique · septembre 2026</p>
+      <h3>Portail Fournisseurs</h3>
+      <p class="lead" data-en="Buyers and suppliers were working through scattered emails. The portal gathers orders, documents and reminders in one place, and shows the buyer what is at risk.">Acheteurs et fournisseurs travaillaient par e-mails dispersés. Le portail réunit commandes, documents et relances au même endroit, et montre à l’acheteur ce qui est à risque.</p>
+      <ul>
+        <li data-en="<b>Line-by-line confirmation.</b> Every date or quantity change shows old and new values, then waits for approval."><b>Confirmation ligne par ligne.</b> Chaque date ou quantité modifiée affiche l’ancienne et la nouvelle valeur, puis attend une validation.</li>
+        <li data-en="<b>Documents that expire.</b> Alerts at 15 and 5 days, then goods receipt is blocked."><b>Documents qui expirent.</b> Alertes à J-15 et J-5, puis blocage de la réception.</li>
+        <li data-en="<b>Grouped reminders.</b> One daily job, with a guard against duplicates."><b>Relances groupées.</b> Une tâche quotidienne, avec une garde anti-doublon.</li>
+      </ul>
+      <div class="chips"><span>Next.js 15</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Supabase</span><span>Resend</span><span>Playwright</span></div>
+      <a class="btn" href="https://portail-fournisseurs.vercel.app" target="_blank" rel="noopener"><span data-en="Open the live site">Ouvrir le site en ligne</span><span>↗</span></a>
+    </div>
+    <div class="win"><img src="img/portail.webp" width="1240" height="775" alt="Page d’accueil du Portail Fournisseurs avec un aperçu des commandes à risque"></div>
+    <div class="demo">
+      <div><h4 data-en="Try it: the link that defends itself">À essayer : le lien qui se défend</h4>
+        <p class="lead" style="font-size:16px" data-en="Suppliers have no password, they receive a personal link. The first browser to open it becomes its owner. If the link is forwarded, the other device is refused.">Les fournisseurs n’ont pas de mot de passe, ils reçoivent un lien personnel. Le premier navigateur qui l’ouvre en devient le détenteur. Si le lien est transféré, l’autre appareil est refusé.</p></div>
+      <div class="devs"><div class="dev" id="d0"><strong data-en="Supplier’s laptop">PC du fournisseur</strong><p></p><button data-en="Open the link">Ouvrir le lien</button></div>
+        <div class="dev" id="d1"><strong data-en="Someone else’s phone">Téléphone d’un tiers</strong><p></p><button data-en="Open the link">Ouvrir le lien</button></div>
+        <div class="st"><span class="m" id="lk" aria-live="polite"></span><button class="rs" id="rs" data-en="Start over">Recommencer</button></div></div>
+    </div>
+  </article>
+
+  <article class="case c2">
+    <div class="duo"><div class="win"><img src="img/physio.webp" width="1360" height="850" loading="lazy" alt="Page d’accueil du site du Centre Institut Physio"></div><div class="win"><img src="img/physio-admin.webp" width="1360" height="850" loading="lazy" alt="Tableau de bord d’administration avec les rendez-vous du jour"></div><p class="m" data-en="Dashboard shown with demo data">Tableau de bord avec données de démonstration</p></div>
+    <div>
+      <p class="m" data-en="Physiotherapy centre, Sfax · December 2026 · launch in preparation">Centre de kinésithérapie, Sfax · décembre 2026 · mise en ligne en préparation</p>
+      <h3>Centre Institut Physio</h3>
+      <p class="lead" data-en="A website for patients, a daily tool for the team. Patients request an appointment without creating an account, and the centre runs its day from the admin area.">Un site pour les patients, un outil quotidien pour l’équipe. Le patient demande un rendez-vous sans créer de compte, et le centre pilote sa journée depuis l’espace admin.</p>
+      <ul>
+        <li data-en="<b>“Where does it hurt?”</b> A body map leads to the right treatment."><b>« Où avez-vous mal ? »</b> Une carte du corps mène au bon soin.</li>
+        <li data-en="<b>Schedule per practitioner.</b> Assignment in one click, with time conflicts detected."><b>Planning par praticien.</b> Affectation en un clic et conflits d’horaire détectés.</li>
+        <li data-en="<b>Payments and receipts.</b> Outstanding balances, printable receipts, WhatsApp reminders ready to send."><b>Paiements et tickets.</b> Soldes à encaisser, ticket imprimable, relances WhatsApp prêtes à envoyer.</li>
+        <li data-en="<b>Access by role.</b> Each account only sees the pages it is allowed to."><b>Droits par rôle.</b> Chaque compte ne voit que les pages autorisées.</li>
+      </ul>
+      <div class="chips"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Drizzle ORM</span><span>SQLite / Turso</span><span>Tailwind CSS 4</span></div>
+    </div>
+  </article>
+</div></section>
+
+<style>
+.hd{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.ar{display:flex;gap:8px}.ar button{width:50px;height:50px;border-radius:14px;border:1px solid #fff;background:var(--card);font-size:20px;color:var(--wine);cursor:pointer}
+.car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;--p:calc(max(0px,(100vw - 1240px)/2) + max(min(5vw,62px),18px));padding:34px var(--p) 24px;scroll-padding-inline:var(--p);scrollbar-width:none}
+.car article{flex:0 0 min(370px,84vw);scroll-snap-align:start;background:var(--card);border:1px solid #fff;border-radius:26px;padding:14px 14px 24px;display:flex;flex-direction:column}
+.car svg{width:100%;border-radius:16px;margin-bottom:18px;display:block}.car article>:not(svg){margin-inline:10px}
+.car h3{margin:6px 0 10px}.car p:not(.m){color:var(--soft);font-size:16px;line-height:1.5}.car .st2{margin-top:auto;padding-top:18px}
+</style>
+<section style="padding-block:20px 60px"><div class="w hd">
+  <h2><span data-en="Internships and studies,">Stages et études,</span><em class="s" data-en="shipped too.">livrés aussi.</em></h2>
+  <div class="ar"><button id="pv" aria-label="Précédent">←</button><button id="nx" aria-label="Suivant">→</button></div></div>
+  <div class="car" id="car" tabindex="0" role="region" aria-label="Autres projets"></div>
+</section>
+
+<style>
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 22px}.fil button{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid #fff;background:var(--card);font:500 15px SKSans,sans-serif;color:var(--ink);cursor:pointer}.fil button[aria-pressed=true]{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px}
+.gr button{text-align:left;border:1px solid #fff;border-radius:17px;padding:16px 12px 13px;min-height:128px;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;transition:transform .2s}
+.gr button:hover{transform:translateY(-4px)}.gr button[aria-pressed=true]{outline:2px solid var(--wine);outline-offset:-1px}
+.gr b{font-weight:500;font-size:40px;line-height:1;letter-spacing:-.05em}.gr span{margin-top:auto;font-size:14px;line-height:1.2}
+.k0{background:linear-gradient(150deg,#fde5dc,#f1d5cd);--c:#a4452f}.k1{background:linear-gradient(150deg,#f0ebfd,#dcd5f2);--c:#6656a8}.k2{background:linear-gradient(150deg,#f8e7ee,#ead3df);--c:#93426a}.k3{background:linear-gradient(150deg,#fbefdc,#f0dcc0);--c:#8a5a14}.k4{background:linear-gradient(150deg,#8c1f42,#5c0c27);--c:#fbe0d6;color:#fdeae4!important}
+.gr b,.det b{color:var(--c)}
+.det{position:sticky;top:96px;border-radius:26px;padding:28px;border:1px solid #fff;min-height:300px;box-shadow:0 14px 40px #2b192618}
+.det b{display:block;font-weight:500;font-size:108px;line-height:1;letter-spacing:-.07em;margin-bottom:26px}.det h3{margin-bottom:10px}
+@media(max-width:860px){.sk{grid-template-columns:minmax(0,1fr)}.det{order:-1;top:84px;z-index:3;min-height:0;padding:16px 20px;display:grid;grid-template-columns:86px 1fr;gap:2px 14px;align-items:center}.det b{font-size:52px;margin:0;grid-row:1/3}.det h3{margin:0;font-size:19px}.det p{font-size:15px;line-height:1.35}.gr{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}.gr button{min-height:108px;padding:13px 11px}.gr b{font-size:31px}.gr span{font-size:14px}}
+</style>
+<section id="stack"><div class="w">
+  <h2><span data-en="The elements">Les éléments</span><em class="s" data-en="I build with.">avec lesquels je construis.</em></h2>
+  <div class="fil" id="fil"></div>
+  <div class="sk"><div class="gr" id="gr"></div><aside class="det" id="det" aria-live="polite"></aside></div>
+</div></section>
+
+<style>
+.tw{background:linear-gradient(160deg,#6c0f2e,#3d0a22);color:#fdeae4}.tw em.s{color:#f3a9b8}.tw .lead{color:#eec5cd}
+.flow{display:grid;grid-template-columns:1fr 34px .8fr 34px 1.25fr 34px 1fr;align-items:center;margin-top:46px}
+.col{display:grid;gap:12px}.nd{border-radius:16px;padding:18px;background:#ffffff14;border:1px solid #ffffff2b}.nd b{display:block;font-weight:600;font-size:18px;line-height:1.2}.nd span{font-size:15px;line-height:1.35;color:#eec5cd;display:block;margin-top:5px}
+.nd.k{background:#fbe0d6;color:#5c0c27;padding-block:46px;text-align:center}.nd.k b{font-size:28px;letter-spacing:-.03em}.nd.k span{color:#7a3b4c}
+.ln{height:2px;background:repeating-linear-gradient(90deg,#f3a9b8 0 6px,#0000 6px 12px) 0 0/12px 2px;animation:dd .8s linear infinite}@keyframes dd{to{background-position:12px 0}}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr);gap:10px}.ln{height:26px;width:2px;margin:auto;background:repeating-linear-gradient(#f3a9b8 0 6px,#0000 6px 12px)}.nd.k{padding-block:22px}}
+</style>
+<section class="tw"><div class="w">
+  <h2><span data-en="A building">Un bâtiment</span><em class="s" data-en="that answers back.">qui répond.</em></h2>
+  <p class="lead" style="margin-top:20px" data-en="My final-year project at I_WAY, February to June 2026: a digital twin platform for connected buildings, built as microservices.">Mon projet de fin d’études chez I_WAY, de février à juin 2026 : une plateforme de jumeau numérique pour bâtiments connectés, en microservices.</p>
+  <div class="flow">
+    <div class="col"><div class="nd"><b data-en="IoT sensors">Capteurs IoT</b><span data-en="Live building data">Données du bâtiment en direct</span></div><div class="nd"><b data-en="BIM model">Maquette BIM</b><span data-en="The building’s structure (IFC)">La structure du bâtiment (IFC)</span></div></div><i class="ln"></i>
+    <div class="nd k"><b>Kafka</b><span>+ API REST</span></div><i class="ln"></i>
+    <div class="col"><div class="nd"><b>Java · Spring Boot</b><span data-en="Business microservices, PostgreSQL">Microservices métier, PostgreSQL</span></div><div class="nd"><b>Python · FastAPI</b><span data-en="Energy forecasting, anomaly detection">Prédiction énergétique, détection d’anomalies</span></div><div class="nd"><b>Mistral AI · RAG</b><span data-en="Questions in plain language">Questions en langage naturel</span></div></div><i class="ln"></i>
+    <div class="col"><div class="nd"><b data-en="Live monitoring">Supervision temps réel</b><span data-en="React, TypeScript, 3D view">React, TypeScript, vue 3D</span></div><div class="nd"><b>Chatbot</b><span data-en="“Which room is using too much?”">« Quelle salle consomme trop&nbsp;?&nbsp;»</span></div></div>
+  </div>
+  <p class="m" style="color:#eec5cd;margin-top:26px" data-en="Everything runs in Docker containers.">L’ensemble tourne dans des conteneurs Docker.</p>
+</div></section>
+
+<style>
+.pa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,80px);margin-top:44px;align-items:start}
+ol{list-style:none;margin:0;padding:0}ol li{display:grid;grid-template-columns:104px 1fr;gap:18px;padding:18px 0;border-top:1px solid var(--line)}ol li>span{font:italic 400 24px/1.15 SKItalic,Georgia,serif;color:var(--rose)}ol b{font-weight:600;line-height:1.3;display:block}ol p{color:var(--soft);font-size:16px;line-height:1.45}
+.term{border-radius:22px;background:#2b1926;color:#f6dfe5;padding:20px;font:400 15px/1.6 SKMono,monospace;box-shadow:0 26px 60px #2b192638}
+#out{height:270px;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}#out i{font-style:normal;color:#f3a9b8}
+.term form{display:flex;gap:10px;align-items:center;border-top:1px solid #ffffff22;padding-top:12px;margin-top:12px}.term input{flex:1;min-height:44px;background:none;border:0;color:inherit;font:16px SKMono,monospace}.term input::placeholder{color:#b795a5}
+.qk{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}.qk button{min-height:44px;padding:0 13px;border-radius:10px;border:0;background:#ffffff17;color:#f6dfe5;font:500 14px SKMono,monospace;cursor:pointer}
+@media(max-width:860px){.pa{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){ol li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="parcours"><div class="w">
+  <h2><span data-en="The path,">Le parcours,</span><em class="s" data-en="and a terminal.">et un terminal.</em></h2>
+  <div class="pa">
+    <ol>
+      <li><span>2026</span><div><b data-en="Engineering degree in computer science">Diplôme d’ingénieur en informatique</b><p data-en="IIT Sfax, software engineering and business intelligence">IIT Sfax, génie logiciel et informatique décisionnelle</p></div></li>
+      <li><span>2026</span><div><b data-en="Final-year project, I_WAY">Projet de fin d’études, I_WAY</b><p data-en="Digital twin in microservices, February to June">Jumeau numérique en microservices, février à juin</p></div></li>
+      <li><span>2025</span><div><b data-en="Summer internship, KPIT Technologies">Stage d’été, KPIT Technologies</b><p data-en="Automotive trace analysis, July and August">Analyse de traces automobiles, juillet et août</p></div></li>
+      <li><span>2024</span><div><b data-en="Summer internship, Clinisys">Stage d’été, Clinisys</b><p data-en="Clinic visitor management, June and July">Gestion des visiteurs de clinique, juin et juillet</p></div></li>
+      <li><span>2024</span><div><b>Certification Python, Certiport</b><p data-en="After CCNAv7, Cisco Networking Academy, 2023">Après CCNAv7, Cisco Networking Academy, 2023</p></div></li>
+      <li><span>2023</span><div><b data-en="Preparatory classes, maths and physics">Cycle préparatoire, mathématiques et physique</b><p>IIT Sfax</p></div></li>
+      <li><span>2021</span><div><b data-en="Baccalaureate in experimental sciences, with honours (Bien)">Baccalauréat sciences expérimentales, mention Bien</b><p>Lycée 15 Novembre 1955, Sfax</p></div></li>
+    </ol>
+    <div class="term"><div id="out" aria-live="polite" tabindex="0"></div>
+      <div class="qk" id="qk"></div>
+      <form id="tf"><label for="cmd">sabrine:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="aide"></form></div>
+  </div>
+</div></section>
+
+<style>
+.ct{background:linear-gradient(170deg,#fbe0d600,#f7cfc6);padding-bottom:0}
+.cg{display:flex;justify-content:space-between;align-items:center;gap:30px}.ct h2{font-size:clamp(46px,9vw,118px)}
+.spin{flex:none;width:clamp(110px,15vw,176px);animation:sp 18s linear infinite}.spin text{font:500 15.5px SKMono,monospace;fill:var(--wine);letter-spacing:.06em}
+.cb{display:flex;flex-wrap:wrap;gap:12px;margin:38px 0 22px}
+footer{margin-top:70px;border-top:1px solid #7a143530;padding:26px 0 34px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}
+footer a{padding:10px 0}
+</style>
+<section class="ct" id="contact"><div class="w">
+  <div class="cg"><h2><span data-en="Got a problem">Un problème</span><em class="s" data-en="to solve?">à résoudre&nbsp;?</em></h2>
+    <svg class="spin" viewBox="0 0 160 160" aria-hidden="true"><path id="cp" d="M80 80m-62 0a62 62 0 1 1 124 0a62 62 0 1 1-124 0" fill="none"/><text><textPath href="#cp" textLength="384">SAY HELLO · HELLO WORLD · </textPath></text><path d="M80 58v44M58 80h44M64.500 64.500l31 31M95.500 64.500l-31 31" stroke="#6656a8" stroke-width="4" stroke-linecap="round"/></svg></div>
+  <p class="lead" style="margin-top:22px;font-size:19px" data-en="A position, a project, a question about the code: write to me, I’ll reply.">Un poste, un projet, une question sur le code : écrivez-moi, je vous réponds.</p>
+  <div class="cb"><a class="btn" href="mailto:kessentini1928@gmail.com"><span>kessentini1928@gmail.com</span><span>→</span></a>
+    <button class="btn g" id="cp1" data-en="Copy the address">Copier l’adresse</button>
+    <a class="btn g" href="https://github.com/sabrine1kessentini" target="_blank" rel="noopener"><span>GitHub</span><span>↗</span></a></div>
+  <footer><span>© 2026 Sabrine Kessentini</span><a href="#top" data-en="Back to top ↑">Haut de page ↑</a></footer>
+</div></section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),R=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let L='fr';try{L=localStorage.getItem('sk-lang')==='en'?'en':'fr'}catch{}
+const t=(f,e)=>L==='en'?e:f;
+const st=[...document.querySelectorAll('[data-en]')].map(e=>[e,e.innerHTML,e.dataset.en]);
+
+const tech=['Java','Spring Boot','Angular','TypeScript','React','Next.js','PostgreSQL','Oracle','Kafka','Docker','FastAPI','RAG'];
+$('mq').innerHTML=[...tech,...tech].map(x=>`<span>${x}</span>`).join('');
+
+/* Autres projets : [titre fr, en, contexte fr, en, texte fr, en, technologies, dessin] */
+const P=[
+['Visiteurs de clinique','Clinic visitors','Clinisys, stage d’été 2024','Clinisys, summer internship 2024','Une application full stack, de la conception au code, qui suit les entrées et sorties des fournisseurs, des patients et de leurs visiteurs.','A full stack application, from design to code, tracking suppliers, patients and their visitors as they come and go.','Spring Boot · Angular · SQL Server',
+'<rect width="340" height="210" fill="#dcd5f2"/><rect y="164" width="340" height="46" fill="#b9adf0"/><path d="M58 164V52h150v112z" fill="#fffaf8"/><path d="M208 52l54 22v90h-54z" fill="#c9bfe9"/><path d="M120 66h26v16h16v26h-16v16h-26v-16h-16V82h16z" fill="#b04a66"/><rect x="112" y="134" width="42" height="30" fill="#6656a8"/><path d="M133 134v30" stroke="#fffaf8" stroke-width="2"/><circle cx="284" cy="118" r="12" fill="#7a1435"/><path d="M266 178v-26a18 18 0 0 1 36 0v26z" fill="#7a1435"/><rect x="276" y="148" width="17" height="21" rx="3" fill="#fbe0d6"/><circle cx="34" cy="130" r="10" fill="#2b1926"/><path d="M19 180v-22a15 15 0 0 1 30 0v22z" fill="#2b1926"/>'],
+['Traces automobiles','Automotive traces','KPIT Technologies, été 2025','KPIT Technologies, summer 2025','Un outil qui analyse automatiquement des traces automobiles et génère des rapports HTML et Excel.','A tool that analyses automotive traces automatically and generates HTML and Excel reports.','Python · Flask · JavaScript',
+'<rect width="340" height="210" fill="#fbe0d6"/><g stroke="#e8bcb0" stroke-width="1.500"><path d="M0 50h340M0 90h340M0 130h340"/></g><path d="M0 104h46l12-54 18 92 14-58 12 20h52l10-34 14 50 10-16h40l12-60 16 90 12-30h72" fill="none" stroke="#7a1435" stroke-width="3.500" stroke-linejoin="round"/><path d="M92 184c0-16 8-20 24-22l22-20c4-4 10-5 16-5h48c8 0 14 3 19 8l18 17 28 5c9 2 13 8 13 17z" fill="#2b1926"/><path d="M150 146h22v17h-40zM180 146h22c5 0 8 2 11 5l12 12h-45z" fill="#b9adf0"/><circle cx="130" cy="184" r="17" fill="#fffaf8" stroke="#2b1926" stroke-width="7"/><circle cx="238" cy="184" r="17" fill="#fffaf8" stroke="#2b1926" stroke-width="7"/>'],
+['Billets de train','Train tickets','IIT Sfax, équipe de 3, 2024 – 2025','IIT Sfax, team of 3, 2024 – 2025','Réservation et paiement en ligne, billets PDF et espace administrateur pour les trajets, les utilisateurs et les paiements.','Online booking and payment, PDF tickets, and an admin area for routes, users and payments.','Java EE · JSP · JDBC · Oracle',
+'<rect width="340" height="210" fill="#f3a9b8"/><circle cx="270" cy="58" r="34" fill="#fbe0d6"/><path d="M0 150c60-46 110-40 170-14s110 10 170-20v94H0z" fill="#b04a66"/><path d="M0 176h340v34H0z" fill="#5c0c27"/><path d="M0 100h212c46 0 80 26 88 58 2 9-3 14-12 14H0z" fill="#fffaf8"/><path d="M0 146h298c4 8 4 26-10 26H0z" fill="#6656a8"/><path d="M224 110c26 4 44 16 54 32h-54z" fill="#2b1926"/><path d="M14 112h40v24H14zM68 112h40v24H68zM122 112h40v24h-40zM176 112h34v24h-34z" fill="#2b1926"/><path d="M0 186h340" stroke="#fbe0d6" stroke-width="3" stroke-dasharray="16 10"/>'],
+['Vie étudiante IIT','IIT student life','Projet de fin d’année, avril – mai 2025','Year-end project, April – May 2025','Une application web pour les étudiants : emplois du temps, documents et notifications automatiques.','A web app for students: timetables, documents and automatic notifications.','React · Laravel',
+'<rect width="340" height="210" fill="#e6d3e6"/><rect x="66" y="40" width="208" height="170" rx="14" fill="#fffaf8"/><path d="M80 40h180a14 14 0 0 1 14 14v20H66V54a14 14 0 0 1 14-14z" fill="#7a1435"/><g fill="#eae1f2"><rect x="82" y="90" width="40" height="30" rx="5"/><rect x="130" y="90" width="40" height="30" rx="5"/><rect x="178" y="90" width="40" height="30" rx="5"/><rect x="82" y="128" width="40" height="30" rx="5"/><rect x="178" y="128" width="40" height="30" rx="5"/><rect x="130" y="166" width="40" height="30" rx="5"/></g><rect x="226" y="90" width="34" height="68" rx="5" fill="#6656a8"/><rect x="130" y="128" width="40" height="30" rx="5" fill="#b04a66"/><rect x="82" y="166" width="40" height="30" rx="5" fill="#f3a9b8"/><circle cx="276" cy="44" r="20" fill="#e0a64a"/><path d="M267 50h18l-3-5v-6a6 6 0 0 0-12 0v6z" fill="#2b1926"/>']];
+
+/* Compétences : [symbole, nom, catégorie, où (fr), où (en)] */
+const C=[['Tout','All'],['Backend','Backend'],['Frontend','Frontend'],['Données','Data'],['Livraison','Delivery'],['IA','AI']];
+const S=[
+['Ja','Java',0,'Mon langage principal, du projet Java EE aux microservices.','My main language, from Java EE to microservices.'],
+['Sb','Spring Boot',0,'API REST chez Clinisys, microservices chez I_WAY.','REST API at Clinisys, microservices at I_WAY.'],
+['Je','Java EE',0,'Servlets, JSP et DAO dans l’application de billets de train.','Servlets, JSP and DAO in the train ticket app.'],
+['Hb','JPA / Hibernate',0,'La couche de persistance avec Spring Data.','The persistence layer with Spring Data.'],
+['Py','Python',0,'Certifiée Certiport. Utilisé chez KPIT et I_WAY.','Certiport certified. Used at KPIT and I_WAY.'],
+['Fa','FastAPI',0,'Les services IA du jumeau numérique.','The digital twin’s AI services.'],
+['An','Angular',1,'L’interface de gestion des visiteurs chez Clinisys.','The visitor management interface at Clinisys.'],
+['Re','React',1,'Jumeau numérique, Portail Fournisseurs, Institut Physio.','Digital twin, supplier portal, Institut Physio.'],
+['Nx','Next.js',1,'Deux applications complètes, avec Server Actions.','Two complete applications, with Server Actions.'],
+['Ts','TypeScript',1,'Sur tous mes projets React et Angular récents.','On all my recent React and Angular projects.'],
+['Pg','PostgreSQL',2,'Portail Fournisseurs et jumeau numérique.','Supplier portal and digital twin.'],
+['Or','Oracle',2,'SQL et JDBC pour les billets de train.','SQL and JDBC for the train tickets.'],
+['Ss','SQL Server',2,'La base de l’application Clinisys.','The Clinisys application’s database.'],
+['Pr','Prisma · Drizzle',2,'Schémas typés et migrations de mes projets Next.js.','Typed schemas and migrations in my Next.js projects.'],
+['Kf','Kafka',3,'Les échanges entre services du jumeau numérique.','Messaging between the digital twin’s services.'],
+['Dk','Docker',3,'Le déploiement des microservices chez I_WAY.','Microservice deployment at I_WAY.'],
+['Ci','Git · CI/CD',3,'GitLab, GitHub Actions et déploiement sur Vercel.','GitLab, GitHub Actions and Vercel deployment.'],
+['Tu','JUnit · Playwright',3,'Tests unitaires, d’intégration et parcours de bout en bout.','Unit, integration and end-to-end tests.'],
+['Rg','RAG',4,'Le chatbot qui interroge un bâtiment en langage naturel.','The chatbot that queries a building in plain language.'],
+['Mi','Mistral AI',4,'Le modèle derrière l’assistant du jumeau numérique.','The model behind the digital twin’s assistant.']];
+let cat=0,cur=1;
+const det=()=>{const s=S[cur];$('det').className='det k'+s[2];$('det').innerHTML=`<b>${s[0]}</b><h3>${s[1]}</h3><p>${t(s[3],s[4])}</p>`;document.querySelectorAll('#gr button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===cur))};
+const grid=()=>{$('fil').innerHTML=C.map((c,i)=>`<button data-c="${i}" aria-pressed="${i===cat}">${t(...c)}</button>`).join('');
+$('gr').innerHTML=S.map((s,i)=>cat&&s[2]!==cat-1?'':`<button class="k${s[2]}" data-i="${i}"><b>${s[0]}</b><span>${s[1]}</span></button>`).join('');det()};
+$('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=+b.dataset.c;if(cat&&S[cur][2]!==cat-1)cur=S.findIndex(s=>s[2]===cat-1);grid();$('fil').children[cat].focus()};
+$('gr').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;det()}};
+$('gr').onpointerover=e=>{const b=e.target.closest('button');if(b&&e.pointerType==='mouse'&&+b.dataset.i!==cur){cur=+b.dataset.i;det()}};
+
+/* Lien magique : même règle que dans le portail */
+let own=null,ref=false,seen=[0,0];
+const link=()=>{[0,1].forEach(i=>{const d=$('d'+i),p=d.querySelector('p'),ok=seen[i]&&own===i,no=seen[i]&&own!==i;d.className='dev'+(ok?' ok':no?' no':'');
+p.textContent=ok?t('Accès ouvert. Cet appareil détient le lien.','Access granted. This device owns the link.'):no?t('Lien bloqué pour votre sécurité.','Link blocked for your security.'):t('N’a pas encore ouvert le lien.','Has not opened the link yet.')});
+$('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé au détenteur','forwarding detected, owner only'):own===null?t('envoyé, jamais ouvert','sent, never opened'):t('actif','active'))};
+[0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
+$('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
+
+/* Terminal */
+const cmds=()=>({
+[t('aide','help')]:t('projets   ce que j’ai construit\nstack     mes outils\ncontact   où m’écrire\njava      un peu de code','projects  what I have built\nstack     my tools\ncontact   where to write\njava      a bit of code'),
+[t('projets','projects')]:'Portail Fournisseurs\nCentre Institut Physio\n'+t('Jumeau numérique (I_WAY)\n','Digital twin (I_WAY)\n')+P.map(p=>t(p[0],p[1])).join('\n'),
+stack:S.map(s=>s[1]).join(', '),
+contact:'kessentini1928@gmail.com\ngithub.com/sabrine1kessentini',
+java:'record Engineer(String name, boolean curious) {}\n\nvar sabrine = new Engineer("Sabrine", true);\nassert sabrine.curious();\n\nBUILD SUCCESS',
+'sudo hire sabrine':t('Autorisation accordée. Étape suivante : la section Contact, juste en dessous.','Permission granted. Next step: the Contact section, just below.')});
+const say=(c,o)=>{const i=document.createElement('i');i.textContent='$ '+c+'\n';$('out').append(i,o+'\n\n');$('out').scrollTop=1e6};
+const run=c=>{c=c.trim().toLowerCase();if(!c)return;if(c==='clear'){$('out').textContent='';return}const k=cmds();say(c,Object.hasOwn(k,c)?k[c]:t('Commande inconnue. Essayez « aide ».','Unknown command. Try “help”.'))};
+$('tf').onsubmit=e=>{e.preventDefault();run($('cmd').value);$('cmd').value=''};
+$('qk').onclick=e=>{const b=e.target.closest('button');if(b)run(b.textContent)};
+
+/* Carrousel, badge, copie */
+const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
+$('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mv(d)}};
+$('flip').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
+$('cp1').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kessentini1928@gmail.com');b.textContent=t('Adresse copiée','Address copied')}catch{b.textContent='kessentini1928@gmail.com'}};
+
+const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
+st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
+car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
+grid();link();$('out').textContent='';$('qk').innerHTML=Object.keys(cmds()).filter(k=>k!==t('aide','help')).map(k=>`<button>${k}</button>`).join('');$('cmd').placeholder=t('aide','help');run(t('aide','help'))};
+$('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
+draw();
+
+/* Section active dans le menu */
+const links=[...document.querySelectorAll('nav a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
+links.forEach(a=>io.observe(document.querySelector(a.hash)));
+/* Le bouton CV apparaît quand assets/CV.pdf est présent à côté de la page */
+fetch('assets/CV.pdf',{method:'HEAD'}).then(r=>{if(r.ok&&/pdf/.test(r.headers.get('content-type')))$('cv').hidden=false}).catch(()=>{});
+}
+</script>
+</body>
+</html>
