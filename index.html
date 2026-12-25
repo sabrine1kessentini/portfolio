@@ -296,7 +296,7 @@ footer a{padding:10px 0}
   <div class="cg"><h2><span data-en="Got a problem">Un problème</span><em class="s" data-en="to solve?">à résoudre&nbsp;?</em></h2>
     <svg class="spin" viewBox="0 0 160 160" aria-hidden="true"><path id="cp" d="M80 80m-62 0a62 62 0 1 1 124 0a62 62 0 1 1-124 0" fill="none"/><text><textPath href="#cp" textLength="384">SAY HELLO · HELLO WORLD · </textPath></text><path d="M80 58v44M58 80h44M64.500 64.500l31 31M95.500 64.500l-31 31" stroke="#6656a8" stroke-width="4" stroke-linecap="round"/></svg></div>
   <p class="lead" style="margin-top:22px;font-size:19px" data-en="A position, a project, a question about the code: write to me, I’ll reply.">Un poste, un projet, une question sur le code : écrivez-moi, je vous réponds.</p>
-  <div class="cb"><a class="btn" href="mailto:kessentini1928@gmail.com"><span>kessentini1928@gmail.com</span><span>→</span></a>
+  <div class="cb"><a class="btn" id="ml" href="mailto:kessentini1928@gmail.com"><span>kessentini1928@gmail.com</span><span>→</span></a>
     <button class="btn g" id="cp1" data-en="Copy the address">Copier l’adresse</button>
     <a class="btn g" href="https://github.com/sabrine1kessentini" target="_blank" rel="noopener"><span>GitHub</span><span>↗</span></a></div>
   <footer><span>© 2026 Sabrine Kessentini</span><a href="#top" data-en="Back to top ↑">Haut de page ↑</a></footer>
@@ -381,6 +381,7 @@ const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth
 $('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mv(d)}};
 $('flip').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
 $('cp1').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kessentini1928@gmail.com');b.textContent=t('Adresse copiée','Address copied')}catch{b.textContent='kessentini1928@gmail.com'}};
+$('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kessentini1928@gmail.com','_blank','noopener')}};
 
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
