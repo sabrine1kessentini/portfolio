@@ -257,7 +257,7 @@ dl{margin:34px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-
   </div>
   <div class="cf">
     <p data-en="The comfort agent reads temperature, humidity, CO₂, light and occupancy for each room, scores comfort from 0 to 100 and checks upcoming bookings and the weather. Mistral then decides what to do (heat ahead of a class, boost ventilation, switch off an empty room) and writes down why, so every action can be audited.">L’agent confort lit, pour chaque salle, température, humidité, CO₂, luminosité et occupation, calcule un score de confort sur 100 et tient compte des réservations à venir et de la météo. Mistral décide ensuite quoi faire (préchauffer avant un cours, renforcer la ventilation, éteindre une salle vide) et écrit pourquoi, pour que chaque action puisse être vérifiée.</p>
-    <figure class="dm"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" autoplay muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video><figcaption><span data-en="3D view of the rooms, the comfort map, the AI’s explanation and the operator chat.">Vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</span> <a href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener" data-en="Watch the full demo (3 min 30) ↗">Voir la démo complète (3 min 30) ↗</a></figcaption></figure>
+    <figure class="dm"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video><figcaption><span data-en="3D view of the rooms, the comfort map, the AI’s explanation and the operator chat.">Vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</span> <a href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener" data-en="Watch the full demo (3 min 30) ↗">Voir la démo complète (3 min 30) ↗</a></figcaption></figure>
   </div>
   <p class="m" style="color:#eec5cd;margin-top:26px" data-en="Everything runs in Docker containers.">L’ensemble tourne dans des conteneurs Docker.</p>
 </div></section>
@@ -387,7 +387,7 @@ $('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={
 $('flip').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
 $('cp1').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kessentini1928@gmail.com');b.textContent=t('Adresse copiée','Address copied')}catch{b.textContent='kessentini1928@gmail.com'}};
 $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kessentini1928@gmail.com','_blank','noopener')}};
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.querySelector('.dm video');v.removeAttribute('autoplay');v.pause();v.controls=true}
+{const v=document.querySelector('.dm video');if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.controls=true;else new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.5}).observe(v)}
 
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
