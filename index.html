@@ -242,7 +242,7 @@ dl{margin:34px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-
 .flow{display:grid;grid-template-columns:1fr 34px .8fr 34px 1.25fr 34px 1fr;align-items:center;margin-top:46px}
 .col{display:grid;gap:12px}.nd{border-radius:16px;padding:18px;background:#ffffff14;border:1px solid #ffffff2b}.nd b{display:block;font-weight:600;font-size:18px;line-height:1.2}.nd span{font-size:15px;line-height:1.35;color:#eec5cd;display:block;margin-top:5px}
 .nd.k{background:#fbe0d6;color:#5c0c27;padding-block:46px;text-align:center}.nd.k b{font-size:28px;letter-spacing:-.03em}.nd.k span{color:#7a3b4c}
-.cf{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:44px}.cf>p{font-size:18px;line-height:1.55;color:#eec5cd}.dm{margin:0}.dm video{display:block;width:100%;aspect-ratio:1280/658;border-radius:18px;border:1px solid #ffffff2b;background:#2b1926;box-shadow:0 26px 60px #0006}.dm figcaption{margin-top:10px;font-size:14px;color:#eec5cd}@media(max-width:860px){.cf{grid-template-columns:minmax(0,1fr)}}
+.cf{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:44px}.cf>p{font-size:18px;line-height:1.55;color:#eec5cd}.dm{margin:0}.dm video{display:block;width:100%;aspect-ratio:1280/630;border-radius:18px;border:1px solid #ffffff2b;background:#2b1926;box-shadow:0 26px 60px #0006}.dm figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:#eec5cd}.dm figcaption a{color:#fbe0d6;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:860px){.cf{grid-template-columns:minmax(0,1fr)}}
 .ln{height:2px;background:repeating-linear-gradient(90deg,#f3a9b8 0 6px,#0000 6px 12px) 0 0/12px 2px;animation:dd .8s linear infinite}@keyframes dd{to{background-position:12px 0}}
 @media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr);gap:10px}.ln{height:26px;width:2px;margin:auto;background:repeating-linear-gradient(#f3a9b8 0 6px,#0000 6px 12px)}.nd.k{padding-block:22px}}
 </style>
@@ -257,7 +257,7 @@ dl{margin:34px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-
   </div>
   <div class="cf">
     <p data-en="The comfort agent reads temperature, humidity, CO₂, light and occupancy for each room, scores comfort from 0 to 100 and checks upcoming bookings and the weather. Mistral then decides what to do (heat ahead of a class, boost ventilation, switch off an empty room) and writes down why, so every action can be audited.">L’agent confort lit, pour chaque salle, température, humidité, CO₂, luminosité et occupation, calcule un score de confort sur 100 et tient compte des réservations à venir et de la météo. Mistral décide ensuite quoi faire (préchauffer avant un cours, renforcer la ventilation, éteindre une salle vide) et écrit pourquoi, pour que chaque action puisse être vérifiée.</p>
-    <figure class="dm"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" controls muted playsinline preload="none"></video><figcaption data-en="Demo: importing the BIM model, connecting the IoT sensors and mapping them to rooms.">Démo : import de la maquette BIM, connexion des capteurs IoT et association aux salles.</figcaption></figure>
+    <figure class="dm"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" autoplay muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video><figcaption><span data-en="3D view of the rooms, the comfort map, the AI’s explanation and the operator chat.">Vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</span> <a href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener" data-en="Watch the full demo (3 min 30) ↗">Voir la démo complète (3 min 30) ↗</a></figcaption></figure>
   </div>
   <p class="m" style="color:#eec5cd;margin-top:26px" data-en="Everything runs in Docker containers.">L’ensemble tourne dans des conteneurs Docker.</p>
 </div></section>
@@ -387,6 +387,7 @@ $('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={
 $('flip').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
 $('cp1').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kessentini1928@gmail.com');b.textContent=t('Adresse copiée','Address copied')}catch{b.textContent='kessentini1928@gmail.com'}};
 $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kessentini1928@gmail.com','_blank','noopener')}};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){const v=document.querySelector('.dm video');v.removeAttribute('autoplay');v.pause();v.controls=true}
 
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
