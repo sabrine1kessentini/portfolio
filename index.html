@@ -96,75 +96,39 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
 
 <style>
-#profil{padding-block:clamp(48px,6vw,80px)}
-.pa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,72px);margin-top:32px;align-items:start}
-.desk{margin-top:26px;padding:22px 22px 20px;border-radius:28px;background:linear-gradient(160deg,#fbe0d6,#f4e2ea);border:1px solid #fff;box-shadow:0 22px 50px #2b192622;transition:background .6s}
-.desk .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.desk .hr2{font:italic 400 30px/1.1 SKItalic,Georgia,serif;color:var(--rose)}
-#tidy{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer}
-.pp{list-style:none;position:relative;height:262px;margin:16px 0 0;padding:0}
-.pp li{position:absolute;left:var(--l);top:var(--t);width:var(--w);height:62px;transform:rotate(var(--r));border-radius:4px;background:var(--b);box-shadow:0 8px 18px #2b192626;transition:all .75s cubic-bezier(.3,1.2,.4,1) calc(var(--n)*70ms)}
-.pp span{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;font-size:15px;line-height:1.25;transition:opacity .35s,visibility .35s}
-.pp .a{font:500 14px/1.3 SKMono,monospace}.pp .z{opacity:0;visibility:hidden}.pp .z b{font-weight:600}.pp .z i{font-style:normal;color:#2f6146}
-.desk.ok .pp li{left:0;top:calc(var(--n)*53px);width:100%;height:46px;transform:none;border-radius:12px;background:#fffdfb;box-shadow:0 2px 6px #2b192612}
-.desk.ok .a{opacity:0;visibility:hidden}.desk.ok .z{opacity:1;visibility:visible}
-.cer{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0;padding:0}.cer li{display:flex;align-items:center;gap:12px;font-size:15px;line-height:1.3}
-.cer i{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:500 13px SKMono,monospace;color:#fff;background:var(--violet);outline:2px dashed var(--violet);outline-offset:3px;margin:5px}.cer li+li i{background:var(--rose);outline-color:var(--rose)}.cer b{display:block;font-weight:600;font-size:16px}.cer span{color:var(--soft)}
-@media(max-width:480px){.cer{grid-template-columns:minmax(0,1fr)}.desk{padding:18px 16px}.desk .hr2{font-size:26px}.pp .a{font-size:13px;padding:0 10px}}
-.pa .btn{margin-top:18px}
-dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}
-.twr{margin:0;border-radius:28px;padding:22px 22px 0;background:linear-gradient(170deg,#fff6f2,#e4dcf6);border:1px solid #fff;overflow:hidden;box-shadow:0 26px 60px #2b192622}
-.twr .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.twr h3{font-size:21px}
-#shake{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer}
-.say{min-height:1.4em;margin-top:6px}
-.bl{list-style:none;display:flex;flex-direction:column;align-items:center;padding:26px 0 0;margin:0}
-.pa .bl li{display:block;width:var(--w);margin-left:var(--x);padding:13px 14px;border:0;border-radius:10px;text-align:center;font-weight:600;font-size:16px;line-height:1.25;color:#fff;background:var(--b);box-shadow:inset 0 -5px #0000001f,inset 0 2px #ffffff40;transform-origin:50% 100%}
-.pa .bl li+li{margin-top:3px}
-.twr.in .bl li{animation:dr .55s cubic-bezier(.3,1.3,.5,1) calc(var(--n)*.16s) backwards}
-.twr.sh .bl li{animation:wo .9s ease-in-out}
-@keyframes dr{from{transform:translateY(-320px) rotate(-7deg);opacity:0}}
-@keyframes wo{15%{transform:translateX(calc(var(--n)*5px)) rotate(calc(var(--n)*.7deg))}40%{transform:translateX(calc(var(--n)*-4px)) rotate(calc(var(--n)*-.6deg))}65%{transform:translateX(calc(var(--n)*2px)) rotate(calc(var(--n)*.3deg))}85%{transform:translateX(calc(var(--n)*-1px))}}
-.gd{height:16px;margin:0 -22px;background:repeating-linear-gradient(135deg,#2b1926 0 8px,#6b5666 8px 16px)}
+#profil{padding-block:clamp(48px,6vw,84px)}
+.pa{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(34px,5vw,72px);align-items:center}
+#profil h2{font-size:clamp(36px,3.75vw,52px)}.pa .lead{margin-top:24px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}
+.ly{border-radius:30px;padding:clamp(18px,2.4vw,30px);background:linear-gradient(165deg,#fffaf8,#e9e2f8);border:1px solid #fff;box-shadow:0 26px 60px #2b192622}
+.ly .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.ly h3{font-size:22px}
+#ask{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer}#ask:disabled{opacity:.55;cursor:default}
+.iso{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;height:354px;margin-top:16px}
+.iso svg{width:100%;height:354px;overflow:visible}.sl{cursor:pointer;transition:transform .45s cubic-bezier(.3,1.4,.5,1),opacity .3s;opacity:.72}.sl.on{transform:translateY(-12px);opacity:1}
+.lb{display:grid;grid-template-rows:repeat(4,74px);padding-top:23px}
+.lb button{align-self:center;min-height:62px;padding:8px 12px;border:1px solid #0000;border-radius:14px;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:background .3s}.lb button:hover{background:#ffffff80}.lb button[aria-pressed=true]{background:#fff;border-color:var(--line);box-shadow:0 8px 20px #2b192614}
+.lb b{display:block;font-weight:600;font-size:17px;line-height:1.25}.lb span{display:block;font:500 12px/1.35 SKMono,monospace;color:var(--soft)}
+.ex{margin-top:14px;padding:16px 18px;border-radius:16px;background:#fff;min-height:112px}.ex p:first-child{font-weight:600;line-height:1.4}.ex p+p{margin-top:6px;font-size:15px;line-height:1.45;color:var(--soft)}
 @media(max-width:860px){.pa{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.cta .btn{flex:1 1 100%}.iso{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px}.lb button{padding:8px}.ex{min-height:150px}.ly .top{flex-wrap:wrap}}
 </style>
 <section id="profil"><div class="w">
-  <h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2>
   <div class="pa">
     <div>
-      <p class="lead" data-en="I’m Sabrine, a software engineer. My home ground is Java and Spring Boot, with Angular or React in front. What I like most is the moment a business rule becomes code.">Je suis Sabrine, ingénieure en génie logiciel. Mon terrain, c’est Java et Spring Boot, avec Angular ou React devant. Ce que je préfère, c’est le moment où une règle métier devient du code.</p>
-      <div class="desk" id="desk">
-        <div class="top"><p class="hr2" id="hh" aria-live="polite"></p><button id="tidy"></button></div>
-        <ul class="pp">
-          <li style="--l:0%;--t:6px;--w:56%;--r:-5deg;--b:#fffdfb;--n:0"><span class="a" data-en="RE: RE: RE: order ??">RE: RE: RE: commande ??</span><span class="z"><b data-en="Order">Commande</b><i data-en="confirmed ✓">confirmée ✓</i></span></li>
-          <li style="--l:47%;--t:34px;--w:52%;--r:4deg;--b:#dcefe2;--n:1"><span class="a" data-en="schedule_v7 FINAL(2).xlsx">planning_v7 FINAL(2).xlsx</span><span class="z"><b data-en="Schedule">Planning</b><i data-en="up to date ✓">à jour ✓</i></span></li>
-          <li style="--l:5%;--t:92px;--w:46%;--r:3deg;--b:#fff0b8;--n:2"><span class="a" data-en="3 missed calls">3 appels manqués</span><span class="z"><b data-en="Appointment">Rendez-vous</b><i data-en="requested online ✓">demandé en ligne ✓</i></span></li>
-          <li style="--l:42%;--t:134px;--w:56%;--r:-4deg;--b:#e6e0f6;--n:3"><span class="a" data-en="Who has the right version?">Qui a la bonne version ?</span><span class="z"><b data-en="Documents">Documents</b><i data-en="in one place ✓">au même endroit ✓</i></span></li>
-          <li style="--l:4%;--t:186px;--w:54%;--r:-2deg;--b:#fbc9cf;--n:4"><span class="a" data-en="Remember to follow up!!!">Penser à relancer !!!</span><span class="z"><b data-en="Reminder">Relance</b><i data-en="sent by itself ✓">partie toute seule ✓</i></span></li>
-        </ul>
-      </div>
-      <ul class="cer" aria-label="Certifications">
-        <li><i>2024</i><div><b>Python</b><span data-en="Certiport certification">Certification Certiport</span></div></li>
-        <li><i>2023</i><div><b>CCNAv7</b><span>Cisco Networking Academy</span></div></li>
-      </ul>
-      <a class="btn" id="cv" href="assets/CV.pdf" download hidden><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a>
-    </div>
-    <div>
+      <h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2>
+      <p class="lead" data-en="I’m Sabrine, a full stack and AI engineer. I build the whole application, from the screen people use to the data that supports it, with AI where it truly helps.">Je suis Sabrine, ingénieure full stack et IA. Je construis l’application entière, de l’écran que l’on utilise aux données qui la portent, avec de l’IA là où elle aide vraiment.</p>
+      <div class="cta"><a class="btn" id="cv" href="assets/CV-Sabrine-Kessentini-FR.pdf" download><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a><a class="btn g" href="#projets"><span data-en="See my projects">Voir mes projets</span><span>→</span></a></div>
       <dl>
         <div><dt data-en="Based in">Basée à</dt><dd data-en="Sfax, Tunisia">Sfax, Tunisie</dd></div>
         <div><dt data-en="Languages">Langues</dt><dd data-en="Arabic, French B2, English B2, German A2">Arabe, français B2, anglais B2, allemand A2</dd></div>
+        <div><dt>Certifications</dt><dd>Python (Certiport), CCNAv7 (Cisco)</dd></div>
         <div><dt data-en="Status">Statut</dt><dd data-en="Open to opportunities">Ouverte aux opportunités</dd></div>
       </dl>
-      <div class="twr" id="twr">
-        <div class="top"><h3 data-en="How I build">Ma façon de construire</h3><button id="shake" data-en="Shake the tower">Secouer la tour</button></div>
-        <p class="m say" id="say" aria-live="polite"></p>
-        <ul class="bl">
-          <li style="--w:78%;--x:6px;--b:#b04a66;--n:4" data-en="Test the production build">Tester la version de production</li>
-          <li style="--w:84%;--x:-14px;--b:#6656a8;--n:3" data-en="Use AI to go fast, review everything">Aller vite avec l’IA, tout relire</li>
-          <li style="--w:80%;--x:16px;--b:#a4452f;--n:2" data-en="Read the logs before guessing">Lire les logs avant de deviner</li>
-          <li style="--w:90%;--x:-6px;--b:#93426a;--n:1" data-en="Put the rule in the database">Mettre la règle en base</li>
-          <li style="--w:100%;--x:0px;--b:#7a1435;--n:0" data-en="Start from the people who will use it">Partir des personnes qui vont s’en servir</li>
-        </ul>
-        <div class="gd"></div>
-      </div>
+    </div>
+    <div class="ly" id="ly">
+      <div class="top"><h3 data-en="Four layers, one whole">Quatre couches, un tout</h3><button id="ask" data-en="Follow a question">Suivre une question</button></div>
+      <div class="iso"><svg viewBox="0 0 280 354" preserveAspectRatio="none" aria-hidden="true"><g class="sl" data-i="3"><path d="M10 282l130 50v18l-130-50z" fill="#c492ab"/><path d="M270 282l-130 50v18l130-50z" fill="#a97690"/><path d="M140 232l130 50-130 50L10 282z" fill="#ecc9da"/><path d="M140 246l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="sl" data-i="2"><path d="M10 208l130 50v18l-130-50z" fill="#6c0f2e"/><path d="M270 208l-130 50v18l130-50z" fill="#520a22"/><path d="M140 158l130 50-130 50L10 208z" fill="#9c2a4e"/><path d="M140 172l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="sl" data-i="1"><path d="M10 134l130 50v18l-130-50z" fill="#9184cc"/><path d="M270 134l-130 50v18l130-50z" fill="#7769b4"/><path d="M140 84l130 50-130 50L10 134z" fill="#c9bdf0"/><path d="M140 98l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="sl" data-i="0"><path d="M10 60l130 50v18l-130-50z" fill="#d99a8c"/><path d="M270 60l-130 50v18l130-50z" fill="#c27f72"/><path d="M140 10l130 50-130 50L10 60z" fill="#f6cfc4"/><path d="M140 24l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g></svg><div class="lb" id="lb"><button data-i="0"><b data-en="Interface">Interface</b><span>React · Angular · Next.js</span></button><button data-i="1"><b data-en="API">API</b><span>Java · Spring Boot · Kafka</span></button><button data-i="2"><b data-en="AI">IA</b><span>Python · FastAPI · Mistral AI</span></button><button data-i="3"><b data-en="Data">Données</b><span>PostgreSQL · SQL Server</span></button></div></div>
+      <div class="ex" id="ex" aria-live="polite"><p></p><p></p></div>
     </div>
   </div>
 </div></section>
@@ -374,15 +338,22 @@ $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
-/* Le bureau du lundi : du désordre à l’application */
-let ok=false;
-const desk=()=>{$('desk').classList.toggle('ok',ok);$('hh').textContent=ok?t('Lundi, 9 h 03.','Monday, 9:03.'):t('Lundi, 8 h 57.','Monday, 8:57.');$('tidy').textContent=ok?t('Revenir en arrière','Go back'):t('Mettre de l’ordre','Tidy up')};
-$('tidy').onclick=()=>{ok=!ok;desk()};
-
-/* La tour : les blocs tombent à l’arrivée, vacillent, mais tiennent debout */
-{const w=$('twr'),go=c=>{w.classList.remove('in','sh');void w.offsetWidth;w.classList.add(c)};let n=0;
-new IntersectionObserver(([e],o)=>{if(e.isIntersecting){go('in');o.disconnect()}},{threshold:.35}).observe(w);
-$('shake').onclick=()=>{go('sh');const m=[t('Toujours debout.','Still standing.'),t('Même pas une fissure.','Not even a crack.'),t('Les fondations sont bonnes.','The foundations are solid.')];$('say').textContent=m[n++%3]}}
+/* Les quatre couches : explorer, ou suivre une question de l’écran aux données */
+const LY=[
+[['Des écrans clairs, pensés pour ceux qui les utilisent.','Clear screens, designed for the people who use them.'],['Vue 3D du jumeau numérique, Portail Fournisseurs, Institut Physio.','Digital twin 3D view, supplier portal, Institut Physio.']],
+[['Les règles métier : qui a le droit, quand, et sinon quoi.','The business rules: who may, when, and what if not.'],['Microservices chez I_WAY, API REST chez Clinisys.','Microservices at I_WAY, REST API at Clinisys.']],
+[['Une IA qui part des vraies données et explique ses choix.','AI that starts from real data and explains its choices.'],['Chatbot RAG, prédiction d’énergie et agent confort du jumeau numérique.','RAG chatbot, energy forecasting and comfort agent of the digital twin.']],
+[['La fondation : si elle est solide, le reste tient.','The foundation: when it is solid, the rest stands.'],['Commandes et documents du Portail Fournisseurs, visiteurs de clinique.','Supplier portal orders and documents, clinic visitors.']]];
+const QS=[[0,['« Quelle salle consomme trop ? »','“Which room is using too much?”'],['1/5 · La question est posée dans le chat.','1/5 · The question is typed in the chat.']],
+[1,['La demande passe par l’API.','The request goes through the API.'],['2/5 · Elle est transmise au bon service.','2/5 · It is passed to the right service.']],
+[2,['L’IA comprend ce qui est demandé.','The AI understands what is being asked.'],['3/5 · Elle sait quelles informations chercher.','3/5 · It knows which information to look for.']],
+[3,['Les données du bâtiment sont consultées.','The building’s data is looked up.'],['4/5 · La réponse s’appuie sur elles.','4/5 · The answer is based on it.']],
+[0,['La réponse s’affiche, en langage clair.','The answer appears, in plain language.'],['5/5 · Toutes les couches ont travaillé ensemble.','5/5 · Every layer worked together.']]];
+let lay=0,qt=0;
+const show=(i,a,b)=>{lay=i;document.querySelectorAll('.sl').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));document.querySelectorAll('#lb button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.i===i));const p=$('ex').children;p[0].textContent=t(...a);p[1].textContent=t(...b)};
+const layer=i=>{clearTimeout(qt);$('ask').disabled=false;show(i,...LY[i])};
+$('ly').onclick=e=>{const g=e.target.closest('.sl,#lb button');if(g)layer(+g.dataset.i)};
+$('ask').onclick=()=>{$('ask').disabled=true;let n=0;const step=()=>{show(...QS[n++]);if(n<QS.length)qt=setTimeout(step,2300);else $('ask').disabled=false};step()};
 
 /* Carrousel, copie */
 const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
@@ -394,15 +365,13 @@ $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
 car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
-grid();link();desk();$('say').textContent=t('Allez-y, essayez de la faire tomber.','Go on, try to knock it over.');};
+grid();link();layer(lay);$('cv').href=`assets/CV-Sabrine-Kessentini-${L==='fr'?'FR':'EN'}.pdf`;};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
 
 /* Section active dans le menu */
 const links=[...document.querySelectorAll('nav a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50%'});
 links.forEach(a=>io.observe(document.querySelector(a.hash)));
-/* Le bouton CV apparaît quand assets/CV.pdf est présent à côté de la page */
-fetch('assets/CV.pdf',{method:'HEAD'}).then(r=>{if(r.ok&&/pdf/.test(r.headers.get('content-type')))$('cv').hidden=false}).catch(()=>{});
 }
 </script>
 </body>
