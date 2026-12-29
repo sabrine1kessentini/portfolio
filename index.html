@@ -101,25 +101,31 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 ol{list-style:none;margin:0;padding:0}ol li{display:grid;grid-template-columns:84px 1fr;gap:16px;padding:11px 0;border-top:1px solid var(--line)}ol li>span{font:italic 400 23px/1.15 SKItalic,Georgia,serif;color:var(--rose)}ol b{font-weight:600;line-height:1.3;display:block}ol p{color:var(--soft);font-size:15px;line-height:1.4}
 #parcours{margin-top:24px}.pa .btn{margin-top:18px}
 dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}
-.term{border-radius:22px;background:#2b1926;color:#f6dfe5;padding:18px;font:400 14px/1.55 SKMono,monospace;box-shadow:0 26px 60px #2b192638}
-#out{height:172px;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}#out i{font-style:normal;color:#f3a9b8}
-.term form{display:flex;gap:10px;align-items:center;border-top:1px solid #ffffff22;padding-top:8px;margin-top:10px}.term input{flex:1;min-height:44px;background:none;border:0;color:inherit;font:16px SKMono,monospace}.term input::placeholder{color:#b795a5}
-.qk{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}.qk button{min-height:44px;padding:0 12px;border-radius:10px;border:0;background:#ffffff17;color:#f6dfe5;font:500 14px SKMono,monospace;cursor:pointer}
+.twr{margin:0;border-radius:28px;padding:22px 22px 0;background:linear-gradient(170deg,#fff6f2,#e4dcf6);border:1px solid #fff;overflow:hidden;box-shadow:0 26px 60px #2b192622}
+.twr .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.twr h3{font-size:21px}
+#shake{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer}
+.say{min-height:1.4em;margin-top:6px}
+.bl{list-style:none;display:flex;flex-direction:column;align-items:center;padding:26px 0 0;margin:0}
+.pa .bl li{display:block;width:var(--w);margin-left:var(--x);padding:13px 14px;border:0;border-radius:10px;text-align:center;font-weight:600;font-size:16px;line-height:1.25;color:#fff;background:var(--b);box-shadow:inset 0 -5px #0000001f,inset 0 2px #ffffff40;transform-origin:50% 100%}
+.pa .bl li+li{margin-top:3px}
+.twr.in .bl li{animation:dr .55s cubic-bezier(.3,1.3,.5,1) calc(var(--n)*.16s) backwards}
+.twr.sh .bl li{animation:wo .9s ease-in-out}
+@keyframes dr{from{transform:translateY(-320px) rotate(-7deg);opacity:0}}
+@keyframes wo{15%{transform:translateX(calc(var(--n)*5px)) rotate(calc(var(--n)*.7deg))}40%{transform:translateX(calc(var(--n)*-4px)) rotate(calc(var(--n)*-.6deg))}65%{transform:translateX(calc(var(--n)*2px)) rotate(calc(var(--n)*.3deg))}85%{transform:translateX(calc(var(--n)*-1px))}}
+.gd{height:16px;margin:0 -22px;background:repeating-linear-gradient(135deg,#2b1926 0 8px,#6b5666 8px 16px)}
 @media(max-width:860px){.pa{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="profil"><div class="w">
   <h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2>
   <div class="pa">
     <div>
-      <p class="lead" data-en="I’m Sabrine, a software engineer trained at IIT Sfax. My home ground is Java and Spring Boot, with Angular or React in front. What I like most is the moment a business rule becomes code.">Je suis Sabrine, ingénieure en génie logiciel formée à l’IIT de Sfax. Mon terrain, c’est Java et Spring Boot, avec Angular ou React devant. Ce que je préfère, c’est le moment où une règle métier devient du code.</p>
+      <p class="lead" data-en="I’m Sabrine, a software engineer. My home ground is Java and Spring Boot, with Angular or React in front. What I like most is the moment a business rule becomes code.">Je suis Sabrine, ingénieure en génie logiciel. Mon terrain, c’est Java et Spring Boot, avec Angular ou React devant. Ce que je préfère, c’est le moment où une règle métier devient du code.</p>
       <ol id="parcours">
-        <li><span>2026</span><div><b data-en="Engineering degree, IIT Sfax">Diplôme d’ingénieur, IIT Sfax</b><p data-en="Software engineering and business intelligence">Génie logiciel et informatique décisionnelle</p></div></li>
         <li><span>2026</span><div><b data-en="Final-year project, I_WAY">Projet de fin d’études, I_WAY</b><p data-en="Digital twin in microservices">Jumeau numérique en microservices</p></div></li>
         <li><span>2025</span><div><b data-en="Summer internship, KPIT Technologies">Stage d’été, KPIT Technologies</b><p data-en="Automotive trace analysis">Analyse de traces automobiles</p></div></li>
         <li><span>2024</span><div><b data-en="Summer internship, Clinisys">Stage d’été, Clinisys</b><p data-en="Clinic visitor management">Gestion des visiteurs de clinique</p></div></li>
-        <li><span>2021–24</span><div><b data-en="Foundations and certifications">Bases et certifications</b><p data-en="Baccalaureate with honours (Bien), preparatory classes, CCNAv7, Python (Certiport)">Bac mention Bien, cycle préparatoire, CCNAv7, Python (Certiport)</p></div></li>
       </ol>
-      <a class="btn g" id="cv" href="assets/CV.pdf" download hidden><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a>
+      <a class="btn" id="cv" href="assets/CV.pdf" download hidden><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a>
     </div>
     <div>
       <dl>
@@ -127,9 +133,18 @@ dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;pa
         <div><dt data-en="Languages">Langues</dt><dd data-en="Arabic, French B2, English B2, German A2">Arabe, français B2, anglais B2, allemand A2</dd></div>
         <div><dt data-en="Status">Statut</dt><dd data-en="Open to opportunities">Ouverte aux opportunités</dd></div>
       </dl>
-      <div class="term"><div id="out" aria-live="polite" tabindex="0"></div>
-        <div class="qk" id="qk"></div>
-        <form id="tf"><label for="cmd">sabrine:~$</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="aide"></form></div>
+      <div class="twr" id="twr">
+        <div class="top"><h3 data-en="How I build">Ma façon de construire</h3><button id="shake" data-en="Shake the tower">Secouer la tour</button></div>
+        <p class="m say" id="say" aria-live="polite"></p>
+        <ul class="bl">
+          <li style="--w:78%;--x:6px;--b:#b04a66;--n:4" data-en="Test the production build">Tester la version de production</li>
+          <li style="--w:84%;--x:-14px;--b:#6656a8;--n:3" data-en="Use AI to go fast, review everything">Aller vite avec l’IA, tout relire</li>
+          <li style="--w:80%;--x:16px;--b:#a4452f;--n:2" data-en="Read the logs before guessing">Lire les logs avant de deviner</li>
+          <li style="--w:90%;--x:-6px;--b:#93426a;--n:1" data-en="Put the rule in the database">Mettre la règle en base</li>
+          <li style="--w:100%;--x:0px;--b:#7a1435;--n:0" data-en="Start from the people who will use it">Partir des personnes qui vont s’en servir</li>
+        </ul>
+        <div class="gd"></div>
+      </div>
     </div>
   </div>
 </div></section>
@@ -339,19 +354,10 @@ $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
-/* Terminal */
-const cmds=()=>({
-[t('aide','help')]:t('projets   ce que j’ai construit\nstack     mes outils\nmethode   ma façon de faire\ncontact   où m’écrire\njava      un peu de code','projects  what I have built\nstack     my tools\nmethod    how I work\ncontact   where to write\njava      a bit of code'),
-[t('projets','projects')]:t('Jumeau numérique (I_WAY)\n','Digital twin (I_WAY)\n')+'Portail Fournisseurs\nCentre Institut Physio\n'+P.map(p=>t(p[0],p[1])).join('\n'),
-stack:S.map(s=>s[1]).join(', '),
-[t('methode','method')]:t('Partir des personnes qui vont s’en servir\nMettre la règle en base, pas seulement à l’écran\nLire les logs avant de deviner\nAller vite avec l’IA, tout relire\nTester la version de production','Start from the people who will use it\nPut the rule in the database, not only on screen\nRead the logs before guessing\nUse AI to go fast, review everything\nTest the production build'),
-contact:'kessentini1928@gmail.com\ngithub.com/sabrine1kessentini',
-java:'record Engineer(String name, boolean curious) {}\n\nvar sabrine = new Engineer("Sabrine", true);\nassert sabrine.curious();\n\nBUILD SUCCESS',
-'sudo hire sabrine':t('Autorisation accordée. Étape suivante : la section Contact, en bas de la page.','Permission granted. Next step: the Contact section, at the bottom of the page.')});
-const say=(c,o)=>{const i=document.createElement('i');i.textContent='$ '+c+'\n';$('out').append(i,o+'\n\n');$('out').scrollTop=1e6};
-const run=c=>{c=c.trim().toLowerCase();if(!c)return;if(c==='clear'){$('out').textContent='';return}const k=cmds();say(c,Object.hasOwn(k,c)?k[c]:t('Commande inconnue. Essayez « aide ».','Unknown command. Try “help”.'))};
-$('tf').onsubmit=e=>{e.preventDefault();run($('cmd').value);$('cmd').value=''};
-$('qk').onclick=e=>{const b=e.target.closest('button');if(b)run(b.textContent)};
+/* La tour : les blocs tombent à l’arrivée, vacillent, mais tiennent debout */
+{const w=$('twr'),go=c=>{w.classList.remove('in','sh');void w.offsetWidth;w.classList.add(c)};let n=0;
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){go('in');o.disconnect()}},{threshold:.35}).observe(w);
+$('shake').onclick=()=>{go('sh');const m=[t('Toujours debout.','Still standing.'),t('Même pas une fissure.','Not even a crack.'),t('Les fondations sont bonnes.','The foundations are solid.')];$('say').textContent=m[n++%3]}}
 
 /* Carrousel, copie */
 const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
@@ -363,7 +369,7 @@ $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
 car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
-grid();link();$('out').textContent='';$('qk').innerHTML=Object.keys(cmds()).filter(k=>k!==t('aide','help')).map(k=>`<button>${k}</button>`).join('');$('cmd').placeholder=t('aide','help');run(t('aide','help'))};
+grid();link();$('say').textContent=t('Allez-y, essayez de la faire tomber.','Go on, try to knock it over.');};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
 
