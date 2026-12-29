@@ -340,14 +340,14 @@ $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
 /* Les quatre couches : explorer, ou suivre une question de l’écran aux données */
 const LY=[
-[['Des écrans clairs, pensés pour ceux qui les utilisent.','Clear screens, designed for the people who use them.'],['Vue 3D du jumeau numérique, Portail Fournisseurs, Institut Physio.','Digital twin 3D view, supplier portal, Institut Physio.']],
-[['Les règles métier : qui a le droit, quand, et sinon quoi.','The business rules: who may, when, and what if not.'],['Microservices chez I_WAY, API REST chez Clinisys.','Microservices at I_WAY, REST API at Clinisys.']],
-[['Une IA qui part des vraies données et explique ses choix.','AI that starts from real data and explains its choices.'],['Chatbot RAG, prédiction d’énergie et agent confort du jumeau numérique.','RAG chatbot, energy forecasting and comfort agent of the digital twin.']],
-[['La fondation : si elle est solide, le reste tient.','The foundation: when it is solid, the rest stands.'],['Commandes et documents du Portail Fournisseurs, visiteurs de clinique.','Supplier portal orders and documents, clinic visitors.']]];
-const QS=[[0,['« Quelle salle consomme trop ? »','“Which room is using too much?”'],['1/5 · La question est posée dans le chat.','1/5 · The question is typed in the chat.']],
+[['Des écrans clairs, pensés pour ceux qui les utilisent.','Clear screens, designed for the people who use them.'],['Sites web, tableaux de bord et espaces d’administration.','Websites, dashboards and admin areas.']],
+[['Les règles métier : qui a le droit, quand, et sinon quoi.','The business rules: who may, when, and what if not.'],['API REST, microservices et droits d’accès.','REST APIs, microservices and access rights.']],
+[['Une IA qui part des vraies données et explique ses choix.','AI that starts from real data and explains its choices.'],['Chatbots, prédictions et détection d’anomalies.','Chatbots, forecasting and anomaly detection.']],
+[['La fondation : si elle est solide, le reste tient.','The foundation: when it is solid, the rest stands.'],['Modélisation, requêtes et règles garanties en base.','Data modelling, queries and rules enforced in the database.']]];
+const QS=[[0,['« Quelles commandes sont en retard ? »','“Which orders are late?”'],['1/5 · La question est posée dans le chat.','1/5 · The question is typed in the chat.']],
 [1,['La demande passe par l’API.','The request goes through the API.'],['2/5 · Elle est transmise au bon service.','2/5 · It is passed to the right service.']],
 [2,['L’IA comprend ce qui est demandé.','The AI understands what is being asked.'],['3/5 · Elle sait quelles informations chercher.','3/5 · It knows which information to look for.']],
-[3,['Les données du bâtiment sont consultées.','The building’s data is looked up.'],['4/5 · La réponse s’appuie sur elles.','4/5 · The answer is based on it.']],
+[3,['Les données de l’application sont consultées.','The application’s data is looked up.'],['4/5 · La réponse s’appuie sur elles.','4/5 · The answer is based on it.']],
 [0,['La réponse s’affiche, en langage clair.','The answer appears, in plain language.'],['5/5 · Toutes les couches ont travaillé ensemble.','5/5 · Every layer worked together.']]];
 let lay=0,qt=0;
 const show=(i,a,b)=>{lay=i;document.querySelectorAll('.sl').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));document.querySelectorAll('#lb button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.i===i));const p=$('ex').children;p[0].textContent=t(...a);p[1].textContent=t(...b)};
