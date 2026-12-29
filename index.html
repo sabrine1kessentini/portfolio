@@ -157,10 +157,40 @@ dl{margin:34px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-
 .dev p{font-size:15px;line-height:1.4;flex:1}.dev.ok{background:#e2efe6;border-color:#3d6b52}.dev.no{background:#fbdfd8;border-color:#c2452c}
 .dev button,.rs{min-height:44px;border:0;border-radius:11px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer;padding:0 12px}
 .st{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rs{background:none;color:var(--wine);text-decoration:underline}
+.c3{background:linear-gradient(150deg,#e6e0f6,#f1ebfa 55%,#fbe6ee)}
+.c3 .m{color:#5b4a78}.c3 .win video{display:block;width:100%;aspect-ratio:1280/630;background:#fff}.dm{margin:0}.dm figcaption{margin-top:14px;font-size:15px;line-height:1.5;color:var(--soft)}
+.how{grid-column:1/-1;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}.how h4{margin:0 0 20px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.flow li{position:relative;display:block;border:0;border-radius:16px;padding:18px;background:#f0ebfa}.flow li+li::before{content:"→";position:absolute;left:-30px;width:30px;top:50%;margin-top:-.8em;text-align:center;color:var(--violet)}
+.flow b{display:block;font-size:18px;line-height:1.2}.flow p{margin:8px 0 14px;font-size:15px;line-height:1.4;color:var(--soft)}
 @media(max-width:860px){.case,.demo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.flow{grid-template-columns:minmax(0,1fr)}.flow li+li::before{content:"↓";left:0;width:100%;top:-28px;margin:0}}
 </style>
 <section id="projets" style="padding-top:20px"><div class="w">
-  <h2><span data-en="Two real needs,">Deux besoins réels,</span><em class="s" data-en="two complete applications.">deux applications complètes.</em></h2>
+  <h2><span data-en="Three real needs,">Trois besoins réels,</span><em class="s" data-en="three complete applications.">trois applications complètes.</em></h2>
+
+  <article class="case c3" id="jumeau">
+    <div>
+      <p class="m" data-en="Final-year project · I_WAY · February to June 2026">Projet de fin d’études · I_WAY · février à juin 2026</p>
+      <h3 data-en="Digital twin of a building">Jumeau numérique d’un bâtiment</h3>
+      <p class="lead" data-en="A building that answers back. The platform reproduces a connected building in 3D, tracks its sensors live, and lets you question it in plain language.">Un bâtiment qui répond. La plateforme reproduit un bâtiment connecté en 3D, suit ses capteurs en direct et permet de l’interroger en langage naturel.</p>
+      <ul>
+        <li data-en="<b>See.</b> Each room in 3D, with its live readings and bookings."><b>Voir.</b> Chaque salle en 3D, avec ses mesures en direct et ses réservations.</li>
+        <li data-en="<b>Anticipate.</b> AI forecasts energy use and detects anomalies."><b>Anticiper.</b> L’IA prévoit la consommation d’énergie et détecte les anomalies.</li>
+        <li data-en="<b>Ask.</b> “Which room is using too much?” The chatbot answers from the building’s data."><b>Demander.</b> « Quelle salle consomme trop&nbsp;? » Le chatbot répond à partir des données du bâtiment.</li>
+        <li data-en="<b>Act.</b> Every 5 minutes, an agent scores each room’s comfort out of 100, decides on heating or ventilation, and explains why."><b>Agir.</b> Toutes les 5 minutes, un agent note le confort de chaque salle sur 100, décide du chauffage ou de la ventilation, et explique pourquoi.</li>
+      </ul>
+      <a class="btn" style="margin-top:22px" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the full demo (3 min 30)">Voir la démo complète (3 min 30)</span><span>↗</span></a>
+    </div>
+    <figure class="dm"><div class="win"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video></div><figcaption data-en="Demo excerpt: 3D view of the rooms, comfort map, the AI’s explanation and the operator chat.">Extrait de la démo : vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</figcaption></figure>
+    <div class="how"><h4 data-en="How it works, from sensor to screen">Comment ça marche, du capteur à l’écran</h4>
+      <ol class="flow">
+        <li><b data-en="1. Collect">1. Collecter</b><p data-en="Sensor readings and the building’s 3D model.">Les mesures des capteurs et la maquette 3D du bâtiment.</p><span class="m">IoT · BIM (IFC)</span></li>
+        <li><b data-en="2. Connect">2. Relier</b><p data-en="Messages travel between independent microservices.">Les messages circulent entre des microservices indépendants.</p><span class="m">Kafka · API REST · Docker</span></li>
+        <li><b data-en="3. Understand">3. Comprendre</b><p data-en="Business services store the data, AI services analyse it.">Les services métier gardent les données, les services IA les analysent.</p><span class="m">Spring Boot · PostgreSQL · FastAPI · Mistral AI (RAG)</span></li>
+        <li><b data-en="4. Show">4. Afficher</b><p data-en="Live monitoring, the 3D view and the chatbot.">La supervision en direct, la vue 3D et le chatbot.</p><span class="m">React · TypeScript</span></li>
+      </ol></div>
+  </article>
 
   <article class="case c1">
     <div>
@@ -233,31 +263,6 @@ dl{margin:34px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-
   <h2><span data-en="The elements">Les éléments</span><em class="s" data-en="I build with.">avec lesquels je construis.</em></h2>
   <div class="fil" id="fil"></div>
   <div class="sk"><div class="gr" id="gr"></div><aside class="det" id="det" aria-live="polite"></aside></div>
-</div></section>
-
-<style>
-.tw{background:linear-gradient(160deg,#6c0f2e,#3d0a22);color:#fdeae4}.tw em.s{color:#f3a9b8}.tw .lead{color:#eec5cd}
-.flow{display:grid;grid-template-columns:1fr 34px .8fr 34px 1.25fr 34px 1fr;align-items:center;margin-top:46px}
-.col{display:grid;gap:12px}.nd{border-radius:16px;padding:18px;background:#ffffff14;border:1px solid #ffffff2b}.nd b{display:block;font-weight:600;font-size:18px;line-height:1.2}.nd span{font-size:15px;line-height:1.35;color:#eec5cd;display:block;margin-top:5px}
-.nd.k{background:#fbe0d6;color:#5c0c27;padding-block:46px;text-align:center}.nd.k b{font-size:28px;letter-spacing:-.03em}.nd.k span{color:#7a3b4c}
-.cf{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,48px);align-items:center;margin-top:44px}.cf>p{font-size:18px;line-height:1.55;color:#eec5cd}.dm{margin:0}.dm video{display:block;width:100%;aspect-ratio:1280/630;border-radius:18px;border:1px solid #ffffff2b;background:#2b1926;box-shadow:0 26px 60px #0006}.dm figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:#eec5cd}.dm figcaption a{color:#fbe0d6;font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}@media(max-width:860px){.cf{grid-template-columns:minmax(0,1fr)}}
-.ln{height:2px;background:repeating-linear-gradient(90deg,#f3a9b8 0 6px,#0000 6px 12px) 0 0/12px 2px;animation:dd .8s linear infinite}@keyframes dd{to{background-position:12px 0}}
-@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr);gap:10px}.ln{height:26px;width:2px;margin:auto;background:repeating-linear-gradient(#f3a9b8 0 6px,#0000 6px 12px)}.nd.k{padding-block:22px}}
-</style>
-<section class="tw"><div class="w">
-  <h2><span data-en="A building">Un bâtiment</span><em class="s" data-en="that answers back.">qui répond.</em></h2>
-  <p class="lead" style="margin-top:20px" data-en="My final-year project at I_WAY, February to June 2026: a digital twin platform for connected buildings, built as microservices.">Mon projet de fin d’études chez I_WAY, de février à juin 2026 : une plateforme de jumeau numérique pour bâtiments connectés, en microservices.</p>
-  <div class="flow">
-    <div class="col"><div class="nd"><b data-en="IoT sensors">Capteurs IoT</b><span data-en="Live building data">Données du bâtiment en direct</span></div><div class="nd"><b data-en="BIM model">Maquette BIM</b><span data-en="The building’s structure (IFC)">La structure du bâtiment (IFC)</span></div></div><i class="ln"></i>
-    <div class="nd k"><b>Kafka</b><span>+ API REST</span></div><i class="ln"></i>
-    <div class="col"><div class="nd"><b>Java · Spring Boot</b><span data-en="Business microservices, PostgreSQL">Microservices métier, PostgreSQL</span></div><div class="nd"><b>Python · FastAPI</b><span data-en="Energy forecasting, anomaly detection">Prédiction énergétique, détection d’anomalies</span></div><div class="nd"><b>Mistral AI · RAG</b><span data-en="Questions in plain language">Questions en langage naturel</span></div><div class="nd"><b data-en="Comfort agent">Agent confort</b><span data-en="Comfort score and HVAC decisions every 5 minutes">Score de confort et décisions CVC toutes les 5 minutes</span></div></div><i class="ln"></i>
-    <div class="col"><div class="nd"><b data-en="Live monitoring">Supervision temps réel</b><span data-en="React, TypeScript, 3D view">React, TypeScript, vue 3D</span></div><div class="nd"><b>Chatbot</b><span data-en="“Which room is using too much?”">« Quelle salle consomme trop&nbsp;?&nbsp;»</span></div><div class="nd"><b data-en="Comfort recommendations">Recommandations de confort</b><span data-en="Each action explained in plain language by the AI">Chaque action expliquée en clair par l’IA</span></div></div>
-  </div>
-  <div class="cf">
-    <p data-en="The comfort agent reads temperature, humidity, CO₂, light and occupancy for each room, scores comfort from 0 to 100 and checks upcoming bookings and the weather. Mistral then decides what to do (heat ahead of a class, boost ventilation, switch off an empty room) and writes down why, so every action can be audited.">L’agent confort lit, pour chaque salle, température, humidité, CO₂, luminosité et occupation, calcule un score de confort sur 100 et tient compte des réservations à venir et de la météo. Mistral décide ensuite quoi faire (préchauffer avant un cours, renforcer la ventilation, éteindre une salle vide) et écrit pourquoi, pour que chaque action puisse être vérifiée.</p>
-    <figure class="dm"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video><figcaption><span data-en="3D view of the rooms, the comfort map, the AI’s explanation and the operator chat.">Vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</span> <a href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener" data-en="Watch the full demo (3 min 30) ↗">Voir la démo complète (3 min 30) ↗</a></figcaption></figure>
-  </div>
-  <p class="m" style="color:#eec5cd;margin-top:26px" data-en="Everything runs in Docker containers.">L’ensemble tourne dans des conteneurs Docker.</p>
 </div></section>
 
 <style>
@@ -369,7 +374,7 @@ $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 /* Terminal */
 const cmds=()=>({
 [t('aide','help')]:t('projets   ce que j’ai construit\nstack     mes outils\ncontact   où m’écrire\njava      un peu de code','projects  what I have built\nstack     my tools\ncontact   where to write\njava      a bit of code'),
-[t('projets','projects')]:'Portail Fournisseurs\nCentre Institut Physio\n'+t('Jumeau numérique (I_WAY)\n','Digital twin (I_WAY)\n')+P.map(p=>t(p[0],p[1])).join('\n'),
+[t('projets','projects')]:t('Jumeau numérique (I_WAY)\n','Digital twin (I_WAY)\n')+'Portail Fournisseurs\nCentre Institut Physio\n'+P.map(p=>t(p[0],p[1])).join('\n'),
 stack:S.map(s=>s[1]).join(', '),
 contact:'kessentini1928@gmail.com\ngithub.com/sabrine1kessentini',
 java:'record Engineer(String name, boolean curious) {}\n\nvar sabrine = new Engineer("Sabrine", true);\nassert sabrine.curious();\n\nBUILD SUCCESS',
