@@ -156,12 +156,7 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 .spc{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.spc>div{padding:22px 20px 14px;border-radius:20px;background:#fffaf8}.spc>div:last-child{background:linear-gradient(160deg,#8c1f42,#5c0c27);color:#fdeae4}
 .spc h4{margin:0;font-size:20px;line-height:1.2;letter-spacing:-.02em;font-weight:600}.spc ul{margin-top:12px}.spc li{padding:9px 0;font-size:15.5px;line-height:1.35}.spc>div:last-child li{border-color:#ffffff2e}
 @media(max-width:1000px){.spc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.spc{grid-template-columns:minmax(0,1fr)}}
-.how{grid-column:1/-1;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}.how h4{margin:0 0 20px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
-.flow li{position:relative;display:block;border:0;border-radius:16px;padding:18px;background:#f0ebfa}.flow li+li::before{content:"→";position:absolute;left:-30px;width:30px;top:50%;margin-top:-.8em;text-align:center;color:var(--violet)}
-.flow b{display:block;font-weight:600;font-size:18px;line-height:1.2}.flow p{margin:8px 0 14px;font-size:15px;line-height:1.4;color:var(--soft)}
 @media(max-width:860px){.case,.demo{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:1000px){.flow{grid-template-columns:minmax(0,1fr)}.flow li+li::before{content:"↓";left:0;width:100%;top:-28px;margin:0}}
 </style>
 <section id="projets" style="padding-top:20px"><div class="w">
   <h2><span data-en="Three real needs,">Trois besoins réels,</span><em class="s" data-en="three complete applications.">trois applications complètes.</em></h2>
@@ -171,7 +166,8 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <p class="m" data-en="Final-year project · I_WAY · February to June 2026">Projet de fin d’études · I_WAY · février à juin 2026</p>
       <h3 data-en="Digital twin of a building">Jumeau numérique d’un bâtiment</h3>
       <p class="lead" data-en="A web platform for managing a connected building. The 3D model, live sensor data and AI come together in one application, with a dedicated space for each type of user.">Une plateforme web pour gérer un bâtiment connecté. La maquette 3D, les données des capteurs en direct et l’IA sont réunies dans une seule application, avec un espace adapté à chaque utilisateur.</p>
-      <a class="btn" style="margin-top:22px" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the full demo (3 min 30)">Voir la démo complète (3 min 30)</span><span>↗</span></a>
+      <div class="chips"><span>Microservices</span><span>Spring Boot</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Three.js</span><span>Kafka</span><span>MQTT</span><span>PostgreSQL</span><span>Docker</span><span>Mistral AI</span><span>RAG</span><span>BIM (IFC)</span></div>
+      <a class="btn" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the full demo (3 min 30)">Voir la démo complète (3 min 30)</span><span>↗</span></a>
     </div>
     <figure class="dm"><div class="win"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video></div><figcaption data-en="Demo excerpt: 3D view of the rooms, comfort map, the AI’s explanation and the operator chat.">Extrait de la démo : vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</figcaption></figure>
     <div class="spc">
@@ -180,13 +176,6 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <div><h4 data-en="Maintenance">Maintenance</h4><ul><li data-en="Rooms with anomalies located in 3D, by floor">Salles en anomalie repérées en 3D, par étage</li><li data-en="Equipment fault detection">Détection des pannes d’équipements</li><li data-en="Alerts ranked by severity">Alertes classées par gravité</li><li data-en="Follow-up until resolved">Suivi jusqu’à la résolution</li></ul></div>
       <div><h4 data-en="Artificial intelligence">Intelligence artificielle</h4><ul><li data-en="Comfort agent: heating, ventilation, air conditioning">Agent de confort : chauffage, ventilation, climatisation</li><li data-en="Chatbot: room status and availability">Chatbot : état des salles et disponibilités</li><li data-en="Energy use forecasting">Prédiction de la consommation</li><li data-en="Sensor anomaly detection">Détection d’anomalies sur les capteurs</li></ul></div>
     </div>
-    <div class="how"><h4 data-en="How it works, from sensor to screen">Comment ça marche, du capteur à l’écran</h4>
-      <ol class="flow">
-        <li><b data-en="1. Collect">1. Collecter</b><p data-en="Sensor readings and the building’s 3D model.">Les mesures des capteurs et la maquette 3D du bâtiment.</p><span class="m">IoT · BIM (IFC)</span></li>
-        <li><b data-en="2. Connect">2. Relier</b><p data-en="Messages travel between independent microservices.">Les messages circulent entre des microservices indépendants.</p><span class="m">Kafka · API REST · Docker</span></li>
-        <li><b data-en="3. Understand">3. Comprendre</b><p data-en="Business services store the data, AI services analyse it.">Les services métier gardent les données, les services IA les analysent.</p><span class="m">Spring Boot · PostgreSQL · FastAPI · Mistral AI (RAG)</span></li>
-        <li><b data-en="4. Show">4. Afficher</b><p data-en="Live monitoring, the 3D view and the chatbot.">La supervision en direct, la vue 3D et le chatbot.</p><span class="m">React · TypeScript</span></li>
-      </ol></div>
   </article>
 
   <article class="case c1">
