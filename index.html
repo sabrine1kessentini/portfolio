@@ -98,8 +98,17 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 <style>
 #profil{padding-block:clamp(48px,6vw,80px)}
 .pa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,72px);margin-top:32px;align-items:start}
-ol{list-style:none;margin:0;padding:0}ol li{display:grid;grid-template-columns:84px 1fr;gap:16px;padding:11px 0;border-top:1px solid var(--line)}ol li>span{font:italic 400 23px/1.15 SKItalic,Georgia,serif;color:var(--rose)}ol b{font-weight:600;line-height:1.3;display:block}ol p{color:var(--soft);font-size:15px;line-height:1.4}
-#parcours{margin-top:24px}.pa .btn{margin-top:18px}
+.who{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:26px 0 14px}.who span{margin-right:6px;font-weight:600}
+.who button{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid #fff;background:var(--card);font:500 15px SKSans,sans-serif;color:var(--ink);cursor:pointer}.who button[aria-pressed=true]{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
+.let{position:relative;padding:28px 28px 24px;border-radius:6px 22px 22px;background:#fffdfb;border:1px solid #fff;box-shadow:0 22px 50px #2b192622}
+.let::before{content:"";position:absolute;inset:0 0 auto;height:6px;border-radius:6px 22px 0 0;background:repeating-linear-gradient(115deg,var(--wine) 0 16px,#fffdfb 16px 26px,var(--violet) 26px 42px,#fffdfb 42px 52px)}
+.let .hi{font:italic 400 32px/1.1 SKItalic,Georgia,serif;color:var(--rose)}.let .tx{margin:12px 0 20px;min-height:8em}
+.let .ft{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.let .sg{font:italic 400 34px/1 SKItalic,Georgia,serif;color:var(--wine);transform:rotate(-4deg)}.pa .let .btn{margin:0}
+.let.op>*{animation:op .5s ease-out backwards}.let.op .tx{animation-delay:.1s}.let.op .ft{animation-delay:.2s}@keyframes op{from{opacity:0;transform:translateY(12px)}}
+.cer{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0;padding:0}.cer li{display:flex;align-items:center;gap:12px;font-size:15px;line-height:1.3}
+.cer i{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:500 13px SKMono,monospace;color:#fff;background:var(--violet);outline:2px dashed var(--violet);outline-offset:3px;margin:5px}.cer li+li i{background:var(--rose);outline-color:var(--rose)}.cer b{display:block;font-weight:600;font-size:16px}.cer span{color:var(--soft)}
+@media(max-width:480px){.cer{grid-template-columns:minmax(0,1fr)}.let{padding:26px 20px 22px}}
+.pa .btn{margin-top:18px}
 dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}
 .twr{margin:0;border-radius:28px;padding:22px 22px 0;background:linear-gradient(170deg,#fff6f2,#e4dcf6);border:1px solid #fff;overflow:hidden;box-shadow:0 26px 60px #2b192622}
 .twr .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.twr h3{font-size:21px}
@@ -120,11 +129,12 @@ dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;pa
   <div class="pa">
     <div>
       <p class="lead" data-en="I’m Sabrine, a software engineer. My home ground is Java and Spring Boot, with Angular or React in front. What I like most is the moment a business rule becomes code.">Je suis Sabrine, ingénieure en génie logiciel. Mon terrain, c’est Java et Spring Boot, avec Angular ou React devant. Ce que je préfère, c’est le moment où une règle métier devient du code.</p>
-      <ol id="parcours">
-        <li><span>2026</span><div><b data-en="Final-year project, I_WAY">Projet de fin d’études, I_WAY</b><p data-en="Digital twin in microservices">Jumeau numérique en microservices</p></div></li>
-        <li><span>2025</span><div><b data-en="Summer internship, KPIT Technologies">Stage d’été, KPIT Technologies</b><p data-en="Automotive trace analysis">Analyse de traces automobiles</p></div></li>
-        <li><span>2024</span><div><b data-en="Summer internship, Clinisys">Stage d’été, Clinisys</b><p data-en="Clinic visitor management">Gestion des visiteurs de clinique</p></div></li>
-      </ol>
+      <div class="who" id="who"><span data-en="You are…">Vous êtes…</span><button data-w="0" data-en="a recruiter">recruteur</button><button data-w="1" data-en="a client">client</button></div>
+      <div class="let" id="let" aria-live="polite"><p class="hi"></p><p class="tx"></p><div class="ft"><span class="sg">Sabrine</span><a class="btn" href="#contact"><span class="go"></span><span>→</span></a></div></div>
+      <ul class="cer" aria-label="Certifications">
+        <li><i>2024</i><div><b>Python</b><span data-en="Certiport certification">Certification Certiport</span></div></li>
+        <li><i>2023</i><div><b>CCNAv7</b><span>Cisco Networking Academy</span></div></li>
+      </ul>
       <a class="btn" id="cv" href="assets/CV.pdf" download hidden><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a>
     </div>
     <div>
@@ -172,7 +182,7 @@ dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;pa
 .how{grid-column:1/-1;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}.how h4{margin:0 0 20px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
 .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
 .flow li{position:relative;display:block;border:0;border-radius:16px;padding:18px;background:#f0ebfa}.flow li+li::before{content:"→";position:absolute;left:-30px;width:30px;top:50%;margin-top:-.8em;text-align:center;color:var(--violet)}
-.flow b{display:block;font-size:18px;line-height:1.2}.flow p{margin:8px 0 14px;font-size:15px;line-height:1.4;color:var(--soft)}
+.flow b{display:block;font-weight:600;font-size:18px;line-height:1.2}.flow p{margin:8px 0 14px;font-size:15px;line-height:1.4;color:var(--soft)}
 @media(max-width:860px){.case,.demo{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1000px){.flow{grid-template-columns:minmax(0,1fr)}.flow li+li::before{content:"↓";left:0;width:100%;top:-28px;margin:0}}
 </style>
@@ -354,6 +364,13 @@ $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
+/* La lettre : adressée au recruteur ou au client */
+let who=0;
+const LT=[[['À vous qui recrutez,','To you, the recruiter,'],['Vous lisez sans doute beaucoup de profils aujourd’hui. Alors un mot, simplement : derrière chaque écran que je construis, il y a quelqu’un. Une acheteuse qui attend une livraison, un kiné entre deux patients. C’est pour eux que je relis, que je teste et que je recommence. Je cherche une équipe qui travaille avec ce même soin.','You are probably reading many profiles today. So just this: behind every screen I build, there is someone. A buyer waiting for a delivery, a physiotherapist between two patients. They are why I review, test and start again. I am looking for a team that works with the same care.'],['Faisons connaissance','Let’s meet']],
+[['À vous qui avez une idée,','To you, with an idea,'],['Vous connaissez votre métier mieux que personne. Racontez-moi votre journée : l’e-mail qui se perd, le tableur que personne n’ose toucher, le téléphone qui sonne au mauvais moment. Pas besoin de mots techniques. Je vous écoute d’abord, je code ensuite, pour vous rendre un peu de temps.','You know your work better than anyone. Tell me about your day: the email that gets lost, the spreadsheet nobody dares to touch, the phone that rings at the wrong moment. No technical words needed. I listen first and code second, to give you back some time.'],['Racontez-moi','Tell me about it']]];
+const letter=()=>{const l=$('let');['.hi','.tx','.go'].forEach((q,i)=>l.querySelector(q).textContent=t(...LT[who][i]));document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===who));l.classList.remove('op');void l.offsetWidth;l.classList.add('op')};
+$('who').onclick=e=>{const b=e.target.closest('button');if(b){who=+b.dataset.w;letter()}};
+
 /* La tour : les blocs tombent à l’arrivée, vacillent, mais tiennent debout */
 {const w=$('twr'),go=c=>{w.classList.remove('in','sh');void w.offsetWidth;w.classList.add(c)};let n=0;
 new IntersectionObserver(([e],o)=>{if(e.isIntersecting){go('in');o.disconnect()}},{threshold:.35}).observe(w);
@@ -369,7 +386,7 @@ $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
 car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
-grid();link();$('say').textContent=t('Allez-y, essayez de la faire tomber.','Go on, try to knock it over.');};
+grid();link();letter();$('say').textContent=t('Allez-y, essayez de la faire tomber.','Go on, try to knock it over.');};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
 
