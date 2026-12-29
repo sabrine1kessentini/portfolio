@@ -153,6 +153,9 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 .st{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rs{background:none;color:var(--wine);text-decoration:underline}
 .c3{background:linear-gradient(150deg,#e6e0f6,#f1ebfa 55%,#fbe6ee)}
 .c3 .m{color:#5b4a78}.c3 .win video{display:block;width:100%;aspect-ratio:1280/630;background:#fff}.dm{margin:0}.dm figcaption{margin-top:14px;font-size:15px;line-height:1.5;color:var(--soft)}
+.spc{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.spc>div{padding:22px 20px 14px;border-radius:20px;background:#fffaf8}.spc>div:last-child{background:linear-gradient(160deg,#8c1f42,#5c0c27);color:#fdeae4}
+.spc h4{margin:0;font-size:20px;line-height:1.2;letter-spacing:-.02em;font-weight:600}.spc ul{margin-top:12px}.spc li{padding:9px 0;font-size:15.5px;line-height:1.35}.spc>div:last-child li{border-color:#ffffff2e}
+@media(max-width:1000px){.spc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.spc{grid-template-columns:minmax(0,1fr)}}
 .how{grid-column:1/-1;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}.how h4{margin:0 0 20px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
 .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
 .flow li{position:relative;display:block;border:0;border-radius:16px;padding:18px;background:#f0ebfa}.flow li+li::before{content:"→";position:absolute;left:-30px;width:30px;top:50%;margin-top:-.8em;text-align:center;color:var(--violet)}
@@ -167,16 +170,16 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
     <div>
       <p class="m" data-en="Final-year project · I_WAY · February to June 2026">Projet de fin d’études · I_WAY · février à juin 2026</p>
       <h3 data-en="Digital twin of a building">Jumeau numérique d’un bâtiment</h3>
-      <p class="lead" data-en="A web platform for monitoring a connected building. It brings the 3D model, sensor data and AI services together in one application.">Une plateforme web pour superviser un bâtiment connecté. Elle réunit la maquette 3D, les données des capteurs et des services d’IA dans une seule application.</p>
-      <ul>
-        <li data-en="<b>Real-time monitoring.</b> BIM and IoT data combined in a 3D view of the building."><b>Supervision en temps réel.</b> Les données BIM et IoT réunies dans une vue 3D du bâtiment.</li>
-        <li data-en="<b>Comfort AI agent.</b> It recommends heating and ventilation settings, and explains them."><b>Agent IA de confort.</b> Il recommande les réglages de chauffage et de ventilation, et les explique.</li>
-        <li data-en="<b>Chatbot.</b> It answers questions about the building in plain language."><b>Chatbot.</b> Il répond aux questions sur le bâtiment en langage naturel.</li>
-        <li data-en="<b>AI services.</b> Energy forecasting and anomaly detection."><b>Services IA.</b> Prédiction énergétique et détection d’anomalies.</li>
-      </ul>
+      <p class="lead" data-en="A web platform for managing a connected building. The 3D model, live sensor data and AI come together in one application, with a dedicated space for each type of user.">Une plateforme web pour gérer un bâtiment connecté. La maquette 3D, les données des capteurs en direct et l’IA sont réunies dans une seule application, avec un espace adapté à chaque utilisateur.</p>
       <a class="btn" style="margin-top:22px" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the full demo (3 min 30)">Voir la démo complète (3 min 30)</span><span>↗</span></a>
     </div>
     <figure class="dm"><div class="win"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video></div><figcaption data-en="Demo excerpt: 3D view of the rooms, comfort map, the AI’s explanation and the operator chat.">Extrait de la démo : vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</figcaption></figure>
+    <div class="spc">
+      <div><h4 data-en="Management">Direction</h4><ul><li data-en="Dashboard: energy, cost, alerts">Tableau de bord : énergie, coût, alertes</li><li data-en="Analysis by room and period">Analyses par salle et par période</li><li data-en="Energy reports in PDF">Rapports énergétiques en PDF</li><li data-en="A QR code for each room">Un QR code pour chaque salle</li></ul></div>
+      <div><h4 data-en="Occupants">Occupants</h4><ul><li data-en="Direct access by scanning the QR code">Accès direct en scannant le QR code</li><li data-en="3D view of the room before booking">Visite 3D de la salle avant de réserver</li><li data-en="Online booking">Réservation en ligne</li><li data-en="Price estimated by room and duration">Prix estimé selon la salle et la durée</li></ul></div>
+      <div><h4 data-en="Maintenance">Maintenance</h4><ul><li data-en="Rooms with anomalies located in 3D, by floor">Salles en anomalie repérées en 3D, par étage</li><li data-en="Equipment fault detection">Détection des pannes d’équipements</li><li data-en="Alerts ranked by severity">Alertes classées par gravité</li><li data-en="Follow-up until resolved">Suivi jusqu’à la résolution</li></ul></div>
+      <div><h4 data-en="Artificial intelligence">Intelligence artificielle</h4><ul><li data-en="Comfort agent: heating, ventilation, air conditioning">Agent de confort : chauffage, ventilation, climatisation</li><li data-en="Chatbot: room status and availability">Chatbot : état des salles et disponibilités</li><li data-en="Energy use forecasting">Prédiction de la consommation</li><li data-en="Sensor anomaly detection">Détection d’anomalies sur les capteurs</li></ul></div>
+    </div>
     <div class="how"><h4 data-en="How it works, from sensor to screen">Comment ça marche, du capteur à l’écran</h4>
       <ol class="flow">
         <li><b data-en="1. Collect">1. Collecter</b><p data-en="Sensor readings and the building’s 3D model.">Les mesures des capteurs et la maquette 3D du bâtiment.</p><span class="m">IoT · BIM (IFC)</span></li>
