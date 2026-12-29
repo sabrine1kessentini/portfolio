@@ -98,16 +98,18 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 <style>
 #profil{padding-block:clamp(48px,6vw,80px)}
 .pa{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,72px);margin-top:32px;align-items:start}
-.who{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:26px 0 14px}.who span{margin-right:6px;font-weight:600}
-.who button{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid #fff;background:var(--card);font:500 15px SKSans,sans-serif;color:var(--ink);cursor:pointer}.who button[aria-pressed=true]{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
-.let{position:relative;padding:28px 28px 24px;border-radius:6px 22px 22px;background:#fffdfb;border:1px solid #fff;box-shadow:0 22px 50px #2b192622}
-.let::before{content:"";position:absolute;inset:0 0 auto;height:6px;border-radius:6px 22px 0 0;background:repeating-linear-gradient(115deg,var(--wine) 0 16px,#fffdfb 16px 26px,var(--violet) 26px 42px,#fffdfb 42px 52px)}
-.let .hi{font:italic 400 32px/1.1 SKItalic,Georgia,serif;color:var(--rose)}.let .tx{margin:12px 0 20px;min-height:8em}
-.let .ft{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.let .sg{font:italic 400 34px/1 SKItalic,Georgia,serif;color:var(--wine);transform:rotate(-4deg)}.pa .let .btn{margin:0}
-.let.op>*{animation:op .5s ease-out backwards}.let.op .tx{animation-delay:.1s}.let.op .ft{animation-delay:.2s}@keyframes op{from{opacity:0;transform:translateY(12px)}}
+.desk{margin-top:26px;padding:22px 22px 20px;border-radius:28px;background:linear-gradient(160deg,#fbe0d6,#f4e2ea);border:1px solid #fff;box-shadow:0 22px 50px #2b192622;transition:background .6s}
+.desk .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.desk .hr2{font:italic 400 30px/1.1 SKItalic,Georgia,serif;color:var(--rose)}
+#tidy{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer}
+.pp{list-style:none;position:relative;height:262px;margin:16px 0 0;padding:0}
+.pp li{position:absolute;left:var(--l);top:var(--t);width:var(--w);height:62px;transform:rotate(var(--r));border-radius:4px;background:var(--b);box-shadow:0 8px 18px #2b192626;transition:all .75s cubic-bezier(.3,1.2,.4,1) calc(var(--n)*70ms)}
+.pp span{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 14px;font-size:15px;line-height:1.25;transition:opacity .35s,visibility .35s}
+.pp .a{font:500 14px/1.3 SKMono,monospace}.pp .z{opacity:0;visibility:hidden}.pp .z b{font-weight:600}.pp .z i{font-style:normal;color:#2f6146}
+.desk.ok .pp li{left:0;top:calc(var(--n)*53px);width:100%;height:46px;transform:none;border-radius:12px;background:#fffdfb;box-shadow:0 2px 6px #2b192612}
+.desk.ok .a{opacity:0;visibility:hidden}.desk.ok .z{opacity:1;visibility:visible}
 .cer{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0;padding:0}.cer li{display:flex;align-items:center;gap:12px;font-size:15px;line-height:1.3}
 .cer i{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:500 13px SKMono,monospace;color:#fff;background:var(--violet);outline:2px dashed var(--violet);outline-offset:3px;margin:5px}.cer li+li i{background:var(--rose);outline-color:var(--rose)}.cer b{display:block;font-weight:600;font-size:16px}.cer span{color:var(--soft)}
-@media(max-width:480px){.cer{grid-template-columns:minmax(0,1fr)}.let{padding:26px 20px 22px}}
+@media(max-width:480px){.cer{grid-template-columns:minmax(0,1fr)}.desk{padding:18px 16px}.desk .hr2{font-size:26px}.pp .a{font-size:13px;padding:0 10px}}
 .pa .btn{margin-top:18px}
 dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}
 .twr{margin:0;border-radius:28px;padding:22px 22px 0;background:linear-gradient(170deg,#fff6f2,#e4dcf6);border:1px solid #fff;overflow:hidden;box-shadow:0 26px 60px #2b192622}
@@ -129,8 +131,16 @@ dl{margin:0 0 20px}dl div{display:flex;justify-content:space-between;gap:20px;pa
   <div class="pa">
     <div>
       <p class="lead" data-en="I’m Sabrine, a software engineer. My home ground is Java and Spring Boot, with Angular or React in front. What I like most is the moment a business rule becomes code.">Je suis Sabrine, ingénieure en génie logiciel. Mon terrain, c’est Java et Spring Boot, avec Angular ou React devant. Ce que je préfère, c’est le moment où une règle métier devient du code.</p>
-      <div class="who" id="who"><span data-en="You are…">Vous êtes…</span><button data-w="0" data-en="a recruiter">recruteur</button><button data-w="1" data-en="a client">client</button></div>
-      <div class="let" id="let" aria-live="polite"><p class="hi"></p><p class="tx"></p><div class="ft"><span class="sg">Sabrine</span><a class="btn" href="#contact"><span class="go"></span><span>→</span></a></div></div>
+      <div class="desk" id="desk">
+        <div class="top"><p class="hr2" id="hh" aria-live="polite"></p><button id="tidy"></button></div>
+        <ul class="pp">
+          <li style="--l:0%;--t:6px;--w:56%;--r:-5deg;--b:#fffdfb;--n:0"><span class="a" data-en="RE: RE: RE: order ??">RE: RE: RE: commande ??</span><span class="z"><b data-en="Order">Commande</b><i data-en="confirmed ✓">confirmée ✓</i></span></li>
+          <li style="--l:47%;--t:34px;--w:52%;--r:4deg;--b:#dcefe2;--n:1"><span class="a" data-en="schedule_v7 FINAL(2).xlsx">planning_v7 FINAL(2).xlsx</span><span class="z"><b data-en="Schedule">Planning</b><i data-en="up to date ✓">à jour ✓</i></span></li>
+          <li style="--l:5%;--t:92px;--w:46%;--r:3deg;--b:#fff0b8;--n:2"><span class="a" data-en="3 missed calls">3 appels manqués</span><span class="z"><b data-en="Appointment">Rendez-vous</b><i data-en="requested online ✓">demandé en ligne ✓</i></span></li>
+          <li style="--l:42%;--t:134px;--w:56%;--r:-4deg;--b:#e6e0f6;--n:3"><span class="a" data-en="Who has the right version?">Qui a la bonne version ?</span><span class="z"><b data-en="Documents">Documents</b><i data-en="in one place ✓">au même endroit ✓</i></span></li>
+          <li style="--l:4%;--t:186px;--w:54%;--r:-2deg;--b:#fbc9cf;--n:4"><span class="a" data-en="Remember to follow up!!!">Penser à relancer !!!</span><span class="z"><b data-en="Reminder">Relance</b><i data-en="sent by itself ✓">partie toute seule ✓</i></span></li>
+        </ul>
+      </div>
       <ul class="cer" aria-label="Certifications">
         <li><i>2024</i><div><b>Python</b><span data-en="Certiport certification">Certification Certiport</span></div></li>
         <li><i>2023</i><div><b>CCNAv7</b><span>Cisco Networking Academy</span></div></li>
@@ -364,12 +374,10 @@ $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
-/* La lettre : adressée au recruteur ou au client */
-let who=0;
-const LT=[[['À vous qui recrutez,','To you, the recruiter,'],['Vous lisez sans doute beaucoup de profils aujourd’hui. Alors un mot, simplement : derrière chaque écran que je construis, il y a quelqu’un. Une acheteuse qui attend une livraison, un kiné entre deux patients. C’est pour eux que je relis, que je teste et que je recommence. Je cherche une équipe qui travaille avec ce même soin.','You are probably reading many profiles today. So just this: behind every screen I build, there is someone. A buyer waiting for a delivery, a physiotherapist between two patients. They are why I review, test and start again. I am looking for a team that works with the same care.'],['Faisons connaissance','Let’s meet']],
-[['À vous qui avez une idée,','To you, with an idea,'],['Vous connaissez votre métier mieux que personne. Racontez-moi votre journée : l’e-mail qui se perd, le tableur que personne n’ose toucher, le téléphone qui sonne au mauvais moment. Pas besoin de mots techniques. Je vous écoute d’abord, je code ensuite, pour vous rendre un peu de temps.','You know your work better than anyone. Tell me about your day: the email that gets lost, the spreadsheet nobody dares to touch, the phone that rings at the wrong moment. No technical words needed. I listen first and code second, to give you back some time.'],['Racontez-moi','Tell me about it']]];
-const letter=()=>{const l=$('let');['.hi','.tx','.go'].forEach((q,i)=>l.querySelector(q).textContent=t(...LT[who][i]));document.querySelectorAll('#who button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===who));l.classList.remove('op');void l.offsetWidth;l.classList.add('op')};
-$('who').onclick=e=>{const b=e.target.closest('button');if(b){who=+b.dataset.w;letter()}};
+/* Le bureau du lundi : du désordre à l’application */
+let ok=false;
+const desk=()=>{$('desk').classList.toggle('ok',ok);$('hh').textContent=ok?t('Lundi, 9 h 03.','Monday, 9:03.'):t('Lundi, 8 h 57.','Monday, 8:57.');$('tidy').textContent=ok?t('Revenir en arrière','Go back'):t('Mettre de l’ordre','Tidy up')};
+$('tidy').onclick=()=>{ok=!ok;desk()};
 
 /* La tour : les blocs tombent à l’arrivée, vacillent, mais tiennent debout */
 {const w=$('twr'),go=c=>{w.classList.remove('in','sh');void w.offsetWidth;w.classList.add(c)};let n=0;
@@ -386,7 +394,7 @@ $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
 car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
-grid();link();letter();$('say').textContent=t('Allez-y, essayez de la faire tomber.','Go on, try to knock it over.');};
+grid();link();desk();$('say').textContent=t('Allez-y, essayez de la faire tomber.','Go on, try to knock it over.');};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
 
