@@ -152,20 +152,13 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 .win img{width:100%;height:auto}
 @media(min-width:861px){.c2{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}.c2 .win video{display:block;width:100%;aspect-ratio:1280/800;background:#0b2e33}.c2 .dm figcaption{color:#b9dcd2}
 
-.demo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}
-.demo h4{margin:0 0 8px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
-.devs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.dev{border-radius:16px;padding:16px;background:#f3ecf4;border:2px solid #0000;display:flex;flex-direction:column;gap:12px;min-height:178px;transition:background .3s}
-.dev p{font-size:15px;line-height:1.4;flex:1}.dev.ok{background:#e2efe6;border-color:#3d6b52}.dev.no{background:#fbdfd8;border-color:#c2452c}
-.dev button,.rs{min-height:44px;border:0;border-radius:11px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer;padding:0 12px}
-.st{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.rs{background:none;color:var(--wine);text-decoration:underline}
 .c3{background:linear-gradient(150deg,#e6e0f6,#f1ebfa 55%,#fbe6ee)}
 .c3 .m{color:#5b4a78}.c3 .win video{display:block;width:100%;aspect-ratio:1280/630;background:#fff}.dm{margin:0}.dm figcaption{margin-top:14px;font-size:15px;line-height:1.5;color:var(--soft)}
 .spc{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.spc>div{padding:22px 20px 14px;border-radius:20px;background:#fffaf8}.spc>div:last-child{background:linear-gradient(160deg,#8c1f42,#5c0c27);color:#fdeae4}
 .spc h4{margin:0;font-size:20px;line-height:1.2;letter-spacing:-.02em;font-weight:600}.spc ul{margin-top:12px}.spc li{padding:9px 0;font-size:15.5px;line-height:1.35}.spc>div:last-child li{border-color:#ffffff2e}
 .c2 .spc>div{color:var(--ink)}.c2 .spc li{border-color:#0000001c}.c2 .spc>div:last-child{background:#8fe3c8}
 @media(max-width:1000px){.spc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.spc{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:860px){.case,.demo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="projets" style="padding-top:20px"><div class="w">
   <h2><span data-en="Three real needs,">Trois besoins réels,</span><em class="s" data-en="three complete applications.">trois applications complètes.</em></h2>
@@ -194,19 +187,18 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <p class="lead" data-en="Buyers and suppliers were working through scattered emails. The portal gathers orders, documents and reminders in one place, and shows the buyer what is at risk.">Acheteurs et fournisseurs travaillaient par e-mails dispersés. Le portail réunit commandes, documents et relances au même endroit, et montre à l’acheteur ce qui est à risque.</p>
       <ul>
         <li data-en="<b>Line-by-line confirmation.</b> Every date or quantity change shows old and new values, then waits for approval."><b>Confirmation ligne par ligne.</b> Chaque date ou quantité modifiée affiche l’ancienne et la nouvelle valeur, puis attend une validation.</li>
-        <li data-en="<b>Documents that expire.</b> Alerts at 15 and 5 days, then goods receipt is blocked."><b>Documents qui expirent.</b> Alertes à J-15 et J-5, puis blocage de la réception.</li>
+        <li data-en="<b>Documents that expire.</b> Alerts at 15 and 5 days, then goods receipt is flagged as blocked."><b>Documents qui expirent.</b> Alertes à J-15 et J-5, puis réception signalée comme bloquée.</li>
         <li data-en="<b>Grouped reminders.</b> One daily job, with a guard against duplicates."><b>Relances groupées.</b> Une tâche quotidienne, avec une garde anti-doublon.</li>
       </ul>
       <div class="chips"><span>Next.js 15</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Supabase</span><span>Resend</span><span>Playwright</span></div>
       <a class="btn" href="https://portail-fournisseurs.vercel.app" target="_blank" rel="noopener"><span data-en="Open the live site">Ouvrir le site en ligne</span><span>↗</span></a>
     </div>
     <div class="win"><img src="img/portail.webp" width="1240" height="775" alt="Page d’accueil du Portail Fournisseurs avec un aperçu des commandes à risque"></div>
-    <div class="demo">
-      <div><h4 data-en="Try it: the link that defends itself">À essayer : le lien qui se défend</h4>
-        <p class="lead" style="font-size:16px" data-en="Suppliers have no password, they receive a personal link. The first browser to open it becomes its owner. If the link is forwarded, the other device is refused.">Les fournisseurs n’ont pas de mot de passe, ils reçoivent un lien personnel. Le premier navigateur qui l’ouvre en devient le détenteur. Si le lien est transféré, l’autre appareil est refusé.</p></div>
-      <div class="devs"><div class="dev" id="d0"><strong data-en="Supplier’s laptop">PC du fournisseur</strong><p></p><button data-en="Open the link">Ouvrir le lien</button></div>
-        <div class="dev" id="d1"><strong data-en="Someone else’s phone">Téléphone d’un tiers</strong><p></p><button data-en="Open the link">Ouvrir le lien</button></div>
-        <div class="st"><span class="m" id="lk" aria-live="polite"></span><button class="rs" id="rs" data-en="Start over">Recommencer</button></div></div>
+    <div class="spc">
+      <div><h4 data-en="Supplier">Fournisseur</h4><ul><li data-en="Access by personal link, no password">Accès par lien personnel, sans mot de passe</li><li data-en="Accept, suggest another date or report a dispute">Accepter, proposer une autre date ou signaler un litige</li><li data-en="Upload of invoices, certificates and packing lists">Dépôt des factures, certificats et listes de colisage</li><li data-en="Interface in French and English">Interface en français et en anglais</li></ul></div>
+      <div><h4 data-en="Buyer">Acheteur</h4><ul><li data-en="Dashboard of orders at risk">Tableau de bord des commandes à risque</li><li data-en="Changes to approve, all on one page">Modifications à valider réunies sur une page</li><li data-en="Change history for every order">Historique des modifications de chaque commande</li><li data-en="Orders in euros or dinars">Commandes en euros ou en dinars</li></ul></div>
+      <div><h4 data-en="Performance">Performance</h4><ul><li data-en="On-time score for each supplier">Score de ponctualité par fournisseur</li><li data-en="Compliance and dispute rates">Taux de conformité et de litiges</li><li data-en="Trend against the previous 90 days">Tendance comparée aux 90 jours précédents</li><li data-en="Suppliers to watch brought forward">Fournisseurs à surveiller mis en avant</li></ul></div>
+      <div><h4 data-en="Security">Sécurité</h4><ul><li data-en="Link forwarded to someone else: access refused">Lien transféré à un tiers : accès refusé</li><li data-en="Links expire and can be revoked">Lien limité dans le temps et révocable</li><li data-en="Every opening of the link is logged">Chaque ouverture du lien est enregistrée</li><li data-en="Private documents, controlled downloads">Documents privés, téléchargement contrôlé</li></ul></div>
     </div>
   </article>
 
@@ -334,14 +326,6 @@ $('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=+b.data
 $('gr').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;det()}};
 $('gr').onpointerover=e=>{const b=e.target.closest('button');if(b&&e.pointerType==='mouse'&&+b.dataset.i!==cur){cur=+b.dataset.i;det()}};
 
-/* Lien magique : même règle que dans le portail */
-let own=null,ref=false,seen=[0,0];
-const link=()=>{[0,1].forEach(i=>{const d=$('d'+i),p=d.querySelector('p'),ok=seen[i]&&own===i,no=seen[i]&&own!==i;d.className='dev'+(ok?' ok':no?' no':'');
-p.textContent=ok?t('Accès ouvert. Cet appareil détient le lien.','Access granted. This device owns the link.'):no?t('Lien bloqué pour votre sécurité.','Link blocked for your security.'):t('N’a pas encore ouvert le lien.','Has not opened the link yet.')});
-$('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé au détenteur','forwarding detected, owner only'):own===null?t('envoyé, jamais ouvert','sent, never opened'):t('actif','active'))};
-[0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
-$('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
-
 /* La chatte va d'une information à l'autre, s'assoit et la mime */
 {const tour=$('tour'),cat=$('cat'),box=[...tour.querySelectorAll('.ic>div')],still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const MIAOU=[['C’est chez nous !','This is home!'],['Deux drapeaux !','Two flags!'],['Marhba ! Bonjour !','Marhba! Hello!'],['Diplômée, miaou !','Certified, meow!'],['On part où ?','Where to next?']];
@@ -372,7 +356,7 @@ document.querySelectorAll('.dm video').forEach(v=>{if(matchMedia('(prefers-reduc
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
 car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
-grid();link();};
+grid();};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
 
