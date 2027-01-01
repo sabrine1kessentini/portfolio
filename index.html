@@ -100,10 +100,12 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 .pa{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(34px,5vw,72px);align-items:center}
 #profil h2{font-size:clamp(36px,3.75vw,52px)}.pa .lead{margin-top:24px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
 dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}.fg,.fg>span{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px}.fg>span{gap:8px}.fg img{border-radius:50%;box-shadow:0 0 0 1px #2b192618}
-.pc{border-radius:30px;padding:clamp(22px,3vw,38px);background:linear-gradient(165deg,#fffaf8,#e9e2f8);border:1px solid #fff;box-shadow:0 26px 60px #2b192622}
-.pc{padding-top:0;overflow:hidden}.s3{position:relative;display:grid;place-items:center;width:calc(100% + 2*clamp(22px,3vw,38px));height:300px;margin:0 calc(-1*clamp(22px,3vw,38px)) 24px;padding:0;border:0;font:inherit;cursor:pointer;background:radial-gradient(ellipse 30% 7% at 50% 87%,#2b192638,#2b192600),radial-gradient(circle at 50% 45%,#fffdfb,#f6d9d6 55%,#d5cbf3)}
-.s3 canvas{position:absolute;inset:0;width:100%;height:100%}.s3.ok img{visibility:hidden}.s3 .m{position:absolute;right:16px;bottom:12px;display:none}.s3.ok .m{display:block}
-.ph{margin-bottom:18px}.ph h3{font-size:25px}.ph p{margin-top:3px;color:var(--soft);font-size:16px}.pc dl div{padding:14px 0}.pc dl div:last-child{border:0;padding-bottom:0}
+.s3{position:relative;display:block;width:100%;height:520px;padding:0;border:1px solid #fff;border-radius:30px;overflow:hidden;font:inherit;color:inherit;cursor:pointer;background:radial-gradient(circle at 50% 40%,#fffdfb,#f6d9d6 58%,#d5cbf3);box-shadow:0 26px 60px #2b192622}
+.s3 canvas{position:absolute;inset:0;width:100%;height:100%}.s3>img{position:absolute;left:50%;bottom:0;height:92%;width:auto;max-width:none;transform:translateX(-50%)}.s3.ok>img{display:none}
+.ty{position:absolute;inset:auto 16px 16px;min-height:58px;display:block;padding:15px 20px;border-radius:18px;background:#fffaf8;box-shadow:0 10px 30px #2b192626;text-align:left;font:italic 400 25px/1.1 SKItalic,Georgia,serif;color:var(--wine)}
+.ty i{display:inline-block;width:2px;height:.9em;margin-left:3px;vertical-align:-.1em;background:var(--rose);animation:bl 1s steps(2) infinite}@keyframes bl{50%{opacity:0}}
+.fa{display:grid;grid-template-columns:.7fr 1.15fr 1.25fr 1.1fr 1.35fr;gap:0 26px;margin-top:clamp(30px,4vw,48px);padding-top:22px}.fa div{display:block!important;padding:0!important;border:0!important}.fa dt{font-size:15px;margin-bottom:5px}.fa dd{text-align:left;line-height:1.4}.fa .fg{justify-content:flex-start}
+@media(max-width:1100px){.fa{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 26px}}@media(max-width:480px){.s3{height:440px}.ty{font-size:21px;min-height:76px}.fa{grid-template-columns:minmax(0,1fr);gap:16px}}
 @media(max-width:860px){.pa{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.cta .btn{flex:1 1 100%}}
 </style>
@@ -114,18 +116,15 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <p class="lead" data-en="I’m Sabrine, a full stack and AI engineer. I build the whole application, from the screen people use to the data behind it. I also develop AI features that make it smarter and more useful.">Je suis Sabrine, ingénieure full stack et IA. Je construis l’application entière, de l’écran que l’on utilise aux données qui la portent. J’y développe aussi des fonctionnalités d’IA qui la rendent plus intelligente et plus utile.</p>
       <div class="cta"><a class="btn" id="cv" href="assets/CV-Sabrine-Kessentini.pdf" download><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a><a class="btn g" href="#projets"><span data-en="See my projects">Voir mes projets</span><span>→</span></a></div>
     </div>
-    <div class="pc">
-      <button class="s3" id="s3" aria-label="Logo S en 3D, reconstruire"><img src="img/logo.svg" width="120" height="120" alt=""><span class="m" data-en="Tap to rebuild ↻">Touchez pour reconstruire ↻</span></button>
-      <div class="ph"><div><h3>Sabrine Kessentini</h3><p data-en="Full stack &amp; AI engineer">Ingénieure full stack &amp; IA</p></div></div>
-      <dl>
+    <button class="s3" id="s3" aria-label="Sabrine Kessentini"><img src="img/sabrine.webp" width="1015" height="1220" alt=""><span class="ty" aria-hidden="true"><span id="ty"></span><i></i></span></button>
+  </div>
+  <dl class="fa">
         <div><dt data-en="Based in">Basée à</dt><dd data-en="Sfax, Tunisia">Sfax, Tunisie</dd></div>
         <div><dt data-en="Nationalities">Nationalités</dt><dd class="fg"><span><img src="img/flags/ch.svg" width="22" height="22" alt=""><span data-en="Swiss">Suisse</span></span><span><img src="img/flags/tn.svg" width="22" height="22" alt=""><span data-en="Tunisian">Tunisienne</span></span></dd></div>
         <div><dt data-en="Languages">Langues</dt><dd data-en="Arabic, French B2, English B2, German A2">Arabe, français B2, anglais B2, allemand A2</dd></div>
         <div><dt>Certifications</dt><dd>Python (Certiport), CCNAv7 (Cisco)</dd></div>
         <div><dt data-en="Mobility">Mobilité</dt><dd data-en="Open to international work,<br>no visa needed in Switzerland and the EU">Ouverte à l’international,<br>sans visa en Suisse et dans l’UE</dd></div>
-      </dl>
-    </div>
-  </div>
+  </dl>
 </div></section>
 
 <style>
@@ -329,9 +328,15 @@ $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
-/* Logo 3D : chargé seulement à l'approche de la section */
+/* Sabrine en 3D : la scène se charge à l'approche, la présentation s'écrit toute seule */
 {const el=$('s3'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-new IntersectionObserver(([e],o)=>{if(e.isIntersecting){o.disconnect();import('./js/logo3d.js').then(m=>m.start(el,still)).catch(()=>{})}},{rootMargin:'300px'}).observe(el)}
+const SAY=[['Bonjour, je suis Sabrine.','Hi, I’m Sabrine.'],['Je construis des applications web complètes.','I build complete web applications.'],['J’y développe des fonctionnalités d’IA.','I develop the AI features inside them.'],['Suisse et Tunisienne, ouverte à l’international.','Swiss and Tunisian, open to working abroad.'],['On construit quelque chose ensemble ?','Shall we build something together?']];
+let n=0,c=0,vis=false,lg=L;
+const type=()=>{if(lg!==L){lg=L;c=0}const s=t(...SAY[n]);if(vis){c++;$('ty').textContent=s.slice(0,c)}
+if(c>=s.length+1){c=0;n=(n+1)%SAY.length;setTimeout(type,1900)}else setTimeout(type,vis?42:400)};
+if(still){$('ty').textContent=t(...SAY[0])}else type();
+new IntersectionObserver(([e])=>{vis=e.isIntersecting},{threshold:.3}).observe(el);
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){o.disconnect();import('./js/scene3d.js').then(m=>m.start(el,still)).catch(()=>{})}},{rootMargin:'300px'}).observe(el)}
 
 /* Carrousel, copie */
 const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
