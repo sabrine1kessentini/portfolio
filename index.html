@@ -243,17 +243,17 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 
 <style>
 .fil{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 22px}.fil button{min-height:44px;padding:0 18px;border-radius:12px;border:1px solid #fff;background:var(--card);font:500 15px SKSans,sans-serif;color:var(--ink);cursor:pointer}.fil button[aria-pressed=true]{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
-.sk{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
-.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:12px}
-.gr button{text-align:left;border:1px solid #fff;border-radius:17px;padding:16px 12px 13px;min-height:128px;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;transition:transform .2s}
+.sk{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px;align-items:start}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.gr button{text-align:left;border:1px solid #fff;border-radius:17px;padding:16px 9px 13px 11px;min-height:128px;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;transition:transform .2s}
 .gr button:hover{transform:translateY(-4px)}.gr button[aria-pressed=true]{outline:2px solid var(--wine);outline-offset:-1px}
-.gr span{margin-top:auto;font-size:14px;line-height:1.2}
+.gr span{margin-top:auto;font-size:13.5px;line-height:1.2}
 .k0{background:linear-gradient(150deg,#fde5dc,#f1d5cd);--c:#a4452f}.k1{background:linear-gradient(150deg,#f0ebfd,#dcd5f2);--c:#6656a8}.k2{background:linear-gradient(150deg,#f8e7ee,#ead3df);--c:#93426a}.k3{background:linear-gradient(150deg,#fbefdc,#f0dcc0);--c:#8a5a14}.k4{background:linear-gradient(150deg,#8c1f42,#5c0c27);--c:#fbe0d6;color:#fdeae4!important}
 .lg{display:flex;gap:7px}.lg img{width:50px;height:50px;padding:8px;border-radius:13px;background:#fff;object-fit:contain;box-shadow:0 3px 10px #2b192614}.gr .lg{margin-bottom:12px}.gr .lg img+img{margin-left:-14px}
 .det .lg{margin-bottom:26px}.det .lg img{width:104px;height:104px;padding:18px;border-radius:24px}
 .det{position:sticky;top:96px;border-radius:26px;padding:28px;border:1px solid #fff;min-height:300px;box-shadow:0 14px 40px #2b192618}
 .det h3{margin-bottom:10px}
-@media(max-width:860px){.sk{grid-template-columns:minmax(0,1fr)}.det{order:-1;top:84px;z-index:3;min-height:0;padding:16px 20px;display:grid;grid-template-columns:86px 1fr;gap:2px 14px;align-items:center}.det .lg{margin:0;grid-row:1/3}.det .lg img{width:56px;height:56px;padding:9px;border-radius:14px}.det .lg img+img{margin-left:-33px}.det h3{margin:0;font-size:19px}.det p{font-size:15px;line-height:1.35}.gr{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}.gr button{min-height:108px;padding:13px 11px}.lg img{width:42px;height:42px;padding:7px}.gr span{font-size:14px}}
+@media(max-width:860px){.sk{grid-template-columns:minmax(0,1fr)}.det{order:-1;top:84px;z-index:3;min-height:0;padding:16px 20px;display:grid;grid-template-columns:86px 1fr;gap:2px 14px;align-items:center}.det .lg{margin:0;grid-row:1/3}.det .lg img{width:56px;height:56px;padding:9px;border-radius:14px}.det .lg img+img{margin-left:-33px}.det h3{margin:0;font-size:19px}.det p{font-size:15px;line-height:1.35}.gr{grid-template-columns:repeat(auto-fill,minmax(98px,1fr))}.gr button{min-height:108px;padding:13px 6px 13px 9px}.lg img{width:42px;height:42px;padding:7px}.gr span{font-size:13px}}
 </style>
 <section id="stack"><div class="w">
   <h2><span data-en="The elements">Les éléments</span><em class="s" data-en="I build with.">avec lesquels je construis.</em></h2>
@@ -313,6 +313,8 @@ const S=[
 ['Fl','Flask',0,'L’outil d’analyse de traces automobiles chez KPIT.','The automotive trace analysis tool at KPIT.'],
 ['La','Laravel',0,'L’application de vie étudiante de l’IIT.','The IIT student life application.'],
 ['Cs','C# · .NET',0,'Développement d’applications et d’API.','Application and API development.'],
+['Mx','Microservices',0,'L’architecture du jumeau numérique.','The digital twin’s architecture.'],
+['Ap','REST API · WebSocket',0,'Les échanges entre interfaces et services, et les données en direct.','Communication between interfaces and services, and live data.'],
 ['An','Angular',1,'L’interface de gestion des visiteurs chez Clinisys.','The visitor management interface at Clinisys.'],
 ['Re','React',1,'Jumeau numérique, Portail Fournisseurs, Institut Physio.','Digital twin, supplier portal, Institut Physio.'],
 ['Nx','Next.js',1,'Deux applications complètes, avec Server Actions.','Two complete applications, with Server Actions.'],
@@ -331,13 +333,21 @@ const S=[
 ['Kf','Kafka',3,'Les échanges entre services du jumeau numérique.','Messaging between the digital twin’s services.'],
 ['Mq','MQTT',3,'Les données des capteurs du bâtiment, en direct.','Live data from the building’s sensors.'],
 ['Dk','Docker',3,'Le déploiement des microservices chez I_WAY.','Microservice deployment at I_WAY.'],
-['Li','Linux',3,'Environnement de développement et de déploiement.','Development and deployment environment.'],
-['Ci','Git · CI/CD',3,'GitLab, GitHub Actions et déploiement sur Vercel.','GitLab, GitHub Actions and Vercel deployment.'],
+['Ci','Git · CI/CD',3,'Git, GitLab et déploiement continu sur Vercel.','Git, GitLab and continuous deployment on Vercel.'],
+['Ga','GitHub Actions',3,'Automatisation des tests et des déploiements.','Automated tests and deployments.'],
+['Ag','Agile / Scrum',3,'Un travail par sprints, avec des livraisons régulières.','Working in sprints, with regular deliveries.'],
 ['Tu','JUnit · Playwright',3,'Tests unitaires, d’intégration et parcours de bout en bout.','Unit, integration and end-to-end tests.'],
 ['Rg','RAG',4,'Le chatbot qui interroge un bâtiment en langage naturel.','The chatbot that queries a building in plain language.'],
-['Mi','Mistral AI',4,'Le modèle derrière l’assistant du jumeau numérique.','The model behind the digital twin’s assistant.']];
+['Mi','Mistral AI',4,'Le modèle derrière l’assistant du jumeau numérique.','The model behind the digital twin’s assistant.'],
+['Ll','LLM · GenAI',4,'L’agent de confort du jumeau numérique, qui recommande et explique.','The digital twin’s comfort agent, which recommends and explains.'],
+['Nl','NLP',4,'Poser une question au bâtiment avec ses propres mots.','Asking the building a question in your own words.'],
+['Em','Embeddings',4,'La recherche par le sens, avec Sentence Transformers.','Search by meaning, with Sentence Transformers.'],
+['Ml','Machine Learning',4,'Prévision d’énergie et détection d’anomalies dans le bâtiment.','Energy forecasting and anomaly detection in the building.'],
+['Dl','Deep Learning',4,'Les réseaux de neurones, à la base des modèles de langage.','Neural networks, the foundation of language models.'],
+['Ph','Prophet',4,'La prévision de la consommation d’énergie.','Energy consumption forecasting.'],
+['If','Isolation Forest',4,'La détection des valeurs anormales du bâtiment.','Detecting abnormal values in the building.']];
 let cat=0,cur=1;
-const LG={Ja:['java'],Sb:['spring'],Je:['java'],Hb:['hibernate'],Py:['python'],Fa:['fastapi'],An:['angular'],Re:['react'],Nx:['nextjs'],Ts:['typescript'],Pg:['postgresql'],Or:['oracle'],Ss:['sqlserver'],Pr:['prisma','drizzle'],Kf:['kafka'],Dk:['docker'],Ci:['git'],Tu:['junit','playwright'],Rg:['rag'],Mi:['mistral'],Fl:['flask'],La:['laravel'],Cs:['csharp','dotnet'],Js:['javascript'],Ht:['html','css'],Tw:['tailwind'],Th:['threejs'],Fu:['flutter'],Su:['supabase'],Qd:['qdrant'],Mq:['mqtt'],Li:['linux']};
+const LG={Ja:['java'],Sb:['spring'],Je:['java'],Hb:['hibernate'],Py:['python'],Fa:['fastapi'],An:['angular'],Re:['react'],Nx:['nextjs'],Ts:['typescript'],Pg:['postgresql'],Or:['oracle'],Ss:['sqlserver'],Pr:['prisma','drizzle'],Kf:['kafka'],Dk:['docker'],Ci:['git'],Tu:['junit','playwright'],Rg:['rag'],Mi:['mistral'],Fl:['flask'],La:['laravel'],Cs:['csharp','dotnet'],Js:['javascript'],Ht:['html','css'],Tw:['tailwind'],Th:['threejs'],Fu:['flutter'],Su:['supabase'],Qd:['qdrant'],Mq:['mqtt'],Mx:['microservices'],Ap:['restapi','websocket'],Ga:['githubactions'],Ag:['agile'],Ll:['llm'],Nl:['nlp'],Em:['embeddings'],Ml:['ml'],Dl:['deep'],Ph:['prophet'],If:['iforest']};
 const logo=k=>`<i class="lg">${LG[k].map(n=>`<img src="img/logos/${n}.svg" width="50" height="50" alt="">`).join('')}</i>`;
 const det=()=>{const s=S[cur];$('det').className='det k'+s[2];$('det').innerHTML=`${logo(s[0])}<h3>${s[1]}</h3><p>${t(s[3],s[4])}</p>`;document.querySelectorAll('#gr button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===cur))};
 const grid=()=>{$('fil').innerHTML=C.map((c,i)=>`<button data-c="${i}" aria-pressed="${i===cat}">${t(...c)}</button>`).join('');
