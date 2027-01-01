@@ -100,15 +100,15 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 #profil h2{font-size:clamp(36px,3.75vw,52px)}.pa .lead{margin-top:24px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
 dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}.fg,.fg>span{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px}.fg>span{gap:8px}.fg img{border-radius:50%;box-shadow:0 0 0 1px #2b192618}
 .hi2{display:grid;gap:24px}.hi2 .lead{margin:0;max-width:620px}.hi2 .cta{margin-top:24px}
-.tour{position:relative;padding-top:190px}.tour::before{content:"";position:absolute;inset:40px 0 auto;height:150px}
-.ic{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin:0;border:0}
-.ic>div{display:block;position:relative;padding:22px 20px 24px;border:1px solid #fff;border-radius:24px;min-height:212px;cursor:pointer;transition:box-shadow .4s,transform .4s;box-shadow:0 8px 22px #2b192612}
+.pf{display:grid;gap:40px}.tour{position:relative}
+.ic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0;border:0}
+.ic>div{display:block;position:relative;padding:18px 122px 18px 20px;border:1px solid #fff;border-radius:24px;min-height:140px;cursor:pointer;transition:box-shadow .4s,transform .4s;box-shadow:0 8px 22px #2b192612}
 .ic>div.on{box-shadow:0 22px 44px #2b192630,0 0 0 2px var(--a)}.ic dt{font-size:15px;color:var(--a);font-weight:600}
-.ic dd{text-align:left;margin-top:14px;font-weight:500;font-size:16px;line-height:1.5}.ic em{display:block;font:italic 400 clamp(23px,2.35vw,32px)/1.1 SKItalic,Georgia,serif;letter-spacing:-.02em;margin-bottom:8px;color:var(--ink)}
-.ic em img{display:inline-block;width:25px;height:25px;border-radius:50%;margin-right:9px;vertical-align:-3px}.ic p{display:flex;justify-content:space-between;gap:10px;max-width:190px}.ic p b{font:500 14px/1.7 SKMono,monospace;color:var(--a)}
+.ic>div:last-child{grid-column:1/-1}.crtf{display:flex;align-items:baseline;gap:10px}.ic dd{text-wrap:balance;text-align:left;margin-top:10px;font-weight:500;font-size:16px;line-height:1.5}.ic em{display:block;font:italic 400 30px/1.1 SKItalic,Georgia,serif;letter-spacing:-.02em;margin-bottom:8px;color:var(--ink)}
+.ic em img{display:inline-block;width:25px;height:25px;border-radius:50%;margin-right:9px;vertical-align:-3px}.ic p{display:flex;justify-content:space-between;gap:10px;max-width:136px}.ic p b{font:500 14px/1.7 SKMono,monospace;color:var(--a)}
 .i0{--a:#a4452f;background:linear-gradient(160deg,#fff0e8,#f9d9cd)}.i1{--a:#a3304f;background:linear-gradient(160deg,#fff3f4,#f6d3da)}.i2{--a:#5b4a9c;background:linear-gradient(160deg,#f6f2ff,#dcd3f6)}.i3{--a:#855611;background:linear-gradient(160deg,#fff8ea,#f5e0bb)}.i4{--a:#2f6a58;background:linear-gradient(160deg,#f0faf5,#cfe8dd)}
-.cat{position:absolute;left:0;top:0;width:160px;height:124px;pointer-events:none;z-index:2}.cat svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 5px 4px #2b192630)}
-.cat .bb{position:absolute;left:50%;bottom:calc(100% + 2px);translate:-50% 0;white-space:nowrap;padding:7px 14px;border-radius:14px;background:#fff;color:var(--ink);font-size:15px;font-weight:600;line-height:1.3;box-shadow:0 6px 18px #2b192622;transition:opacity .25s,scale .25s;transform-origin:50% 100%}
+.cat{position:absolute;left:0;top:0;width:118px;height:91px;pointer-events:none;z-index:2}.cat svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 5px 4px #2b192630)}
+.cat .bb{position:absolute;left:50%;bottom:calc(100% + 2px);translate:-50% 0;white-space:nowrap;padding:5px 10px;border-radius:14px;background:#fff;color:var(--ink);font-size:13px;font-weight:600;line-height:1.3;box-shadow:0 6px 18px #2b192622;transition:opacity .25s,scale .25s;transform-origin:50% 100%}
 .cat .bb::after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid #0000;border-top-color:#fff;border-bottom:0}.cat.go .bb{opacity:0;scale:.6}
 .cat .st,.cat .p{display:none}.cat:not(.go) .st{display:block}.cat:not(.go) .wk{display:none}.cat.l .wk{transform:scaleX(-1);transform-origin:80px 0}
 .cat[data-i="0"] .p0,.cat[data-i="1"] .p1,.cat[data-i="3"] .p3,.cat[data-i="4"] .p4{display:block;animation:pop .45s cubic-bezier(.3,1.6,.5,1);transform-box:fill-box;transform-origin:50% 100%}@keyframes pop{from{transform:scale(0)}}
@@ -117,18 +117,18 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 .tl2{transform-origin:106px 112px;animation:tl 1.1s ease-in-out infinite alternate}.hd{animation:hd .44s ease-in-out infinite alternate}.st .hd{animation:tilt 3.4s ease-in-out infinite alternate;transform-origin:80px 66px}@keyframes hd{to{transform:translateY(2px)}}@keyframes tilt{0%,35%{transform:rotate(-4deg)}65%,100%{transform:rotate(5deg)}}
 .ey{transform-origin:0 -3px;animation:ey 3.6s infinite}@keyframes ey{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
 .fl{animation:fl2 .8s ease-in-out infinite alternate}@keyframes fl2{from{transform:rotate(0)}to{transform:rotate(var(--r))}}
-@media(max-width:1000px){.tour{padding-top:34px}.ic{grid-template-columns:repeat(2,minmax(0,1fr))}.ic>div{min-height:196px;padding-right:130px}.ic>div:last-child{grid-column:1/-1}.cat{width:118px;height:91px}.cat .bb{font-size:13px;padding:5px 10px}.ic em{font-size:30px}}
-@media(max-width:760px){.ic{grid-template-columns:minmax(0,1fr)}.ic>div{min-height:176px}}
+@media(min-width:1240px){.pf{grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:48px;align-items:center}#profil .hi2 h2{font-size:clamp(38px,3.1vw,43px)}.ic em{font-size:clamp(24px,2vw,30px)}}
+@media(max-width:760px){.ic{grid-template-columns:minmax(0,1fr)}.ic>div{min-height:140px}}
 </style>
 <section id="profil"><div class="w">
-  <div class="hi2"><h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2><div><p class="lead" data-en="I’m Sabrine, a full stack and AI engineer. I build the whole application, from the screen people use to the data behind it. I also develop AI features that make it smarter and more useful.">Je suis Sabrine, ingénieure full stack et IA. Je construis l’application entière, de l’écran que l’on utilise aux données qui la portent. J’y développe aussi des fonctionnalités d’IA qui la rendent plus intelligente et plus utile.</p>
+  <div class="pf"><div class="hi2"><h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2><div><p class="lead" data-en="I’m Sabrine, a full stack and AI engineer. I build the whole application, from the screen people use to the data behind it. I also develop AI features that make it smarter and more useful.">Je suis Sabrine, ingénieure full stack et IA. Je construis l’application entière, de l’écran que l’on utilise aux données qui la portent. J’y développe aussi des fonctionnalités d’IA qui la rendent plus intelligente et plus utile.</p>
     <div class="cta"><a class="btn" id="cv" href="assets/CV-Sabrine-Kessentini.pdf" download><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a><a class="btn g" href="#projets"><span data-en="See my projects">Voir mes projets</span><span>→</span></a></div></div></div>
   <div class="tour" id="tour">
     <dl class="ic">
       <div class="i0"><dt data-en="Based in">Basée à</dt><dd><em>Sfax</em><span data-en="Tunisia">Tunisie</span></dd></div>
       <div class="i1"><dt data-en="Nationalities">Nationalités</dt><dd><em><img src="img/flags/ch.svg" alt=""><span data-en="Swiss">Suisse</span></em><em><img src="img/flags/tn.svg" alt=""><span data-en="Tunisian">Tunisienne</span></em></dd></div>
       <div class="i2"><dt data-en="Languages">Langues</dt><dd><p><span data-en="Arabic">Arabe</span><b>♥</b></p><p><span data-en="French">Français</span><b>B2</b></p><p><span data-en="English">Anglais</span><b>B2</b></p><p><span data-en="German">Allemand</span><b>A2</b></p></dd></div>
-      <div class="i3"><dt data-en="Certifications">Certifications</dt><dd><em>Python</em>Certiport<em style="margin-top:12px">CCNAv7</em>Cisco</dd></div>
+      <div class="i3"><dt data-en="Certifications">Certifications</dt><dd><span class="crtf"><em>Python</em>Certiport</span><span class="crtf"><em>CCNAv7</em>Cisco</span></dd></div>
       <div class="i4"><dt data-en="Mobility">Mobilité</dt><dd><em data-en="International">Internationale</em><span data-en="No visa needed in Switzerland and the EU">Sans visa en Suisse et dans l’UE</span></dd></div>
     </dl>
     <div class="cat" id="cat" data-i="0" aria-hidden="true"><span class="bb" id="bb"></span><svg viewBox="0 0 160 124" width="160" height="124"><defs><g id="ch"><path d="M-27-8l3-27q1-5 6-2l16 13z" fill="#261b27"/><path d="M27-8l-3-27q-1-5-6-2L2-24z" fill="#261b27"/><path d="M-22-17l2-13 9 8z" fill="#f2a7b5"/><path d="M22-17l-2-13-9 8z" fill="#f2a7b5"/><ellipse rx="31" ry="26" fill="#261b27"/><path d="M0-17C3-6 8 0 17 5c8 7 1 20-17 20S-25 12-17 5C-8 0-3-6 0-17z" fill="#fffaf6"/><g class="ey"><ellipse cx="-14" cy="-3" rx="7.500" ry="8.500" fill="#c9e88a"/><ellipse cx="14" cy="-3" rx="7.500" ry="8.500" fill="#c9e88a"/><ellipse cx="-13.500" cy="-2.500" rx="5" ry="7" fill="#17101a"/><ellipse cx="13.500" cy="-2.500" rx="5" ry="7" fill="#17101a"/><circle cx="-11.500" cy="-6" r="2.300" fill="#fff"/><circle cx="15.500" cy="-6" r="2.300" fill="#fff"/></g><ellipse cx="-15" cy="11" rx="4.500" ry="2.800" fill="#f7b3bf" opacity=".75"/><ellipse cx="15" cy="11" rx="4.500" ry="2.800" fill="#f7b3bf" opacity=".75"/><path d="M-3.500 7h7L0 11z" fill="#e57f95" stroke="#e57f95" stroke-linejoin="round" stroke-width="1.500"/><path d="M0 11.500v2.500q-4 5-8 1M0 14q4 5 8 1" fill="none" stroke="#5b4350" stroke-width="1.600" stroke-linecap="round"/><path d="M-24 8l-15-3M-24 12l-15 2M24 8l15-3M24 12l15 2" stroke="#b9a9b6" stroke-width="1.200" stroke-linecap="round"/></g></defs>
@@ -138,7 +138,7 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 <g class="p p0"><path d="M136 104c-12-16-17-23-17-32a17 17 0 0 1 34 0c0 9-5 16-17 32z" fill="#c2476a"/><circle cx="136" cy="72" r="6.500" fill="#fffaf6"/></g>
 <g class="p p3"><path d="M80 4l34 12-34 12-34-12z" fill="#7a1435"/><path d="M62 22v9q18 8 36 0v-9l-18 6z" fill="#5c0c27"/><path d="M80 16l28 3v14" fill="none" stroke="#f0bd52" stroke-width="2"/><circle cx="108" cy="35" r="3.500" fill="#f0bd52"/></g>
 <g class="p p4"><path d="M129 88v-7h14v7" fill="none" stroke="#4d3f88" stroke-width="4"/><rect x="117" y="88" width="38" height="31" rx="6" fill="#6656a8"/><path d="M125 88v31M147 88v31" stroke="#4d3f88" stroke-width="3"/><circle cx="136" cy="103" r="5" fill="#fbe0d6"/></g></g></svg></div>
-  </div>
+  </div></div>
 </div></section>
 
 <style>
@@ -346,8 +346,8 @@ $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 {const tour=$('tour'),cat=$('cat'),box=[...tour.querySelectorAll('.ic>div')],still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const MIAOU=[['C’est chez nous !','This is home!'],['Deux drapeaux !','Two flags!'],['Marhba ! Bonjour !','Marhba! Hello!'],['Diplômée, miaou !','Certified, meow!'],['On part où ?','Where to next?']];
 let at=0,x=0,y=0,run=null,tm=0,vis=false;
-const spot=i=>{const b=box[i],o=b.parentElement,wide=innerWidth>1000,w=cat.offsetWidth,h=cat.offsetHeight,l=b.offsetLeft,tp=b.offsetTop;
-return wide?[l+b.offsetWidth/2-w/2,tp-h+5]:[l+b.offsetWidth-w-8,tp+b.offsetHeight-h-6]};
+const spot=i=>{const b=box[i],w=cat.offsetWidth,h=cat.offsetHeight,l=b.offsetLeft,tp=b.offsetTop;
+return [l+b.offsetWidth-w-8,tp+b.offsetHeight-h-6]};
 const put=()=>{cat.style.transform=`translate(${x}px,${y}px)`};
 const sit=()=>{cat.classList.remove('go','up','l');cat.dataset.i=at;$('bb').textContent=t(...MIAOU[at]);box.forEach((b,i)=>b.classList.toggle('on',i===at))};
 const wait=ms=>{clearTimeout(tm);if(!still)tm=setTimeout(()=>vis?go((at+1)%box.length):wait(800),ms)};
