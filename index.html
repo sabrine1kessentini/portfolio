@@ -267,7 +267,9 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 .spin{flex:none;width:clamp(110px,15vw,176px);}.spin text{transform-origin:80px 80px;animation:sp 18s linear infinite;font:500 15.5px SKMono,monospace;fill:var(--wine);letter-spacing:.06em}
 .cb{display:flex;flex-wrap:wrap;gap:12px;margin:38px 0 22px}
 footer{margin-top:70px;border-top:1px solid #7a143530;padding:26px 0 34px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:15px}
-footer a{padding:10px 0}
+footer{align-items:center}.up{display:inline-flex;align-items:center;gap:14px;font-weight:500;font-size:17px;color:var(--wine);text-decoration:none}
+.up i{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff;box-shadow:0 10px 24px #6c0f2e45;transition:transform .25s}.up:hover i{transform:translateY(-5px)}
+@media(max-width:560px){footer{gap:12px 8px}.up{margin-left:auto;gap:10px;font-size:16px}.up i{width:52px;height:52px;border-radius:16px}}.up svg{animation:mo 1.6s ease-in-out infinite}@keyframes mo{0%,100%{transform:translateY(3px)}50%{transform:translateY(-4px)}}
 </style>
 <section class="ct" id="contact"><div class="w">
   <div class="cg"><h2><span data-en="Got a problem">Un problème</span><em class="s" data-en="to solve?">à résoudre&nbsp;?</em></h2>
@@ -276,7 +278,7 @@ footer a{padding:10px 0}
   <div class="cb"><a class="btn" id="ml" href="mailto:kessentini1928@gmail.com"><span>kessentini1928@gmail.com</span><span>→</span></a>
     <button class="btn g" id="cp1" data-en="Copy the address">Copier l’adresse</button>
     <a class="btn g" href="https://www.linkedin.com/in/sabrine-kessentini-188619398" target="_blank" rel="noopener"><span>LinkedIn</span><span>↗</span></a></div>
-  <footer><span>© 2026 Sabrine Kessentini</span><a href="#top" data-en="Back to top ↑">Haut de page ↑</a></footer>
+  <footer><span>© 2026 Sabrine Kessentini</span><a class="up" href="#top"><span data-en="Back to top">Haut de page</span><i><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></i></a></footer>
 </div></section>
 </main>
 
