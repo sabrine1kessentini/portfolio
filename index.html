@@ -98,19 +98,12 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 <style>
 #profil{padding-block:clamp(48px,6vw,84px)}
 .pa{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(34px,5vw,72px);align-items:center}
-#profil h2{font-size:clamp(36px,3.75vw,52px)}.pa .lead{margin-top:24px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+#profil h2{font-size:clamp(36px,3.75vw,52px)}.pa .lead{margin-top:24px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
 dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}.fg,.fg>span{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px}.fg>span{gap:8px}.fg img{border-radius:50%;box-shadow:0 0 0 1px #2b192618}
-.ly{border-radius:30px;padding:clamp(18px,2.4vw,30px);background:linear-gradient(165deg,#fffaf8,#e9e2f8);border:1px solid #fff;box-shadow:0 26px 60px #2b192622}
-.ly .top{display:flex;justify-content:space-between;align-items:center;gap:14px}.ly h3{font-size:22px}
-#ask{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--wine);color:#fff;font:500 15px SKSans,sans-serif;cursor:pointer}#ask:disabled{opacity:.55;cursor:default}
-.iso{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;height:354px;margin-top:16px}
-.iso svg{width:100%;height:354px;overflow:visible}.sl{cursor:pointer;transition:transform .45s cubic-bezier(.3,1.4,.5,1),opacity .3s;opacity:.72}.sl.on{transform:translateY(-12px);opacity:1}
-.lb{display:grid;grid-template-rows:repeat(4,74px);padding-top:23px}
-.lb button{align-self:center;min-height:62px;padding:8px 12px;border:1px solid #0000;border-radius:14px;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:background .3s}.lb button:hover{background:#ffffff80}.lb button[aria-pressed=true]{background:#fff;border-color:var(--line);box-shadow:0 8px 20px #2b192614}
-.lb b{display:block;font-weight:600;font-size:17px;line-height:1.25}.lb span{display:block;font:500 12px/1.35 SKMono,monospace;color:var(--soft)}
-.ex{margin-top:14px;padding:16px 18px;border-radius:16px;background:#fff;min-height:112px}.ex p:first-child{font-weight:600;line-height:1.4}.ex p+p{margin-top:6px;font-size:15px;line-height:1.45;color:var(--soft)}
+.pc{border-radius:30px;padding:clamp(22px,3vw,38px);background:linear-gradient(165deg,#fffaf8,#e9e2f8);border:1px solid #fff;box-shadow:0 26px 60px #2b192622}
+.ph{display:flex;align-items:center;gap:16px;margin-bottom:24px}.ph img{flex:none}.ph h3{font-size:25px}.ph p{margin-top:3px;color:var(--soft);font-size:16px}.pc dl div{padding:14px 0}.pc dl div:last-child{border:0;padding-bottom:0}
 @media(max-width:860px){.pa{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:480px){.cta .btn{flex:1 1 100%}.iso{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:8px}.lb button{padding:8px}.ex{min-height:150px}.ly .top{flex-wrap:wrap}}
+@media(max-width:480px){.cta .btn{flex:1 1 100%}}
 </style>
 <section id="profil"><div class="w">
   <div class="pa">
@@ -118,6 +111,9 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <h2><span data-en="Building things">Construire des choses</span><em class="s" data-en="that stay standing.">qui tiennent debout.</em></h2>
       <p class="lead" data-en="I’m Sabrine, a full stack and AI engineer. I build the whole application, from the screen people use to the data behind it. I also develop AI features that make it smarter and more useful.">Je suis Sabrine, ingénieure full stack et IA. Je construis l’application entière, de l’écran que l’on utilise aux données qui la portent. J’y développe aussi des fonctionnalités d’IA qui la rendent plus intelligente et plus utile.</p>
       <div class="cta"><a class="btn" id="cv" href="assets/CV-Sabrine-Kessentini.pdf" download><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a><a class="btn g" href="#projets"><span data-en="See my projects">Voir mes projets</span><span>→</span></a></div>
+    </div>
+    <div class="pc">
+      <div class="ph"><img src="img/logo.svg" width="60" height="60" alt=""><div><h3>Sabrine Kessentini</h3><p data-en="Full stack &amp; AI engineer">Ingénieure full stack &amp; IA</p></div></div>
       <dl>
         <div><dt data-en="Based in">Basée à</dt><dd data-en="Sfax, Tunisia">Sfax, Tunisie</dd></div>
         <div><dt data-en="Nationalities">Nationalités</dt><dd class="fg"><span><img src="img/flags/ch.svg" width="22" height="22" alt=""><span data-en="Swiss">Suisse</span></span><span><img src="img/flags/tn.svg" width="22" height="22" alt=""><span data-en="Tunisian">Tunisienne</span></span></dd></div>
@@ -125,11 +121,6 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
         <div><dt>Certifications</dt><dd>Python (Certiport), CCNAv7 (Cisco)</dd></div>
         <div><dt data-en="Mobility">Mobilité</dt><dd data-en="Open to international work,<br>no visa needed in Switzerland and the EU">Ouverte à l’international,<br>sans visa en Suisse et dans l’UE</dd></div>
       </dl>
-    </div>
-    <div class="ly" id="ly">
-      <div class="top"><h3 data-en="Four layers, one whole">Quatre couches, un tout</h3><button id="ask" data-en="Follow a question">Suivre une question</button></div>
-      <div class="iso"><svg viewBox="0 0 280 354" preserveAspectRatio="none" aria-hidden="true"><g class="sl" data-i="3"><path d="M10 282l130 50v18l-130-50z" fill="#c492ab"/><path d="M270 282l-130 50v18l130-50z" fill="#a97690"/><path d="M140 232l130 50-130 50L10 282z" fill="#ecc9da"/><path d="M140 246l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="sl" data-i="2"><path d="M10 208l130 50v18l-130-50z" fill="#6c0f2e"/><path d="M270 208l-130 50v18l130-50z" fill="#520a22"/><path d="M140 158l130 50-130 50L10 208z" fill="#9c2a4e"/><path d="M140 172l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="sl" data-i="1"><path d="M10 134l130 50v18l-130-50z" fill="#9184cc"/><path d="M270 134l-130 50v18l130-50z" fill="#7769b4"/><path d="M140 84l130 50-130 50L10 134z" fill="#c9bdf0"/><path d="M140 98l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g><g class="sl" data-i="0"><path d="M10 60l130 50v18l-130-50z" fill="#d99a8c"/><path d="M270 60l-130 50v18l130-50z" fill="#c27f72"/><path d="M140 10l130 50-130 50L10 60z" fill="#f6cfc4"/><path d="M140 24l94 36-94 36-94-36z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/></g></svg><div class="lb" id="lb"><button data-i="0"><b data-en="Interface">Interface</b><span>React · Angular · Next.js</span></button><button data-i="1"><b data-en="API">API</b><span>Java · Spring Boot · Kafka</span></button><button data-i="2"><b data-en="AI">IA</b><span>Python · FastAPI · Mistral AI</span></button><button data-i="3"><b data-en="Data">Données</b><span>PostgreSQL · SQL Server</span></button></div></div>
-      <div class="ex" id="ex" aria-live="polite"><p></p><p></p></div>
     </div>
   </div>
 </div></section>
@@ -335,23 +326,6 @@ $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
 
-/* Les quatre couches : explorer, ou suivre une question de l’écran aux données */
-const LY=[
-[['Des écrans clairs, pensés pour ceux qui les utilisent.','Clear screens, designed for the people who use them.'],['Sites web, tableaux de bord et espaces d’administration.','Websites, dashboards and admin areas.']],
-[['Les règles métier : qui a le droit, quand, et sinon quoi.','The business rules: who may, when, and what if not.'],['API REST, microservices et droits d’accès.','REST APIs, microservices and access rights.']],
-[['Une IA qui part des vraies données et explique ses choix.','AI that starts from real data and explains its choices.'],['Chatbots, prédictions et détection d’anomalies.','Chatbots, forecasting and anomaly detection.']],
-[['La fondation : si elle est solide, le reste tient.','The foundation: when it is solid, the rest stands.'],['Modélisation, requêtes et règles garanties en base.','Data modelling, queries and rules enforced in the database.']]];
-const QS=[[0,['« Quelles commandes sont en retard ? »','“Which orders are late?”'],['1/5 · La question est posée dans le chat.','1/5 · The question is typed in the chat.']],
-[1,['La demande passe par l’API.','The request goes through the API.'],['2/5 · Elle est transmise au bon service.','2/5 · It is passed to the right service.']],
-[2,['L’IA comprend ce qui est demandé.','The AI understands what is being asked.'],['3/5 · Elle sait quelles informations chercher.','3/5 · It knows which information to look for.']],
-[3,['Les données de l’application sont consultées.','The application’s data is looked up.'],['4/5 · La réponse s’appuie sur elles.','4/5 · The answer is based on it.']],
-[0,['La réponse s’affiche, en langage clair.','The answer appears, in plain language.'],['5/5 · Toutes les couches ont travaillé ensemble.','5/5 · Every layer worked together.']]];
-let lay=0,qt=0;
-const show=(i,a,b)=>{lay=i;document.querySelectorAll('.sl').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));document.querySelectorAll('#lb button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.i===i));const p=$('ex').children;p[0].textContent=t(...a);p[1].textContent=t(...b)};
-const layer=i=>{clearTimeout(qt);$('ask').disabled=false;show(i,...LY[i])};
-$('ly').onclick=e=>{const g=e.target.closest('.sl,#lb button');if(g)layer(+g.dataset.i)};
-$('ask').onclick=()=>{$('ask').disabled=true;let n=0;const step=()=>{show(...QS[n++]);if(n<QS.length)qt=setTimeout(step,2300);else $('ask').disabled=false};step()};
-
 /* Carrousel, copie */
 const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
 $('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mv(d)}};
@@ -362,7 +336,7 @@ document.querySelectorAll('.dm video').forEach(v=>{if(matchMedia('(prefers-reduc
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
 car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
-grid();link();layer(lay);};
+grid();link();};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
 
