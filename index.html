@@ -101,7 +101,9 @@ nav a.on{background:linear-gradient(160deg,#9c2a4e,#6c0f2e);color:#fff}
 #profil h2{font-size:clamp(36px,3.75vw,52px)}.pa .lead{margin-top:24px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
 dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:20px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}dt{color:var(--soft)}dd{margin:0;text-align:right;font-weight:600}.fg,.fg>span{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px}.fg>span{gap:8px}.fg img{border-radius:50%;box-shadow:0 0 0 1px #2b192618}
 .pc{border-radius:30px;padding:clamp(22px,3vw,38px);background:linear-gradient(165deg,#fffaf8,#e9e2f8);border:1px solid #fff;box-shadow:0 26px 60px #2b192622}
-.ph{display:flex;align-items:center;gap:16px;margin-bottom:24px}.ph img{flex:none}.ph h3{font-size:25px}.ph p{margin-top:3px;color:var(--soft);font-size:16px}.pc dl div{padding:14px 0}.pc dl div:last-child{border:0;padding-bottom:0}
+.pc{padding-top:0;overflow:hidden}.s3{position:relative;display:grid;place-items:center;width:calc(100% + 2*clamp(22px,3vw,38px));height:300px;margin:0 calc(-1*clamp(22px,3vw,38px)) 24px;padding:0;border:0;font:inherit;cursor:pointer;background:radial-gradient(ellipse 30% 7% at 50% 87%,#2b192638,#2b192600),radial-gradient(circle at 50% 45%,#fffdfb,#f6d9d6 55%,#d5cbf3)}
+.s3 canvas{position:absolute;inset:0;width:100%;height:100%}.s3.ok img{visibility:hidden}.s3 .m{position:absolute;right:16px;bottom:12px;display:none}.s3.ok .m{display:block}
+.ph{margin-bottom:18px}.ph h3{font-size:25px}.ph p{margin-top:3px;color:var(--soft);font-size:16px}.pc dl div{padding:14px 0}.pc dl div:last-child{border:0;padding-bottom:0}
 @media(max-width:860px){.pa{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.cta .btn{flex:1 1 100%}}
 </style>
@@ -113,7 +115,8 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <div class="cta"><a class="btn" id="cv" href="assets/CV-Sabrine-Kessentini.pdf" download><span data-en="Download my CV">Télécharger mon CV</span><span>↓</span></a><a class="btn g" href="#projets"><span data-en="See my projects">Voir mes projets</span><span>→</span></a></div>
     </div>
     <div class="pc">
-      <div class="ph"><img src="img/logo.svg" width="60" height="60" alt=""><div><h3>Sabrine Kessentini</h3><p data-en="Full stack &amp; AI engineer">Ingénieure full stack &amp; IA</p></div></div>
+      <button class="s3" id="s3" aria-label="Logo S en 3D, reconstruire"><img src="img/logo.svg" width="120" height="120" alt=""><span class="m" data-en="Tap to rebuild ↻">Touchez pour reconstruire ↻</span></button>
+      <div class="ph"><div><h3>Sabrine Kessentini</h3><p data-en="Full stack &amp; AI engineer">Ingénieure full stack &amp; IA</p></div></div>
       <dl>
         <div><dt data-en="Based in">Basée à</dt><dd data-en="Sfax, Tunisia">Sfax, Tunisie</dd></div>
         <div><dt data-en="Nationalities">Nationalités</dt><dd class="fg"><span><img src="img/flags/ch.svg" width="22" height="22" alt=""><span data-en="Swiss">Suisse</span></span><span><img src="img/flags/tn.svg" width="22" height="22" alt=""><span data-en="Tunisian">Tunisienne</span></span></dd></div>
@@ -325,6 +328,10 @@ p.textContent=ok?t('Accès ouvert. Cet appareil détient le lien.','Access grant
 $('lk').textContent=t('Lien : ','Link: ')+(ref?t('transfert détecté, réservé au détenteur','forwarding detected, owner only'):own===null?t('envoyé, jamais ouvert','sent, never opened'):t('actif','active'))};
 [0,1].forEach(i=>$('d'+i).querySelector('button').onclick=()=>{seen[i]=1;if(own===null)own=i;else if(own!==i)ref=true;link()});
 $('rs').onclick=()=>{own=null;ref=false;seen=[0,0];link()};
+
+/* Logo 3D : chargé seulement à l'approche de la section */
+{const el=$('s3'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){o.disconnect();import('./js/logo3d.js').then(m=>m.start(el,still)).catch(()=>{})}},{rootMargin:'300px'}).observe(el)}
 
 /* Carrousel, copie */
 const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
