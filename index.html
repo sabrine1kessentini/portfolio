@@ -142,7 +142,7 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 </div></section>
 
 <style>
-.case{border-radius:34px;padding:clamp(22px,4vw,56px);margin-top:44px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(26px,4vw,60px);align-items:center;border:1px solid #fff}
+.case{border-radius:34px;padding:clamp(20px,2.8vw,38px) clamp(22px,4vw,56px);margin-top:44px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(26px,4vw,60px);align-items:center;border:1px solid #fff}
 .c1{background:linear-gradient(150deg,#fbe0d6,#f8ebe4 60%,#f4e2ea)}.c2{background:linear-gradient(200deg,#0b2e33,#134a4b);color:#fffbf5;border-color:#0b2e33}
 .case h3{font-size:clamp(32px,3.8vw,48px);line-height:1.02;letter-spacing:-.045em;margin:10px 0 16px}
 .case ul{padding:0;margin:20px 0 0;list-style:none}.case li{padding:12px 0;border-top:1px solid #0000001c;line-height:1.45}
@@ -154,78 +154,79 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 
 .c3{background:linear-gradient(150deg,#e6e0f6,#f1ebfa 55%,#fbe6ee)}
 .c3 .m{color:#5b4a78}.c3 .win video{display:block;width:100%;aspect-ratio:1280/630;background:#fff}.dm{margin:0}.dm figcaption{margin-top:14px;font-size:15px;line-height:1.5;color:var(--soft)}
-.case{padding:clamp(20px,2.6vw,36px) clamp(20px,3.2vw,44px);gap:22px clamp(24px,3.4vw,48px);grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.case.c2{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
-.case h3{font-size:clamp(28px,2.5vw,38px);margin:6px 0 10px}.case .lead{font-size:16.5px;line-height:1.45}.case ul{margin-top:14px}.case .tx li{padding:8px 0;font-size:15.5px;line-height:1.4}.case .chips{margin:12px 0 16px;gap:6px}.case .chips span{font-size:12px;letter-spacing:-.02em;padding:5px 8px}.dm figcaption{margin-top:10px;font-size:14px}
-.acts{display:flex;flex-wrap:wrap;gap:10px}.acts .btn,.tout{min-height:50px;padding:0 15px;font-size:15.5px;white-space:nowrap}.acts .btn{gap:12px}
-.tout{display:inline-flex;align-items:center;gap:7px;border-radius:14px;border:2px solid #8c1f42;background:#fff;color:#8c1f42;font-family:SKSans,sans-serif;font-weight:600;letter-spacing:-.01em;cursor:pointer;box-shadow:0 10px 24px #5c0c2726;transition:background .25s,color .25s}
-.tout:hover{background:#8c1f42;color:#fff}.c2 .tout{background:#8fe3c8;border-color:#8fe3c8;color:#0b2e33}.c2 .tout:hover{background:#fff;border-color:#fff}
-.ma,.ouvre .vo,.ouvre .clic{display:none}.ouvre .ma{display:inline}.clic{overflow:visible;flex:none;width:24px;height:24px}
-@media(prefers-reduced-motion:no-preference){.doi{animation:doi 2.4s ease-in-out infinite;transform-origin:8px 7px}.ond{animation:ond 2.4s ease-out infinite}.ouvre .spc{animation:arr .35s ease-out}}
-@keyframes doi{0%,45%,100%{transform:translate(4px,4px)}60%{transform:none}67%{transform:scale(.86)}75%{transform:none}}@keyframes ond{0%,64%,100%{opacity:0}70%,84%{opacity:1}}@keyframes arr{from{opacity:0;transform:translateY(10px)}}
-/* Ouvert : la liste prend la place du projet, la carte garde sa hauteur */
-.case:not(.ouvre) .spc,.ouvre .win,.ouvre .dm,.ouvre .tx>:not(h3,.acts),.ouvre .btn{display:none}.case.ouvre{align-content:center}.ouvre .tx{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.ouvre h3{margin:0}.case .spc ul{margin-top:8px}.case .spc li{padding:7px 0;font-size:14.5px}.case .spc>div{padding:18px 18px 10px}
+.tout{grid-column:1/-1;text-align:center}.tout .spc{text-align:left}
+.tout summary{display:inline-flex;align-items:center;gap:14px;min-height:56px;padding:0 24px 0 28px;border-radius:14px;border:2px solid #8c1f42;background:#fff;color:#8c1f42;font-weight:600;font-size:17px;cursor:pointer;list-style:none;box-shadow:0 10px 24px #5c0c2726;transition:background .25s,color .25s,transform .25s}.tout summary::-webkit-details-marker{display:none}
+.tout summary:hover{background:#8c1f42;color:#fff;transform:translateY(-2px)}.c2 .tout summary{background:#8fe3c8;border-color:#8fe3c8;color:#0b2e33}.c2 .tout summary:hover{background:#fff;border-color:#fff}
+.tout .ma,.tout[open] .vo,.tout[open] .ond{display:none}.tout[open] .ma{display:inline}.clic{overflow:visible;flex:none}
+@media(prefers-reduced-motion:no-preference){.tout:not([open]) .doi{animation:doi 2.4s ease-in-out infinite;transform-origin:8px 7px}.tout:not([open]) .ond{animation:ond 2.4s ease-out infinite}}
+@keyframes doi{0%,45%,100%{transform:translate(4px,4px)}60%{transform:none}67%{transform:scale(.86)}75%{transform:none}}@keyframes ond{0%,64%,100%{opacity:0}70%,84%{opacity:1}}
+.tout .spc{margin:22px 0 24px}@media(max-width:560px){.tout summary{padding:0 14px 0 16px;gap:10px;font-size:15.5px;letter-spacing:-.01em;white-space:nowrap}}.case li{padding:10px 0}.case .lead{line-height:1.5}.case .chips{margin:16px 0}.case .chips:last-child{margin-bottom:0}
 .spc{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.spc>div{padding:22px 20px 14px;border-radius:20px;background:#fffaf8}.spc>div:last-child{background:linear-gradient(160deg,#8c1f42,#5c0c27);color:#fdeae4}
 .spc h4{margin:0;font-size:20px;line-height:1.2;letter-spacing:-.02em;font-weight:600}.spc ul{margin-top:12px}.spc li{padding:9px 0;font-size:15.5px;line-height:1.35}.spc>div:last-child li{border-color:#ffffff2e}
 .c2 .spc>div{color:var(--ink)}.c2 .spc li{border-color:#0000001c}.c2 .spc>div:last-child{background:#8fe3c8}
 @media(max-width:1000px){.spc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.spc{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:860px){.case,.case.c2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.case{gap:14px;padding:20px 18px}.case h3{font-size:27px}.case .lead{font-size:15.5px;line-height:1.4}.case .tx li{padding:7px 0;font-size:0}.case .tx li b{font-size:15px}.case.ouvre{align-content:start}.case .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:0 -18px;padding-right:18px}.case .chips span{flex:none}.dm figcaption{display:none}.win::before{height:20px}.acts .btn,.tout{width:100%;justify-content:center;min-height:46px}.acts .btn{justify-content:space-between}
-.case .spc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:-18px;padding-inline:18px;scroll-padding:18px;scrollbar-width:none}.case:not(.ouvre) .spc{display:none}.case .spc>div{flex:0 0 82%;scroll-snap-align:start}.ouvre .tout{width:auto}}
+@media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="projets" style="padding-top:20px"><div class="w">
   <h2><span data-en="Three real needs,">Trois besoins réels,</span><em class="s" data-en="three complete applications.">trois applications complètes.</em></h2>
 
   <article class="case c3" id="jumeau">
-    <div class="tx">
+    <div>
       <p class="m" data-en="Final-year project · I_WAY · February to June 2026">Projet de fin d’études · I_WAY · février à juin 2026</p>
       <h3 data-en="Digital twin of a building">Jumeau numérique d’un bâtiment</h3>
       <p class="lead" data-en="A web platform for managing a connected building. The 3D model, live sensor data and AI come together in one application, with a dedicated space for each type of user.">Une plateforme web pour gérer un bâtiment connecté. La maquette 3D, les données des capteurs en direct et l’IA sont réunies dans une seule application, avec un espace adapté à chaque utilisateur.</p>
       <ul><li data-en="<b>AI comfort agent.</b> It recommends heating and cooling settings, and explains why."><b>Agent IA de confort.</b> Il recommande les réglages de chauffage et de climatisation, et explique pourquoi.</li><li data-en="<b>Live 3D model.</b> Sensor data is shown room by room."><b>Maquette 3D en direct.</b> Les données des capteurs s’affichent salle par salle.</li><li data-en="<b>Fault detection.</b> Alerts are ranked by severity and tracked until resolved."><b>Détection des pannes.</b> Les alertes sont classées par gravité et suivies jusqu’à la résolution.</li></ul>
       <div class="chips"><span>Microservices</span><span>Spring Boot</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Three.js</span><span>Kafka</span><span>MQTT</span><span>PostgreSQL</span><span>Docker</span><span>Mistral AI</span><span>RAG</span><span>BIM (IFC)</span></div>
-      <div class="acts"><a class="btn" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the demo (3 min 30)">Voir la démo (3 min 30)</span><span>↗</span></a><button class="tout" aria-expanded="false" aria-controls="f-c3"><span class="vo" data-en="See all features">Voir toutes les fonctionnalités</span><span class="ma" data-en="Back to the project">Retour au projet</span><svg class="clic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="ond" d="M4.500 8.500 2.500 8M6 4.500 4.800 2.800M10.500 3.500l.6-2M4.800 12.300l-1.800 1" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><path class="doi" d="M8.200 7.300 11.500 20.500l2.600-4 4.300 4.600 2.100-2-4.300-4.600 4.300-2z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg></button></div>
+      <a class="btn" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the full demo (3 min 30)">Voir la démo complète (3 min 30)</span><span>↗</span></a>
     </div>
     <figure class="dm"><div class="win"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video></div><figcaption data-en="Demo excerpt: 3D view of the rooms, comfort map, the AI’s explanation and the operator chat.">Extrait de la démo : vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</figcaption></figure>
-    <div class="spc" id="f-c3">
+    <details class="tout"><summary><span class="vo" data-en="See all features">Voir toutes les fonctionnalités</span><span class="ma" data-en="Hide features">Masquer les fonctionnalités</span><svg class="clic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="ond" d="M4.500 8.500 2.500 8M6 4.500 4.800 2.800M10.500 3.500l.6-2M4.800 12.300l-1.800 1" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><path class="doi" d="M8.200 7.300 11.500 20.500l2.600-4 4.300 4.600 2.100-2-4.300-4.600 4.300-2z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg></summary>
+    <div class="spc">
       <div><h4 data-en="Management">Direction</h4><ul><li data-en="Dashboard: energy, cost, alerts">Tableau de bord : énergie, coût, alertes</li><li data-en="Analysis by room and period">Analyses par salle et par période</li><li data-en="Energy reports in PDF">Rapports énergétiques en PDF</li><li data-en="A QR code for each room">Un QR code pour chaque salle</li></ul></div>
       <div><h4 data-en="Occupants">Occupants</h4><ul><li data-en="Direct access by scanning the QR code">Accès direct en scannant le QR code</li><li data-en="3D view of the room before booking">Visite 3D de la salle avant de réserver</li><li data-en="Online booking">Réservation en ligne</li><li data-en="Price estimated by room and duration">Prix estimé selon la salle et la durée</li></ul></div>
       <div><h4 data-en="Maintenance">Maintenance</h4><ul><li data-en="Rooms with anomalies located in 3D, by floor">Salles en anomalie repérées en 3D, par étage</li><li data-en="Equipment fault detection">Détection des pannes d’équipements</li><li data-en="Alerts ranked by severity">Alertes classées par gravité</li><li data-en="Follow-up until resolved">Suivi jusqu’à la résolution</li></ul></div>
       <div><h4 data-en="Artificial intelligence">Intelligence artificielle</h4><ul><li data-en="Comfort agent: heating, ventilation, air conditioning">Agent de confort : chauffage, ventilation, climatisation</li><li data-en="Chatbot: room status and availability">Chatbot : état des salles et disponibilités</li><li data-en="Energy use forecasting">Prédiction de la consommation</li><li data-en="Sensor anomaly detection">Détection d’anomalies sur les capteurs</li></ul></div>
     </div>
+    </details>
   </article>
 
   <article class="case c1">
-    <div class="tx">
+    <div>
       <p class="m" data-en="September 2026">Septembre 2026</p>
       <h3>Portail Fournisseurs</h3>
       <p class="lead" data-en="Buyers and suppliers were working through scattered emails. The portal gathers orders, documents and reminders in one place, and shows the buyer what is at risk.">Acheteurs et fournisseurs travaillaient par e-mails dispersés. Le portail réunit commandes, documents et relances au même endroit, et montre à l’acheteur ce qui est à risque.</p>
       <ul><li data-en="<b>Line-by-line confirmation.</b> Every changed date or quantity waits for the buyer’s approval."><b>Confirmation ligne par ligne.</b> Chaque date ou quantité modifiée attend la validation de l’acheteur.</li><li data-en="<b>No password needed.</b> Suppliers get a personal link, refused if it is forwarded."><b>Accès sans mot de passe.</b> Le fournisseur reçoit un lien personnel, refusé s’il est transféré.</li><li data-en="<b>Supplier score.</b> On-time rate, compliance and disputes, with the trend."><b>Score des fournisseurs.</b> Ponctualité, conformité et litiges, avec la tendance.</li></ul>
       <div class="chips"><span>Next.js 15</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Supabase</span><span>Resend</span><span>Playwright</span></div>
-      <div class="acts"><a class="btn" href="https://portail-fournisseurs.vercel.app" target="_blank" rel="noopener"><span data-en="Open the live site">Ouvrir le site en ligne</span><span>↗</span></a><button class="tout" aria-expanded="false" aria-controls="f-c1"><span class="vo" data-en="See all features">Voir toutes les fonctionnalités</span><span class="ma" data-en="Back to the project">Retour au projet</span><svg class="clic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="ond" d="M4.500 8.500 2.500 8M6 4.500 4.800 2.800M10.500 3.500l.6-2M4.800 12.300l-1.800 1" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><path class="doi" d="M8.200 7.300 11.500 20.500l2.600-4 4.300 4.600 2.100-2-4.300-4.600 4.300-2z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg></button></div>
+      <a class="btn" href="https://portail-fournisseurs.vercel.app" target="_blank" rel="noopener"><span data-en="Open the live site">Ouvrir le site en ligne</span><span>↗</span></a>
     </div>
     <div class="win"><img src="img/portail.webp" width="1240" height="775" alt="Page d’accueil du Portail Fournisseurs avec un aperçu des commandes à risque"></div>
-    <div class="spc" id="f-c1">
+    <details class="tout"><summary><span class="vo" data-en="See all features">Voir toutes les fonctionnalités</span><span class="ma" data-en="Hide features">Masquer les fonctionnalités</span><svg class="clic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="ond" d="M4.500 8.500 2.500 8M6 4.500 4.800 2.800M10.500 3.500l.6-2M4.800 12.300l-1.800 1" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><path class="doi" d="M8.200 7.300 11.500 20.500l2.600-4 4.300 4.600 2.100-2-4.300-4.600 4.300-2z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg></summary>
+    <div class="spc">
       <div><h4 data-en="Supplier">Fournisseur</h4><ul><li data-en="Access by personal link, no password">Accès par lien personnel, sans mot de passe</li><li data-en="Accept, suggest another date or report a dispute">Accepter, proposer une autre date ou signaler un litige</li><li data-en="Upload of invoices, certificates and packing lists">Dépôt des factures, certificats et listes de colisage</li><li data-en="Interface in French and English">Interface en français et en anglais</li></ul></div>
       <div><h4 data-en="Buyer">Acheteur</h4><ul><li data-en="Dashboard of orders at risk">Tableau de bord des commandes à risque</li><li data-en="Changes to approve, all on one page">Modifications à valider réunies sur une page</li><li data-en="Change history for every order">Historique des modifications de chaque commande</li><li data-en="Orders in euros or dinars">Commandes en euros ou en dinars</li><li data-en="Alerts before a document expires (15 and 5 days)">Alertes avant l’expiration d’un document (J-15 et J-5)</li><li data-en="Grouped daily reminders, no duplicates">Relances quotidiennes groupées, sans doublon</li></ul></div>
       <div><h4 data-en="Performance">Performance</h4><ul><li data-en="On-time score for each supplier">Score de ponctualité par fournisseur</li><li data-en="Compliance and dispute rates">Taux de conformité et de litiges</li><li data-en="Trend against the previous 90 days">Tendance comparée aux 90 jours précédents</li><li data-en="Suppliers to watch brought forward">Fournisseurs à surveiller mis en avant</li></ul></div>
       <div><h4 data-en="Security">Sécurité</h4><ul><li data-en="Link forwarded to someone else: access refused">Lien transféré à un tiers : accès refusé</li><li data-en="Links expire and can be revoked">Lien limité dans le temps et révocable</li><li data-en="Every opening of the link is logged">Chaque ouverture du lien est enregistrée</li><li data-en="Private documents, controlled downloads">Documents privés, téléchargement contrôlé</li></ul></div>
     </div>
+    </details>
   </article>
 
   <article class="case c2">
     <figure class="dm"><div class="win"><video src="video/institut-physio.mp4" poster="img/physio-video.webp" muted loop playsinline preload="metadata" aria-label="Démo du Centre Institut Physio"></video></div><figcaption data-en="From the patient’s booking to the centre’s schedule. Demo data.">De la réservation du patient au planning du centre. Données de démonstration.</figcaption></figure>
-    <div class="tx">
+    <div>
       <p class="m" data-en="Physiotherapy centre, Sfax · December 2026 · launch in preparation">Centre de kinésithérapie, Sfax · décembre 2026 · mise en ligne en préparation</p>
       <h3>Centre Institut Physio</h3>
       <p class="lead" data-en="A whole centre in one application. Patients find the right treatment and request an appointment, the team organises its day, and the centre updates its own website, without a developer.">Tout un centre dans une seule application. Le patient trouve le bon soin et demande un rendez-vous, l’équipe organise ses journées, et le centre met à jour son site lui-même, sans développeur.</p>
       <ul><li data-en="<b>Body map.</b> Patients show where it hurts and find the right treatment."><b>Carte du corps.</b> Le patient montre où il a mal et trouve le bon soin.</li><li data-en="<b>Schedule per practitioner.</b> Time conflicts are flagged."><b>Planning par praticien.</b> Les conflits d’horaire sont signalés.</li><li data-en="<b>Editable website.</b> The centre updates its own offers, photos and prices."><b>Site modifiable.</b> Le centre change lui-même ses offres, ses photos et ses prix.</li></ul>
       <div class="chips"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Drizzle ORM</span><span>SQLite / Turso</span><span>Tailwind CSS 4</span></div>
-      <div class="acts"><button class="tout" aria-expanded="false" aria-controls="f-c2"><span class="vo" data-en="See all features">Voir toutes les fonctionnalités</span><span class="ma" data-en="Back to the project">Retour au projet</span><svg class="clic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="ond" d="M4.500 8.500 2.500 8M6 4.500 4.800 2.800M10.500 3.500l.6-2M4.800 12.300l-1.800 1" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><path class="doi" d="M8.200 7.300 11.500 20.500l2.600-4 4.300 4.600 2.100-2-4.300-4.600 4.300-2z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg></button></div></div>
-    <div class="spc" id="f-c2">
+    </div>
+    <details class="tout"><summary><span class="vo" data-en="See all features">Voir toutes les fonctionnalités</span><span class="ma" data-en="Hide features">Masquer les fonctionnalités</span><svg class="clic" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path class="ond" d="M4.500 8.500 2.500 8M6 4.500 4.800 2.800M10.500 3.500l.6-2M4.800 12.300l-1.800 1" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/><path class="doi" d="M8.200 7.300 11.500 20.500l2.600-4 4.300 4.600 2.100-2-4.300-4.600 4.300-2z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></svg></summary>
+    <div class="spc">
       <div><h4 data-en="Patients">Patients</h4><ul><li data-en="“Where does it hurt?”: a body map leads to the treatment">« Où avez-vous mal ? » : une carte du corps guide vers le soin</li><li data-en="Treatments recommended by skin concern">Soins recommandés selon les besoins de la peau</li><li data-en="Online booking, no account needed">Rendez-vous en ligne, sans compte</li><li data-en="Confidential review after the session">Avis confidentiel après la séance</li></ul></div>
       <div><h4 data-en="Appointments">Rendez-vous</h4><ul><li data-en="Schedule per practitioner">Planning par praticien</li><li data-en="Time conflicts flagged">Conflits d’horaire signalés</li><li data-en="Team working hours and leave">Horaires et congés de l’équipe</li><li data-en="WhatsApp reminders ready to send">Rappels WhatsApp prêts à envoyer</li></ul></div>
       <div><h4 data-en="Management">Gestion</h4><ul><li data-en="Deposits, balances and printable receipts">Acomptes, soldes et reçus imprimables</li><li data-en="Client records and loyalty">Fiches clients et fidélité</li><li data-en="PDF report and Excel exports">Rapport PDF et exports Excel</li><li data-en="Access rights for each account">Droits d’accès pour chaque compte</li></ul></div>
       <div><h4 data-en="Editable website">Site modifiable</h4><ul><li data-en="Offers and promotions">Offres et promotions</li><li data-en="Photos, videos and Instagram reels">Photos, vidéos et réels Instagram</li><li data-en="Treatments, packages and prices">Soins, packs et prix</li><li data-en="Home page text, opening hours and FAQ">Textes d’accueil, horaires et FAQ</li></ul></div>
     </div>
+    </details>
   </article>
 </div></section>
 
@@ -335,10 +336,6 @@ $('gr').innerHTML=S.map((s,i)=>cat&&s[2]!==cat-1?'':`<button class="k${s[2]}" da
 $('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;cat=+b.dataset.c;if(cat&&S[cur][2]!==cat-1)cur=S.findIndex(s=>s[2]===cat-1);grid();$('fil').children[cat].focus()};
 $('gr').onclick=e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;det()}};
 $('gr').onpointerover=e=>{const b=e.target.closest('button');if(b&&e.pointerType==='mouse'&&+b.dataset.i!==cur){cur=+b.dataset.i;det()}};
-
-/* Fonctionnalités : même carte, même hauteur */
-document.querySelectorAll('.tout').forEach(b=>b.onclick=()=>{const c=b.closest('.case'),o=!c.classList.contains('ouvre');c.style.minHeight=o?c.offsetHeight+'px':'';c.classList.toggle('ouvre',o);b.setAttribute('aria-expanded',o);const y=c.getBoundingClientRect().top;if(y<0||y>innerHeight*.5)c.scrollIntoView({block:'center'})});
-addEventListener('resize',()=>document.querySelectorAll('.case.ouvre').forEach(c=>c.style.minHeight=''));
 
 /* Une pelote déroule le fil, la chatte marche dessus d'une information à l'autre */
 {const tour=$('tour'),cat=$('cat'),pel=$('pel'),box=[...tour.querySelectorAll('.ic>div')],ps=[...$('laine').querySelectorAll('mask path,g[mask] path')],[mk]=ps,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
