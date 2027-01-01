@@ -154,6 +154,8 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 
 .c3{background:linear-gradient(150deg,#e6e0f6,#f1ebfa 55%,#fbe6ee)}
 .c3 .m{color:#5b4a78}.c3 .win video{display:block;width:100%;aspect-ratio:1280/630;background:#fff}.dm{margin:0}.dm figcaption{margin-top:14px;font-size:15px;line-height:1.5;color:var(--soft)}
+.tout{grid-column:1/-1;margin:-12px 0 -24px;border-top:1px solid #0000001c}.c2 .tout{border-color:#ffffff26}.tout summary{display:flex;justify-content:space-between;align-items:center;min-height:56px;padding-top:12px;font-weight:600;cursor:pointer;list-style:none}.tout summary::-webkit-details-marker{display:none}
+.tout summary::after{content:"";width:10px;height:10px;margin-right:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);transition:transform .3s}.tout[open] summary::after{transform:translateY(3px) rotate(225deg)}.tout .spc{margin:12px 0 24px}.case li{padding:10px 0}.case .lead{line-height:1.5}.case .chips{margin:16px 0}.case .chips:last-child{margin-bottom:0}
 .spc{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.spc>div{padding:22px 20px 14px;border-radius:20px;background:#fffaf8}.spc>div:last-child{background:linear-gradient(160deg,#8c1f42,#5c0c27);color:#fdeae4}
 .spc h4{margin:0;font-size:20px;line-height:1.2;letter-spacing:-.02em;font-weight:600}.spc ul{margin-top:12px}.spc li{padding:9px 0;font-size:15.5px;line-height:1.35}.spc>div:last-child li{border-color:#ffffff2e}
 .c2 .spc>div{color:var(--ink)}.c2 .spc li{border-color:#0000001c}.c2 .spc>div:last-child{background:#8fe3c8}
@@ -168,16 +170,19 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <p class="m" data-en="Final-year project · I_WAY · February to June 2026">Projet de fin d’études · I_WAY · février à juin 2026</p>
       <h3 data-en="Digital twin of a building">Jumeau numérique d’un bâtiment</h3>
       <p class="lead" data-en="A web platform for managing a connected building. The 3D model, live sensor data and AI come together in one application, with a dedicated space for each type of user.">Une plateforme web pour gérer un bâtiment connecté. La maquette 3D, les données des capteurs en direct et l’IA sont réunies dans une seule application, avec un espace adapté à chaque utilisateur.</p>
+      <ul><li data-en="<b>AI comfort agent.</b> It recommends heating and cooling settings, and explains why."><b>Agent IA de confort.</b> Il recommande les réglages de chauffage et de climatisation, et explique pourquoi.</li><li data-en="<b>Live 3D model.</b> Sensor data is shown room by room."><b>Maquette 3D en direct.</b> Les données des capteurs s’affichent salle par salle.</li><li data-en="<b>Fault detection.</b> Alerts are ranked by severity and tracked until resolved."><b>Détection des pannes.</b> Les alertes sont classées par gravité et suivies jusqu’à la résolution.</li></ul>
       <div class="chips"><span>Microservices</span><span>Spring Boot</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Three.js</span><span>Kafka</span><span>MQTT</span><span>PostgreSQL</span><span>Docker</span><span>Mistral AI</span><span>RAG</span><span>BIM (IFC)</span></div>
       <a class="btn" href="video/jumeau-numerique-complet.mp4" target="_blank" rel="noopener"><span data-en="Watch the full demo (3 min 30)">Voir la démo complète (3 min 30)</span><span>↗</span></a>
     </div>
     <figure class="dm"><div class="win"><video src="video/jumeau-numerique.mp4" poster="img/jumeau-numerique.webp" muted loop playsinline preload="metadata" aria-label="Extrait de la démo du jumeau numérique"></video></div><figcaption data-en="Demo excerpt: 3D view of the rooms, comfort map, the AI’s explanation and the operator chat.">Extrait de la démo : vue 3D des salles, carte de confort, explication de l’IA et chat opérateur.</figcaption></figure>
+    <details class="tout"><summary><span data-en="See all features">Voir toutes les fonctionnalités</span></summary>
     <div class="spc">
       <div><h4 data-en="Management">Direction</h4><ul><li data-en="Dashboard: energy, cost, alerts">Tableau de bord : énergie, coût, alertes</li><li data-en="Analysis by room and period">Analyses par salle et par période</li><li data-en="Energy reports in PDF">Rapports énergétiques en PDF</li><li data-en="A QR code for each room">Un QR code pour chaque salle</li></ul></div>
       <div><h4 data-en="Occupants">Occupants</h4><ul><li data-en="Direct access by scanning the QR code">Accès direct en scannant le QR code</li><li data-en="3D view of the room before booking">Visite 3D de la salle avant de réserver</li><li data-en="Online booking">Réservation en ligne</li><li data-en="Price estimated by room and duration">Prix estimé selon la salle et la durée</li></ul></div>
       <div><h4 data-en="Maintenance">Maintenance</h4><ul><li data-en="Rooms with anomalies located in 3D, by floor">Salles en anomalie repérées en 3D, par étage</li><li data-en="Equipment fault detection">Détection des pannes d’équipements</li><li data-en="Alerts ranked by severity">Alertes classées par gravité</li><li data-en="Follow-up until resolved">Suivi jusqu’à la résolution</li></ul></div>
       <div><h4 data-en="Artificial intelligence">Intelligence artificielle</h4><ul><li data-en="Comfort agent: heating, ventilation, air conditioning">Agent de confort : chauffage, ventilation, climatisation</li><li data-en="Chatbot: room status and availability">Chatbot : état des salles et disponibilités</li><li data-en="Energy use forecasting">Prédiction de la consommation</li><li data-en="Sensor anomaly detection">Détection d’anomalies sur les capteurs</li></ul></div>
     </div>
+    </details>
   </article>
 
   <article class="case c1">
@@ -185,21 +190,19 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <p class="m" data-en="September 2026">Septembre 2026</p>
       <h3>Portail Fournisseurs</h3>
       <p class="lead" data-en="Buyers and suppliers were working through scattered emails. The portal gathers orders, documents and reminders in one place, and shows the buyer what is at risk.">Acheteurs et fournisseurs travaillaient par e-mails dispersés. Le portail réunit commandes, documents et relances au même endroit, et montre à l’acheteur ce qui est à risque.</p>
-      <ul>
-        <li data-en="<b>Line-by-line confirmation.</b> Every date or quantity change shows old and new values, then waits for approval."><b>Confirmation ligne par ligne.</b> Chaque date ou quantité modifiée affiche l’ancienne et la nouvelle valeur, puis attend une validation.</li>
-        <li data-en="<b>Documents that expire.</b> Alerts at 15 and 5 days, then goods receipt is flagged as blocked."><b>Documents qui expirent.</b> Alertes à J-15 et J-5, puis réception signalée comme bloquée.</li>
-        <li data-en="<b>Grouped reminders.</b> One daily job, with a guard against duplicates."><b>Relances groupées.</b> Une tâche quotidienne, avec une garde anti-doublon.</li>
-      </ul>
+      <ul><li data-en="<b>Line-by-line confirmation.</b> Every changed date or quantity waits for the buyer’s approval."><b>Confirmation ligne par ligne.</b> Chaque date ou quantité modifiée attend la validation de l’acheteur.</li><li data-en="<b>No password needed.</b> Suppliers get a personal link, refused if it is forwarded."><b>Accès sans mot de passe.</b> Le fournisseur reçoit un lien personnel, refusé s’il est transféré.</li><li data-en="<b>Supplier score.</b> On-time rate, compliance and disputes, with the trend."><b>Score des fournisseurs.</b> Ponctualité, conformité et litiges, avec la tendance.</li></ul>
       <div class="chips"><span>Next.js 15</span><span>TypeScript</span><span>PostgreSQL</span><span>Prisma</span><span>Supabase</span><span>Resend</span><span>Playwright</span></div>
       <a class="btn" href="https://portail-fournisseurs.vercel.app" target="_blank" rel="noopener"><span data-en="Open the live site">Ouvrir le site en ligne</span><span>↗</span></a>
     </div>
     <div class="win"><img src="img/portail.webp" width="1240" height="775" alt="Page d’accueil du Portail Fournisseurs avec un aperçu des commandes à risque"></div>
+    <details class="tout"><summary><span data-en="See all features">Voir toutes les fonctionnalités</span></summary>
     <div class="spc">
       <div><h4 data-en="Supplier">Fournisseur</h4><ul><li data-en="Access by personal link, no password">Accès par lien personnel, sans mot de passe</li><li data-en="Accept, suggest another date or report a dispute">Accepter, proposer une autre date ou signaler un litige</li><li data-en="Upload of invoices, certificates and packing lists">Dépôt des factures, certificats et listes de colisage</li><li data-en="Interface in French and English">Interface en français et en anglais</li></ul></div>
-      <div><h4 data-en="Buyer">Acheteur</h4><ul><li data-en="Dashboard of orders at risk">Tableau de bord des commandes à risque</li><li data-en="Changes to approve, all on one page">Modifications à valider réunies sur une page</li><li data-en="Change history for every order">Historique des modifications de chaque commande</li><li data-en="Orders in euros or dinars">Commandes en euros ou en dinars</li></ul></div>
+      <div><h4 data-en="Buyer">Acheteur</h4><ul><li data-en="Dashboard of orders at risk">Tableau de bord des commandes à risque</li><li data-en="Changes to approve, all on one page">Modifications à valider réunies sur une page</li><li data-en="Change history for every order">Historique des modifications de chaque commande</li><li data-en="Orders in euros or dinars">Commandes en euros ou en dinars</li><li data-en="Alerts before a document expires (15 and 5 days)">Alertes avant l’expiration d’un document (J-15 et J-5)</li><li data-en="Grouped daily reminders, no duplicates">Relances quotidiennes groupées, sans doublon</li></ul></div>
       <div><h4 data-en="Performance">Performance</h4><ul><li data-en="On-time score for each supplier">Score de ponctualité par fournisseur</li><li data-en="Compliance and dispute rates">Taux de conformité et de litiges</li><li data-en="Trend against the previous 90 days">Tendance comparée aux 90 jours précédents</li><li data-en="Suppliers to watch brought forward">Fournisseurs à surveiller mis en avant</li></ul></div>
       <div><h4 data-en="Security">Sécurité</h4><ul><li data-en="Link forwarded to someone else: access refused">Lien transféré à un tiers : accès refusé</li><li data-en="Links expire and can be revoked">Lien limité dans le temps et révocable</li><li data-en="Every opening of the link is logged">Chaque ouverture du lien est enregistrée</li><li data-en="Private documents, controlled downloads">Documents privés, téléchargement contrôlé</li></ul></div>
     </div>
+    </details>
   </article>
 
   <article class="case c2">
@@ -208,14 +211,17 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
       <p class="m" data-en="Physiotherapy centre, Sfax · December 2026 · launch in preparation">Centre de kinésithérapie, Sfax · décembre 2026 · mise en ligne en préparation</p>
       <h3>Centre Institut Physio</h3>
       <p class="lead" data-en="A whole centre in one application. Patients find the right treatment and request an appointment, the team organises its day, and the centre updates its own website, without a developer.">Tout un centre dans une seule application. Le patient trouve le bon soin et demande un rendez-vous, l’équipe organise ses journées, et le centre met à jour son site lui-même, sans développeur.</p>
+      <ul><li data-en="<b>Body map.</b> Patients show where it hurts and find the right treatment."><b>Carte du corps.</b> Le patient montre où il a mal et trouve le bon soin.</li><li data-en="<b>Schedule per practitioner.</b> Time conflicts are flagged."><b>Planning par praticien.</b> Les conflits d’horaire sont signalés.</li><li data-en="<b>Editable website.</b> The centre updates its own offers, photos and prices."><b>Site modifiable.</b> Le centre change lui-même ses offres, ses photos et ses prix.</li></ul>
       <div class="chips"><span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Drizzle ORM</span><span>SQLite / Turso</span><span>Tailwind CSS 4</span></div>
     </div>
+    <details class="tout"><summary><span data-en="See all features">Voir toutes les fonctionnalités</span></summary>
     <div class="spc">
       <div><h4 data-en="Patients">Patients</h4><ul><li data-en="“Where does it hurt?”: a body map leads to the treatment">« Où avez-vous mal ? » : une carte du corps guide vers le soin</li><li data-en="Treatments recommended by skin concern">Soins recommandés selon les besoins de la peau</li><li data-en="Online booking, no account needed">Rendez-vous en ligne, sans compte</li><li data-en="Confidential review after the session">Avis confidentiel après la séance</li></ul></div>
       <div><h4 data-en="Appointments">Rendez-vous</h4><ul><li data-en="Schedule per practitioner">Planning par praticien</li><li data-en="Time conflicts flagged">Conflits d’horaire signalés</li><li data-en="Team working hours and leave">Horaires et congés de l’équipe</li><li data-en="WhatsApp reminders ready to send">Rappels WhatsApp prêts à envoyer</li></ul></div>
       <div><h4 data-en="Management">Gestion</h4><ul><li data-en="Deposits, balances and printable receipts">Acomptes, soldes et reçus imprimables</li><li data-en="Client records and loyalty">Fiches clients et fidélité</li><li data-en="PDF report and Excel exports">Rapport PDF et exports Excel</li><li data-en="Access rights for each account">Droits d’accès pour chaque compte</li></ul></div>
       <div><h4 data-en="Editable website">Site modifiable</h4><ul><li data-en="Offers and promotions">Offres et promotions</li><li data-en="Photos, videos and Instagram reels">Photos, vidéos et réels Instagram</li><li data-en="Treatments, packages and prices">Soins, packs et prix</li><li data-en="Home page text, opening hours and FAQ">Textes d’accueil, horaires et FAQ</li></ul></div>
     </div>
+    </details>
   </article>
 </div></section>
 
