@@ -232,16 +232,17 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 
 <style>
 .hd{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
-.ar{display:flex;gap:8px}.ar button{width:50px;height:50px;border-radius:14px;border:1px solid #fff;background:var(--card);font-size:20px;color:var(--wine);cursor:pointer}
-.car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;--p:calc(max(0px,(100vw - 1240px)/2) + max(min(5vw,62px),18px));padding:34px var(--p) 24px;scroll-padding-inline:var(--p);scrollbar-width:none}
-.car article{flex:0 0 min(370px,84vw);scroll-snap-align:start;background:var(--card);border:1px solid #fff;border-radius:26px;padding:14px 14px 24px;display:flex;flex-direction:column}
-.car svg{width:100%;border-radius:16px;margin-bottom:18px;display:block}.car article>:not(svg){margin-inline:10px}
-.car h3{margin:6px 0 10px}.car p:not(.m){color:var(--soft);font-size:16px;line-height:1.5}.car .st2{margin-top:auto;padding-top:18px}
+.voie{position:relative;margin-top:26px;padding-top:30px}.voie::before{content:"";position:absolute;left:0;right:0;top:36px;height:2px;background:#8c1f42}
+.voie ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin:0;padding:0;list-style:none}.voie li{position:relative;padding-top:34px}
+.voie li::before{content:"";position:absolute;left:0;top:0;width:14px;height:14px;box-sizing:border-box;border:2px solid #8c1f42;border-radius:50%;background:#fff6f2}.voie li.ent::before{background:#8c1f42}
+.voie li>svg{display:block;width:100%;border-radius:16px;margin:0 0 16px}.voie h3{margin:5px 0 8px;font-size:23px}.voie p:not(.m){color:var(--soft);font-size:15.5px;line-height:1.5}.voie .st2{margin-top:12px}
+.tr{position:absolute;left:0;top:7px;z-index:1;transform:translateX(var(--x,0)) scaleX(var(--d,1));transition:transform 1.6s cubic-bezier(.45,.05,.25,1)}
+@media(max-width:1000px){.voie{padding:0 0 0 34px}.voie::before{left:6px;right:auto;top:6px;bottom:0;width:2px;height:auto}.tr{display:none}.voie ol{grid-template-columns:minmax(0,1fr);gap:34px}.voie li{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:0 24px;padding:0}.voie li::before{left:-34px;top:4px}.voie li>svg{margin:0}}
+@media(max-width:560px){.voie li{display:block}.voie li>svg{max-width:250px;margin-bottom:12px}}
 </style>
 <section style="padding-block:20px 60px"><div class="w hd">
-  <h2><span data-en="Internships and studies,">Stages et études,</span><em class="s" data-en="shipped too.">livrés aussi.</em></h2>
-  <div class="ar"><button id="pv" aria-label="Précédent">←</button><button id="nx" aria-label="Suivant">→</button></div></div>
-  <div class="car" id="car" tabindex="0" role="region" aria-label="Autres projets"></div>
+  <h2><span data-en="Internships and studies,">Stages et études,</span><em class="s" data-en="shipped too.">livrés aussi.</em></h2></div>
+  <div class="w"><div class="voie" id="voie"><svg class="tr" id="tr" viewBox="0 0 92 30" width="92" height="30" aria-hidden="true"><path d="M2 26V9a5 5 0 0 1 5-5h54c15 0 25 9 29 19 1 2 0 3-2 3z" fill="#fffaf8" stroke="#8c1f42" stroke-width="2"/><path d="M3 19h85c2 3 1 7-1 7H3z" fill="#8c1f42"/><path d="M10 9h9v6h-9zM24 9h9v6h-9zM38 9h9v6h-9zM52 9h8c8 0 13 3 16 6H52z" fill="#2b1926"/></svg><ol id="car"></ol></div></div>
 </section>
 
 <style>
@@ -297,12 +298,12 @@ $('mq').innerHTML=[...tech,...tech].map(x=>`<span>${x}</span>`).join('');
 const P=[
 ['Visiteurs de clinique','Clinic visitors','Clinisys, stage d’été 2024','Clinisys, summer internship 2024','Une application full stack, de la conception au code, qui suit les entrées et sorties des fournisseurs, des patients et de leurs visiteurs.','A full stack application, from design to code, tracking suppliers, patients and their visitors as they come and go.','Spring Boot · Angular · SQL Server',
 '<rect width="340" height="210" fill="#dcd5f2"/><rect y="164" width="340" height="46" fill="#b9adf0"/><path d="M58 164V52h150v112z" fill="#fffaf8"/><path d="M208 52l54 22v90h-54z" fill="#c9bfe9"/><path d="M120 66h26v16h16v26h-16v16h-26v-16h-16V82h16z" fill="#b04a66"/><rect x="112" y="134" width="42" height="30" fill="#6656a8"/><path d="M133 134v30" stroke="#fffaf8" stroke-width="2"/><circle cx="284" cy="118" r="12" fill="#7a1435"/><path d="M266 178v-26a18 18 0 0 1 36 0v26z" fill="#7a1435"/><rect x="276" y="148" width="17" height="21" rx="3" fill="#fbe0d6"/><circle cx="34" cy="130" r="10" fill="#2b1926"/><path d="M19 180v-22a15 15 0 0 1 30 0v22z" fill="#2b1926"/>'],
-['Traces automobiles','Automotive traces','KPIT Technologies, été 2025','KPIT Technologies, summer 2025','Un outil qui analyse automatiquement des traces automobiles et génère des rapports HTML et Excel.','A tool that analyses automotive traces automatically and generates HTML and Excel reports.','Python · Flask · JavaScript',
-'<rect width="340" height="210" fill="#fbe0d6"/><g stroke="#e8bcb0" stroke-width="1.500"><path d="M0 50h340M0 90h340M0 130h340"/></g><path d="M0 104h46l12-54 18 92 14-58 12 20h52l10-34 14 50 10-16h40l12-60 16 90 12-30h72" fill="none" stroke="#7a1435" stroke-width="3.500" stroke-linejoin="round"/><path d="M92 184c0-16 8-20 24-22l22-20c4-4 10-5 16-5h48c8 0 14 3 19 8l18 17 28 5c9 2 13 8 13 17z" fill="#2b1926"/><path d="M150 146h22v17h-40zM180 146h22c5 0 8 2 11 5l12 12h-45z" fill="#b9adf0"/><circle cx="130" cy="184" r="17" fill="#fffaf8" stroke="#2b1926" stroke-width="7"/><circle cx="238" cy="184" r="17" fill="#fffaf8" stroke="#2b1926" stroke-width="7"/>'],
 ['Billets de train','Train tickets','IIT Sfax, 2024 – 2025','IIT Sfax, 2024 – 2025','Réservation et paiement en ligne, billets PDF et espace administrateur pour les trajets, les utilisateurs et les paiements.','Online booking and payment, PDF tickets, and an admin area for routes, users and payments.','Java EE · JSP · JDBC · Oracle',
 '<rect width="340" height="210" fill="#f3a9b8"/><circle cx="270" cy="58" r="34" fill="#fbe0d6"/><path d="M0 150c60-46 110-40 170-14s110 10 170-20v94H0z" fill="#b04a66"/><path d="M0 176h340v34H0z" fill="#5c0c27"/><path d="M0 100h212c46 0 80 26 88 58 2 9-3 14-12 14H0z" fill="#fffaf8"/><path d="M0 146h298c4 8 4 26-10 26H0z" fill="#6656a8"/><path d="M224 110c26 4 44 16 54 32h-54z" fill="#2b1926"/><path d="M14 112h40v24H14zM68 112h40v24H68zM122 112h40v24h-40zM176 112h34v24h-34z" fill="#2b1926"/><path d="M0 186h340" stroke="#fbe0d6" stroke-width="3" stroke-dasharray="16 10"/>'],
-['Vie étudiante IIT','IIT student life','Projet de fin d’année, avril – mai 2025','Year-end project, April – May 2025','Une application web pour les étudiants : emplois du temps, documents et notifications automatiques.','A web app for students: timetables, documents and automatic notifications.','React · Laravel',
-'<rect width="340" height="210" fill="#e6d3e6"/><rect x="66" y="40" width="208" height="170" rx="14" fill="#fffaf8"/><path d="M80 40h180a14 14 0 0 1 14 14v20H66V54a14 14 0 0 1 14-14z" fill="#7a1435"/><g fill="#eae1f2"><rect x="82" y="90" width="40" height="30" rx="5"/><rect x="130" y="90" width="40" height="30" rx="5"/><rect x="178" y="90" width="40" height="30" rx="5"/><rect x="82" y="128" width="40" height="30" rx="5"/><rect x="178" y="128" width="40" height="30" rx="5"/><rect x="130" y="166" width="40" height="30" rx="5"/></g><rect x="226" y="90" width="34" height="68" rx="5" fill="#6656a8"/><rect x="130" y="128" width="40" height="30" rx="5" fill="#b04a66"/><rect x="82" y="166" width="40" height="30" rx="5" fill="#f3a9b8"/><circle cx="276" cy="44" r="20" fill="#e0a64a"/><path d="M267 50h18l-3-5v-6a6 6 0 0 0-12 0v6z" fill="#2b1926"/>']];
+['Vie étudiante IIT','IIT student life','Projet de fin d’année 2025','Year-end project 2025','Une application web pour les étudiants : emplois du temps, documents et notifications automatiques.','A web app for students: timetables, documents and automatic notifications.','React · Laravel',
+'<rect width="340" height="210" fill="#e6d3e6"/><rect x="66" y="40" width="208" height="170" rx="14" fill="#fffaf8"/><path d="M80 40h180a14 14 0 0 1 14 14v20H66V54a14 14 0 0 1 14-14z" fill="#7a1435"/><g fill="#eae1f2"><rect x="82" y="90" width="40" height="30" rx="5"/><rect x="130" y="90" width="40" height="30" rx="5"/><rect x="178" y="90" width="40" height="30" rx="5"/><rect x="82" y="128" width="40" height="30" rx="5"/><rect x="178" y="128" width="40" height="30" rx="5"/><rect x="130" y="166" width="40" height="30" rx="5"/></g><rect x="226" y="90" width="34" height="68" rx="5" fill="#6656a8"/><rect x="130" y="128" width="40" height="30" rx="5" fill="#b04a66"/><rect x="82" y="166" width="40" height="30" rx="5" fill="#f3a9b8"/><circle cx="276" cy="44" r="20" fill="#e0a64a"/><path d="M267 50h18l-3-5v-6a6 6 0 0 0-12 0v6z" fill="#2b1926"/>'],
+['Traces automobiles','Automotive traces','KPIT Technologies, été 2025','KPIT Technologies, summer 2025','Un outil qui analyse automatiquement des traces automobiles et génère des rapports HTML et Excel.','A tool that analyses automotive traces automatically and generates HTML and Excel reports.','Python · Flask · JavaScript',
+'<rect width="340" height="210" fill="#fbe0d6"/><g stroke="#e8bcb0" stroke-width="1.500"><path d="M0 50h340M0 90h340M0 130h340"/></g><path d="M0 104h46l12-54 18 92 14-58 12 20h52l10-34 14 50 10-16h40l12-60 16 90 12-30h72" fill="none" stroke="#7a1435" stroke-width="3.500" stroke-linejoin="round"/><path d="M92 184c0-16 8-20 24-22l22-20c4-4 10-5 16-5h48c8 0 14 3 19 8l18 17 28 5c9 2 13 8 13 17z" fill="#2b1926"/><path d="M150 146h22v17h-40zM180 146h22c5 0 8 2 11 5l12 12h-45z" fill="#b9adf0"/><circle cx="130" cy="184" r="17" fill="#fffaf8" stroke="#2b1926" stroke-width="7"/><circle cx="238" cy="184" r="17" fill="#fffaf8" stroke="#2b1926" stroke-width="7"/>']];
 
 /* Compétences : [symbole, nom, catégorie, où (fr), où (en)] */
 const C=[['Tout','All'],['Backend','Backend'],['Frontend','Frontend'],['Données','Data'],['Livraison','Delivery'],['IA','AI']];
@@ -361,15 +362,18 @@ const snap=()=>{cancelAnimationFrame(raf);tracer();if(!open||open===1)derouler(o
 new ResizeObserver(snap).observe(tour);new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis&&!open)debut()},{threshold:.3}).observe(tour)}
 
 /* Carrousel, copie */
-const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth+18),behavior:R?'auto':'smooth'});
-$('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mv(d)}};
+const car=$('car');
+{const tr=$('tr');let x=0;const va=i=>{const n=car.children[i];if(!n)return;const z=i===3?n.offsetLeft+n.offsetWidth-92:n.offsetLeft+22;if(z===x)return;tr.style.setProperty('--d',z<x?-1:1);tr.style.setProperty('--x',z+'px');x=z};
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){va(3);o.disconnect()}},{threshold:.4}).observe($('voie'));
+car.onpointerover=e=>{const n=e.target.closest('li');if(n&&e.pointerType==='mouse')va([...car.children].indexOf(n))};
+addEventListener('resize',()=>{if(x){x=-1;va(3)}})}
 $('cp1').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kessentini1928@gmail.com');b.textContent=t('Adresse copiée','Address copied')}catch{b.textContent='kessentini1928@gmail.com'}};
 $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kessentini1928@gmail.com','_blank','noopener')}};
 document.querySelectorAll('.dm video').forEach(v=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.controls=true;else new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.5}).observe(v)});
 
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
-car.innerHTML=P.map(p=>`<article><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></article>`).join('');
+car.innerHTML=P.map(p=>`<li class="${/Clinisys|KPIT/.test(p[2])?'ent':''}"><svg viewBox="0 0 340 210" aria-hidden="true">${p[7]}</svg><div><p class="m">${t(p[2],p[3])}</p><h3>${t(p[0],p[1])}</h3><p>${t(p[4],p[5])}</p><p class="m st2">${p[6]}</p></div></li>`).join('');
 grid();};
 $('lang').onclick=()=>{L=L==='fr'?'en':'fr';try{localStorage.setItem('sk-lang',L)}catch{}draw()};
 draw();
