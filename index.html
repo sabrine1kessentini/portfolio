@@ -143,8 +143,8 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
 .chips{display:flex;flex-wrap:wrap;gap:7px;margin:22px 0}.chips span{font:500 13px SKMono,monospace;padding:7px 11px;border-radius:9px;background:#ffffffa8}.c2 .chips span{background:#ffffff1a}
 .win{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 26px 60px #2b192638}.win::before{content:"";display:block;height:28px;background:radial-gradient(circle at 18px 14px,#c2452c 4.5px,#0000 5px),radial-gradient(circle at 34px 14px,#e0a64a 4.5px,#0000 5px),radial-gradient(circle at 50px 14px,#5f9a7a 4.5px,#0000 5px),#f0e8e6}
 .win img{width:100%;height:auto}
-.duo{display:grid;gap:18px}.duo .win:last-child{width:88%;justify-self:end;margin-top:-54px}
-.duo p{justify-self:end}
+@media(min-width:861px){.c2{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}.c2 .win video{display:block;width:100%;aspect-ratio:1280/800;background:#0b2e33}.c2 .dm figcaption{color:#b9dcd2}
+
 .demo{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;background:#fffaf8;border-radius:24px;padding:clamp(18px,3vw,34px)}
 .demo h4{margin:0 0 8px;font-size:22px;line-height:1.15;letter-spacing:-.02em;font-weight:600}
 .devs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -203,7 +203,7 @@ dl{margin:0;border-top:1px solid var(--line)}dl div{display:flex;justify-content
   </article>
 
   <article class="case c2">
-    <div class="duo"><div class="win"><img src="img/physio.webp" width="1360" height="850" loading="lazy" alt="Page d’accueil du site du Centre Institut Physio"></div><div class="win"><img src="img/physio-admin.webp" width="1360" height="850" loading="lazy" alt="Tableau de bord d’administration avec les rendez-vous du jour"></div><p class="m" data-en="Dashboard shown with demo data">Tableau de bord avec données de démonstration</p></div>
+    <figure class="dm"><div class="win"><video src="video/institut-physio.mp4" poster="img/physio-video.webp" muted loop playsinline preload="metadata" aria-label="Démo du Centre Institut Physio"></video></div><figcaption data-en="From the patient’s booking to the centre’s schedule. Demo data.">De la réservation du patient au planning du centre. Données de démonstration.</figcaption></figure>
     <div>
       <p class="m" data-en="Physiotherapy centre, Sfax · December 2026 · launch in preparation">Centre de kinésithérapie, Sfax · décembre 2026 · mise en ligne en préparation</p>
       <h3>Centre Institut Physio</h3>
@@ -356,7 +356,7 @@ const car=$('car'),mv=d=>car.scrollBy({left:d*(car.firstElementChild.offsetWidth
 $('pv').onclick=()=>mv(-1);$('nx').onclick=()=>mv(1);car.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();mv(d)}};
 $('cp1').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('kessentini1928@gmail.com');b.textContent=t('Adresse copiée','Address copied')}catch{b.textContent='kessentini1928@gmail.com'}};
 $('ml').onclick=e=>{if(matchMedia('(pointer:fine)').matches){e.preventDefault();window.open('https://mail.google.com/mail/?view=cm&fs=1&to=kessentini1928@gmail.com','_blank','noopener')}};
-{const v=document.querySelector('.dm video');if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.controls=true;else new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.5}).observe(v)}
+document.querySelectorAll('.dm video').forEach(v=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.controls=true;else new IntersectionObserver(([e])=>{e.isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.5}).observe(v)});
 
 const draw=()=>{document.documentElement.lang=L;$('lang').textContent=L==='fr'?'EN':'FR';$('lang').setAttribute('aria-label',L==='fr'?'Switch to English':'Passer en français');
 st.forEach(([e,f,n])=>e.innerHTML=L==='en'?n:f);
